@@ -1,0 +1,923 @@
+﻿File,Start_Time,End_Time,Speaker_ID,Language_Dialect,Topic,Transcription,Event_Label
+S01-T01-20102026.wav,2.495588,8.571323,S01,Jawa,INTRO,"Halo, jenengku [NAMA], nanging biasane aku diparani [NAMA]",NONE
+S01-T01-20102026.wav,8.571323,12.631863,S01,Jawa,INTRO,"Aku lair ing Bandung, tanggal rong puluh papat Juni.",NONE
+S01-T01-20102026.wav,12.631863,22.626593,S01,Jawa,INTRO,"Saiki aku uga manggon ing Bandung lan kuliah ing Institut Teknologi Bandung, utawa sing luwih dikenal kanthi jeneng ITB.",NONE
+S01-T01-20102026.wav,22.626593,26.540073,S01,Jawa,INTRO,Saiki aku dadi mahasiswa Teknik Informatika.,NONE
+S01-T01-20102026.wav,26.540073,32.418192,S01,Jawa,INTRO,Saben dina aku sinau macem-macem perkara babagan teknologi lan komputer.,NONE
+S01-T01-20102026.wav,32.418192,45.859736,S01,Jawa,INTRO,"Miturutku, kuliah kuwi cukup menarik amarga aku bisa entuk kawruh lan pengalaman anyar, senajan kadhang ana tugas sing cukup angel.",NONE
+S01-T01-20102026.wav,46.54974,55.041191,S01,Jawa,INTRO,"Nek ngomong babagan hobiku, aku seneng mlaku-mlaku ngubengi kutha Bandung lan njelajah kafe-kafe anyar.",NONE
+S01-T01-20102026.wav,55.201853,68.30659,S01,Jawa,INTRO,"Aku seneng nggoleki panggonan sing durung tau tak tekani, utamane kafe sing nduweni swasana nyaman lan desain sing menarik.",NONE
+S01-T01-20102026.wav,68.927936,79.021441,S01,Jawa,INTRO,"Biasane, nek lagi duwe wektu luang utawa ora akeh tugas kuliah, aku seneng dolan menyang kafe bareng kanca-kanca.",NONE
+S01-T01-20102026.wav,79.207715,87.018299,S01,Jawa,INTRO,"Ing kana, aku bisa ngobrol, ngombe kopi utawa ombenan liyane, lan ngaso saka kegiatan saben dina.",NONE
+S01-T01-20102026.wav,87.284843,94.233373,S01,Jawa,INTRO,Kadhang aku uga seneng nyoba kafe anyar sing durung tau tak tekani sadurunge.,NONE
+S01-T01-20102026.wav,95.14603,102.114991,S01,Jawa,INTRO,"Miturutku, Bandung nduweni akeh panggonan menarik sing bisa dieksplorasi.",NONE
+S01-T01-20102026.wav,102.388236,111.976087,S01,Jawa,INTRO,"Saben kafe uga nduweni suasana lan ciri khas dhewe-dhewe, mula aku ora bosen yen kudu nyoba panggonan anyar.",NONE
+S01-T01-20102026.wav,112.451844,123.006602,S01,Jawa,INTRO,"Kanggo aku, mlaku-mlaku lan njelajah kafe ora mung kanggo seneng-seneng, nanging uga dadi cara kanggo ngaso saka rutinitas kuliah",NONE
+S01-T01-20102026.wav,123.335747,136.544862,S01,Jawa,INTRO,"Mula, yen ana wektu luang, aku biasane nggunakake wektu kasebut kanggo dolan lan nemokake panggonan anyar ing Bandung.",NONE
+S01-T02-20102026.wav,3.078922,11.423897,S01,Jawa,DAILY,"Saiki aku arep crita babagan kegiyatanku saben dina, utamane nalika ana jadwal kuliah ing kampus.",NONE
+S01-T02-20102026.wav,11.673652,15.151348,S01,Jawa,DAILY,Biasane aku tangi turu manut jadwal kuliahku.,NONE
+S01-T02-20102026.wav,15.395598,21.429339,S01,Jawa,DAILY,"Yen ana kuliah esuk, aku kudu tangi luwih esuk supaya bisa siyap-siyap lan ora telat.",NONE
+S01-T02-20102026.wav,21.603921,27.380765,S01,Jawa,DAILY,"Nanging, yen kuliahe rada awan, aku bisa tangi luwih santai.",NONE
+S01-T02-20102026.wav,27.623401,36.473269,S01,Jawa,DAILY,"Dadi, wektu tangi turuku ora mesthi padha saben dina, amarga gumantung karo jadwal kuliah.",NONE
+S01-T02-20102026.wav,36.819464,45.998366,S01,Jawa,DAILY,"Sawise tangi turu, aku biasane langsung adus lan nyiapake barang-barang sing arep digawa menyang kampus.",NONE
+S01-T02-20102026.wav,46.044669,54.349846,S01,Jawa,DAILY,"Aku mriksa maneh apa kabeh wis siyap, kayata HP, dompet, lan barang liyane sing dibutuhake.",NONE
+S01-T02-20102026.wav,54.42892,60.933461,S01,Jawa,DAILY,"Sawise kuwi, aku banjur nyiapake motor kanggo budhal menyang kampus.",NONE
+S01-T02-20102026.wav,61.184567,72.741951,S01,Jawa,DAILY,"Biasane aku menyang kampus numpak motor, amarga luwih gampang kanggo lelungan saka omah menyang ITB.",NONE
+S01-T02-20102026.wav,72.853935,77.786723,S01,Jawa,DAILY,"Kanthi numpak motor, aku bisa luwih fleksibel nalika mangkat lan mulih.",NONE
+S01-T02-20102026.wav,77.96505,83.555407,S01,Jawa,DAILY,"Nanging, wektu perjalanan uga gumantung karo kahanan dalan.",NONE
+S01-T02-20102026.wav,83.60374,93.419573,S01,Jawa,DAILY,"Yen dalane rame, aku kudu nyiapake wektu luwih akeh supaya ora telat mlebu kelas.",NONE
+S01-T02-20102026.wav,93.479692,99.368831,S01,Jawa,DAILY,"Sawise tekan kampus, aku banjur melu kuliah manut jadwal dina kuwi.",NONE
+S01-T02-20102026.wav,99.477107,113.489272,S01,Jawa,DAILY,"Nalika kuliah, aku ngrungokake penjelasan saka dosen, nyathet materi sing penting, lan nyoba mangerteni apa sing lagi disinaoni.",NONE
+S01-T02-20102026.wav,113.639236,120.822144,S01,Jawa,DAILY,"Kadhang ana materi sing gampang dipahami, nanging ana uga sing mbutuhake wektu luwih suwe.",NONE
+S01-T02-20102026.wav,120.979697,127.609974,S01,Jawa,DAILY,"Yen ana materi sing durung tak pahami, biasane aku nyoba sinau maneh sawise kuliah.",NONE
+S01-T02-20102026.wav,128.413931,133.722763,S01,Jawa,DAILY,"Yen wis awan lan ana wektu istirahat, biasane aku mangan awan.",NONE
+S01-T02-20102026.wav,134.571402,140.188913,S01,Jawa,DAILY,"Aku kerep mangan ing Ganyang, sing ana ing daerah Gelap Nyawang, cedhak kampus ITB.",NONE
+S01-T02-20102026.wav,140.675654,148.083177,S01,Jawa,DAILY,Panggonan kuwi dadi salah siji pilihan kanggo mangan nalika aku lagi ana ing kampus.,NONE
+S01-T02-20102026.wav,148.437628,152.569244,S01,Jawa,DAILY,"Sawise mangan awan, kadhang aku ora langsung mulih.",NONE
+S01-T02-20102026.wav,152.687803,155.773601,S01,Jawa,DAILY,Biasane aku sinau bareng kanca-kancaku ing kafe,NONE
+S01-T02-20102026.wav,155.889501,166.612478,S01,Jawa,DAILY,"Ing kana, awake dhewe bisa lungguh bareng, mbukak laptop, nggarap tugas, utawa ngrembug materi kuliah sing durung dipahami.",NONE
+S01-T02-20102026.wav,166.761288,175.869246,S01,Jawa,DAILY,"Aku luwih seneng sinau ing kafe tinimbang ing omah, amarga yen sinau ing omah aku kerep ngantuk.",NONE
+S01-T02-20102026.wav,176.414045,181.921644,S01,Jawa,DAILY,"Yen sinau ing kafe, swasanane beda lan aku luwih gampang tetep melek.",NONE
+S01-T02-20102026.wav,182.259658,188.233023,S01,Jawa,DAILY,"Saliyane kuwi, aku uga bisa sinau bareng kanca-kanca nalika nggarap tugas kuliah.",NONE
+S01-T02-20102026.wav,188.987145,193.780733,S01,Jawa,DAILY,"Sawise rampung sinau utawa nggarap tugas, aku banjur mangan bengi.",NONE
+S01-T02-20102026.wav,193.780733,199.523421,S01,Jawa,DAILY,"Kadhang aku mangan bareng kanca-kanca, gumantung karo kahanan lan jadwalku dina kuwi.",NONE
+S01-T02-20102026.wav,199.638482,203.864697,S01,Jawa,DAILY,"Sawise mangan bengi, aku banjur nyiapake awake dhewe kanggo mulih.",NONE
+S01-T02-20102026.wav,204.054355,214.088163,S01,Jawa,DAILY,"Nalika wis tekan omah, biasane aku ngaso sedhela sawise nindakake macem-macem kegiatan sedina muput.",NONE
+S01-T02-20102026.wav,214.367317,220.788025,S01,Jawa,DAILY,"Yen isih ana tugas sing kudu dirampungake, aku bisa nerusake tugas kasebut.",NONE
+S01-T02-20102026.wav,221.283941,227.459877,S01,Jawa,DAILY,"Nanging, yen kabeh wis rampung, aku luwih milih santai lan nyiapake awake dhewe kanggo turu.",NONE
+S01-T02-20102026.wav,227.883924,239.140288,S01,Jawa,DAILY,"Pungkasane, aku banjur turu supaya bisa ngaso lan duwe tenaga maneh kanggo nindakake kegiatan ing dina sabanjure.",NONE
+S01-T02-20102026.wav,240.079816,243.581364,S01,Jawa,DAILY,Kaya ngono kegiyatanku saben dina nalika ana kuliah.,NONE
+S01-T02-20102026.wav,243.581364,252.914062,S01,Jawa,DAILY,"Sanajan rutinitasku katon sederhana, saben dina bisa beda-beda gumantung karo jadwal kuliah lan tugas sing kudu dakgarap.",NONE
+S01-T03-20102026.wav,2.573284,8.101029,S01,Jawa,TRAVEL,Saiki aku arep crita babagan pengalaman liburanku bareng kanca-kancaku menyang Pangandaran.,NONE
+S01-T03-20102026.wav,8.706909,11.760644,S01,Jawa,TRAVEL,"Wektu kuwi, aku lunga bareng wolung wong kanca.",NONE
+S01-T03-20102026.wav,11.760644,22.114226,S01,Jawa,TRAVEL,"Awake dhewe nginep ing villa ing daerah Pangandaran, nanging sadurunge menyang villa, awake dhewe mampir dhisik menyang Batu Karas.",NONE
+S01-T03-20102026.wav,22.487622,32.473186,S01,Jawa,TRAVEL,"Nalika isih esuk banget, aku lan kanca-kancaku menyang pantai kanggo ndelok sunrise utawa srengenge munggah.",NONE
+S01-T03-20102026.wav,32.578116,36.842373,S01,Jawa,TRAVEL,Suasanane isih sepi lan hawane uga isih adem.,NONE
+S01-T03-20102026.wav,37.086912,57.041885,S01,Jawa,TRAVEL,"Miturutku, ndelok srengenge munggah ing pantai kuwi nyenengake, amarga bisa ndelok pemandangan sing apik lan ngrasakake hawa esuk ing pinggir segara.",NONE
+S01-T03-20102026.wav,57.213168,66.857974,S01,Jawa,TRAVEL,"Sanajan kudu tangi esuk, aku rumangsa seneng amarga bisa nindakake kegiatan kuwi bareng kanca-kancaku.",NONE
+S01-T03-20102026.wav,67.315325,72.593303,S01,Jawa,TRAVEL,"Sawise ndelok sunrise, awake dhewe banjur golek sarapan ing Batu Karas.",NONE
+S01-T03-20102026.wav,72.593303,79.245628,S01,Jawa,TRAVEL,Awake dhewe mangan dhisik supaya ora keluwen nalika nerusake perjalanan.,NONE
+S01-T03-20102026.wav,79.245628,87.029435,S01,Jawa,TRAVEL,"Sawise sarapan, aku lan kanca-kancaku banjur nerusake perjalanan menyang villa ing Pangandaran.",NONE
+S01-T03-20102026.wav,87.323251,93.040387,S01,Jawa,TRAVEL,"Nalika wis tekan villa, awake dhewe ngaso lan ngumpul bareng.",NONE
+S01-T03-20102026.wav,93.040387,100.651253,S01,Jawa,TRAVEL,"Rasane seneng bisa liburan bareng kanca-kanca, amarga saben dina biasane sibuk karo kuliah lan tugas.",NONE
+S01-T03-20102026.wav,100.922723,104.823865,S01,Jawa,TRAVEL,"Nalika awan, cuaca ing Pangandaran panas banget.",NONE
+S01-T03-20102026.wav,105.195785,110.473733,S01,Jawa,TRAVEL,Srengenge katon padhang lan hawane krasa panas.,NONE
+S01-T03-20102026.wav,110.825206,115.351683,S01,Jawa,TRAVEL,"Ing tengah cuaca sing panas kuwi, awake dhewe banjur tuku es cendol.",NONE
+S01-T03-20102026.wav,115.792064,122.097163,S01,Jawa,TRAVEL,"Miturutku, ngombe es cendol nalika awan panas kuwi pancen pas banget.",NONE
+S01-T03-20102026.wav,122.810859,133.299992,S01,Jawa,TRAVEL,Rasane seger lan bisa mbantu ngilangake rasa panas sawise lelungan lan nindakake kegiatan wiwit esuk.,NONE
+S01-T03-20102026.wav,134.386189,139.917786,S01,Jawa,TRAVEL,"Sawise kuwi, awake dhewe bali ngaso sedhela ing villa.",NONE
+S01-T03-20102026.wav,139.917786,147.933848,S01,Jawa,TRAVEL,"Nalika sore, awake dhewe banjur menyang pantai maneh kanggo ndelok sunset utawa srengenge surup.",NONE
+S01-T03-20102026.wav,149.00961,152.572764,S01,Jawa,TRAVEL,Pemandangan pantai nalika sore beda karo nalika esuk.,NONE
+S01-T03-20102026.wav,153.355332,158.887648,S01,Jawa,TRAVEL,"Langite wiwit malih warna, lan swasanane dadi luwih ayem.",NONE
+S01-T03-20102026.wav,159.019562,165.234497,S01,Jawa,TRAVEL,Awake dhewe banjur mutusake kanggo numpak kapal lan muter-muter ing sekitar pantai.,NONE
+S01-T03-20102026.wav,165.658856,172.091874,S01,Jawa,TRAVEL,"Nalika numpak kapal, aku bisa ndelok pemandangan segara saka cedhak.",NONE
+S01-T03-20102026.wav,172.218149,180.078481,S01,Jawa,TRAVEL,Pengalaman kuwi dadi salah siji bagean sing paling nyenengake saka perjalanan iki.,NONE
+S01-T03-20102026.wav,180.225889,187.578494,S01,Jawa,TRAVEL,"Awake dhewe seneng amarga bisa nindakake kegiatan sing beda, ora mung dolan ing pinggir pantai.",NONE
+S01-T03-20102026.wav,187.717839,195.044494,S01,Jawa,TRAVEL,"Sawise muter-muter nganggo kapal, awake dhewe bali menyang pinggir pantai nalika srengenge wiwit surup.",NONE
+S01-T03-20102026.wav,195.269164,203.009655,S01,Jawa,TRAVEL,"Sawise rampung dolan ing pantai, awake dhewe banjur mangan pizza sing cukup misuwur ing Pangandaran.",NONE
+S01-T03-20102026.wav,203.293932,208.733272,S01,Jawa,TRAVEL,"Sawise sedina muput dolan, mesthi wae awake dhewe wis krasa luwe.",NONE
+S01-T03-20102026.wav,209.402909,221.874285,S01,Jawa,TRAVEL,Mangan bareng kanca-kanca dadi luwih nyenengake amarga awake dhewe bisa crita babagan kegiatan sing wis ditindakake sedina kuwi.,NONE
+S01-T03-20102026.wav,222.085516,225.032451,S01,Jawa,TRAVEL,"Nalika wengi, awake dhewe bali menyang villa.",NONE
+S01-T03-20102026.wav,225.032451,228.293579,S01,Jawa,TRAVEL,"Nanging, dina kuwi durung rampung.",NONE
+S01-T03-20102026.wav,228.674759,236.489321,S01,Jawa,TRAVEL,"Awake dhewe isih ngentekake wektu bareng ing villa kanthi ngobrol, guyon, lan seneng-seneng.",NONE
+S01-T03-20102026.wav,236.945456,245.258234,S01,Jawa,TRAVEL,"Ana akeh perkara sing dirembug, wiwit saka pengalaman nalika dolan nganti crita-crita liyane.",NONE
+S01-T03-20102026.wav,245.527394,254.593767,S01,Jawa,TRAVEL,"Miturutku, wektu kaya ngene iki penting, amarga bisa nggawe hubungan karo kanca-kanca dadi luwih cedhak.",NONE
+S01-T03-20102026.wav,255.174277,270.870301,S01,Jawa,TRAVEL,"Kadhang, perkara sing paling nyenengake nalika liburan dudu mung panggonan sing dikunjungi, nanging uga wektu sing ditindakake bareng wong-wong sing cedhak karo awake dhewe.",NONE
+S01-T03-20102026.wav,271.266124,276.886499,S01,Jawa,TRAVEL,"Esuke, sadurunge bali, awake dhewe mangan seafood dhisik ing Pangandaran.",NONE
+S01-T03-20102026.wav,276.991472,285.832584,S01,Jawa,TRAVEL,"Mesthi wae, mangan panganan laut nalika liburan ing daerah pantai dadi pengalaman sing nyenengake.",NONE
+S01-T03-20102026.wav,285.832584,292.847937,S01,Jawa,TRAVEL,"Sawise rampung mangan, awake dhewe banjur nyiapake barang-barang lan miwiti perjalanan bali.",NONE
+S01-T03-20102026.wav,293.133478,302.127211,S01,Jawa,TRAVEL,"Miturutku, liburan menyang Pangandaran iki dadi pengalaman sing nyenengake lan ora gampang dilalekake.",NONE
+S01-T04-20102026.wav,2.062217,5.458296,S01,Jawa,WORK_EDUCATION,Saiki aku arep crita babagan pendhidhikanku,NONE
+S01-T04-20102026.wav,5.707524,10.934991,S01,Jawa,WORK_EDUCATION,"Saiki aku kuliah ing Institut Teknologi Bandung utawa ITB, jurusan Teknik Informatika.",NONE
+S01-T04-20102026.wav,11.363938,17.599654,S01,Jawa,WORK_EDUCATION,"Sadurunge mlebu jurusan iki, aku durung tau sinau coding.",NONE
+S01-T04-20102026.wav,17.827509,24.347578,S01,Jawa,WORK_EDUCATION,"Dadi, nalika wiwitan kuliah, akeh perkara anyar kudu tak sinaoni.",NONE
+S01-T04-20102026.wav,24.581566,40.379339,S01,Jawa,WORK_EDUCATION,"Nanging, suwe-suwe aku rumangsa yen aku wis sinau akeh perkara, ora mung babagan coding, nanging uga babagan carane ngrampungake masalah lan mikir kanthi logis.",NONE
+S01-T04-20102026.wav,40.714245,56.327929,S01,Jawa,WORK_EDUCATION,"Sajrone kuliah, mesthi ana wektu nalika aku semangat sinau, nanging ana uga wektu nalika aku rumangsa kesel lan kurang semangat amarga tugas kuliah sing akeh utawa materi sing angel.",NONE
+S01-T04-20102026.wav,57.790267,64.076526,S01,Jawa,WORK_EDUCATION,"Sanajan mangkono, aku nyoba terus sinau lan ngrampungake tanggung jawabku.",NONE
+S01-T04-20102026.wav,64.076526,66.760939,S01,Jawa,WORK_EDUCATION,Saiki aku wis mlebu taun pungkasan kuliah.,NONE
+S01-T04-20102026.wav,66.760939,74.415014,S01,Jawa,WORK_EDUCATION,Aku isih kudu ngrampungake tugas akhir lan sawetara tugas liyane sing isih ana.,NONE
+S01-T04-20102026.wav,74.778001,81.219767,S01,Jawa,WORK_EDUCATION,Aku bakal terus ngupayakake supaya kabeh bisa rampung kanthi becik lan aku bisa lulus saka ITB.,NONE
+S01-T04-20102026.wav,81.620702,92.730836,S01,Jawa,WORK_EDUCATION,"Miturutku, pengalaman kuliah ing Teknik Informatika dadi pengalaman sing penting, amarga aku wis sinau akeh perkara anyar lan ngadhepi macem-macem tantangan.",NONE
+S02-T01-19102026.wav,0.0,5.02,S02,Jawa,INTRO,"Halo, jenengku [NAMA].",NONE
+S02-T01-19102026.wav,5.42,11.1,S02,Jawa,INTRO,Biasane wong-wong padha nyeluk aku [NAMA] utawa [NAMA].,NONE
+S02-T01-19102026.wav,16.42,28.19,S02,Jawa,INTRO,"hmm aku dhewe saka Jakarta, lan saiki manggon ing Asrama Kidang Pananjung, soale saiki lagi kuliah ing ITB.",NONE
+S02-T01-19102026.wav,32.55,38.86,S02,Jawa,INTRO,"Jujur, awale aku ora kepikiran arep kuliah ing ITB.",NONE
+S02-T01-19102026.wav,40.27,49.92,S02,Jawa,INTRO,"Nanging, merga jarene wong-wong jurusan teknik ing ITB kuwi apik, aku dadi nyoba-nyoba daftar wae.",NONE
+S02-T01-19102026.wav,50.37,52.65,S02,Jawa,INTRO,"Eh, jebul keterima.",NONE
+S02-T02-19102026.wav,2.96,7.95,S02,Jawa,DAILY,"Ora ana sing istimewa sih, ya kaya mahasiswa biasane.",NONE
+S02-T02-19102026.wav,8.58,16.02,S02,Jawa,DAILY,"Tangi, turu, mangan mriksa tugas ing Edunex, terus ndelok jadwal kuliah ing six",NONE
+S02-T02-19102026.wav,17.15,24.11,S02,Jawa,DAILY,Nek wis cedhak wektu kuliah ya mangkat menyang kelas mlaku sikil.,NONE
+S02-T02-19102026.wav,29.39,40.7,S02,Jawa,DAILY,"Biasane si tuku panganan ing njaba nganggo GoFood, dadi tuku bareng-bareng karo konco-konco asrama.",NONE
+S02-T02-19102026.wav,41.17,47.71,S02,Jawa,DAILY,"Soale, nek masak dhewe miturutku rada ribet lan mangan wektu wae.",NONE
+S02-T02-19102026.wav,48.5,52.83,S02,Jawa,DAILY,"Kudu menyang pasar, nyetok lawuh, terus masak sega.",NONE
+S02-T02-19102026.wav,58.16,71.9,S02,Jawa,DAILY,"Aku sih saiki luwih seneng nonton film lan ngaso ing kamar, soale soale wis dadi mahasiswa tingkat akhir, dadi kudu fokus karo Tugas Akhir.",NONE
+S02-T02-19102026.wav,76.08,86.63,S02,Jawa,DAILY,"Sing paling angel kuwi ngatur wektu lan mangerti materi, soale aku isih njupuk 18 SKS ta.",NONE
+S02-T02-19102026.wav,87.33,92.67,S02,Jawa,DAILY,"Dadi isih ana tugas-tugas liyane, ya wis dadi keteteran aku.",NONE
+S02-T02-19102026.wav,97.71,109.75,S02,Jawa,DAILY,"Jujur, aku arang dolan-dolan ing Bandung, soale dhuwitku pas-pasan, mung cukup kanggo mangan",NONE
+S02-T02-19102026.wav,110.56,114.35,S02,Jawa,DAILY,"Dadi, aku arang dolan karo konco-konco.",NONE
+S02-T02-19102026.wav,115.77,124.58,S02,Jawa,DAILY,Paling mentok wingi aku muter-muter Bandung bareng konco sawise jogging esuk ing CFD,NONE
+S02-T02-19102026.wav,130.15,139.99,S02,Jawa,DAILY,"Biasane sih aku luwih milih meneng dhewe ing kamar, soale ora ngentek-ngentekke dhuwit, hehe",NONE
+S02-T02-19102026.wav,141.5,154.76,S02,Jawa,DAILY,"Aku uga arang crita karo konco-konco, soale pikirku, nggo apa crita? Wong dheweke ya durung mesthi ngerti.",NONE
+S02-T02-19102026.wav,162.67,172.88,S02,Jawa,DAILY,"Biasane sih aku dadi luwih tenang, senajan ing pikiranku isih kelingan deadline tugas-tugas kuliah.",NONE
+S02-T02-19102026.wav,179.11,190.8,S02,Jawa,DAILY,"Aku luwih kerep nyicil tugas sih, soale pikirku nek ora dicicil, aku wedi mengko bentrok karo tugas liyane.",NONE
+S02-T02-19102026.wav,191.32,195.41,S02,Jawa,DAILY,"Nek wis kaya ngono, mengko malah dadi stres.",NONE
+S02-T02-19102026.wav,196.33,199.8,S02,Jawa,DAILY,"Mula, aku luwih milih nyicil tugas wae.",NONE
+S02-T02-19102026.wav,204.41,209.4,S02,Jawa,DAILY,"Jujur, aku lan konco-konco asrama arang ngobrol sih.",NONE
+S02-T02-19102026.wav,210.19,216.73,S02,Jawa,DAILY,Soale saben wong luwih sibuk karo urusane dhewe-dhewe.,NONE
+S02-T02-19102026.wav,222.94,236.78,S02,Jawa,DAILY,"Aku luwih kerep golek ing internet lan nyoba mangerteni materine dhewe dhisik sih, soale wedi ngrepoti konco.",NONE
+S02-T02-19102026.wav,237.77,248.35,S02,Jawa,DAILY,"Koncoku uga kerep ngomong supaya golek dhewe wae ing internet, dadi aku rada sungkan nek arep takon",NONE
+S02-T03-19102026.wav,2.71,8.92,S02,Jawa,TRAVEL,"Mung muter-muter numpak motor wae sih, soale padha-padha lagi gabut.",NONE
+S02-T03-19102026.wav,9.95,13.07,S02,Jawa,TRAVEL,"Bar kuwi, sarapan ing Warkop Cisitu.",NONE
+S02-T03-19102026.wav,18.52,22.33,S02,Jawa,TRAVEL,Sing paling beda kuwi cuaca lan swasana kothane sih.,NONE
+S02-T03-19102026.wav,23.04,30.91,S02,Jawa,TRAVEL,"Nek ing Bandung kuwi rasane adem lan wong-wonge kaya luwih santai, kaya slow living ngono.",NONE
+S02-T03-19102026.wav,31.73,37.45,S02,Jawa,TRAVEL,"Nek Jakarta kan ora, hawane panas lan kuthane padhet.",NONE
+S02-T03-19102026.wav,41.34,48.93,S02,Jawa,TRAVEL,Saiki aku lagi pengin menyang lam lembang sih soale aku durung tau menyang kana.,NONE
+S02-T03-19102026.wav,49.78,57.7,S02,Jawa,TRAVEL,"Jarene hawane adem lan pemandangane apik, dadi aku pengin dolan mrana.",NONE
+S02-T03-19102026.wav,64.4,80.98,S02,Jawa,TRAVEL,"Aku pengin menyang Jepang sih, soale saka sing tak delok ing media sosial, negarane katon tertata, hawane adem, lan warga-wargane sopan-sopan.",NONE
+S02-T03-19102026.wav,82.29,91.07,S02,Jawa,TRAVEL,"Nek neng kana, aku luwih pengin nyoba-nyoba panganan khas Jepang lan foto-foto pemandangan alam wae sih.",NONE
+S02-T03-19102026.wav,95.07,106.35,S02,Jawa,TRAVEL,Aku sih pengin lunga bareng wong-wong sing paling cedhak karo aku supaya awake dhewe duwe kenangan bareng.,NONE
+S02-T03-19102026.wav,107.08,111.44,S02,Jawa,TRAVEL,"Terus, nek lunga rame-rame kan luwih ora bosen.",NONE
+S02-T03-19102026.wav,116.9,129.46,S02,Jawa,TRAVEL,"Mbokmenawa saliyane mangan lan foto-foto, aku pengin nyoba dolanan sing kaya go-kart kuwi ing Jepang.",NONE
+S02-T03-19102026.wav,130.59,140.38,S02,Jawa,TRAVEL,"Terus, aku uga pengin tuku barang-barang asli saka kana, kaya dolanan utawa koleksi ngono.",NONE
+S02-T04-19102026.wav,3.76,10.53,S02,Jawa,WORK_EDUCATION,Mata kuliah sing paling angel miturutku kuwi Sistem Operasi lan Basis Data,NONE
+S02-T04-19102026.wav,11.21,17.04,S02,Jawa,WORK_EDUCATION,"Nek Basis Data, sing angel kuwi wektu UTS lan UAS-ne cendhak,",NONE
+S02-T04-19102026.wav,18.66,28.47,S02,Jawa,WORK_EDUCATION,"nanging soale njaluk jawaban sing dawa, kayak ngegambar-gambar objek-objek lan hubungane",NONE
+S02-T04-19102026.wav,29.38,34.91,S02,Jawa,WORK_EDUCATION,Nek Sistem Operasi sing angel kuwi tugas-tugase,NONE
+S02-T04-19102026.wav,36.28,46.37,S02,Jawa,WORK_EDUCATION,"Aku lan kelompokku nganti ora bisa ngrampungake tugase, sangkin angene.",NONE
+S02-T04-19102026.wav,53.16,66.9,S02,Jawa,WORK_EDUCATION,"Saka kabeh mata kuliah sing tak jupuk ing ITB, mata kuliah sing paling menarik miturutku kuwi pemrograman berbasis objek.",NONE
+S02-T04-19102026.wav,67.94,80.48,S02,Jawa,WORK_EDUCATION,"Soale,awake dhewe dituntut mikir abstraksi endi sing paling apik kanggo sawijining kasus,",NONE
+S02-T04-19102026.wav,81.4,88.55,S02,Jawa,WORK_EDUCATION,lan uga kudu menehi alasan kenapa milih desain kuwi.,NONE
+S02-T04-19102026.wav,95.03,104.52,S02,Jawa,WORK_EDUCATION,"Aku pengin nyoba golek kerja dhisiki sih, soale miturutku S2 kuwi opsional",NONE
+S02-T04-19102026.wav,105.58,111.57,S02,Jawa,WORK_EDUCATION,Luwih apik yen diterusake mengko nek pancen dibutuhken wae,NONE
+S02-T04-19102026.wav,117.05,125.48,S02,Jawa,WORK_EDUCATION,"Aku sih pengin urip mandiri, mbantu kulawarga lan nyoba dolan-dolan menyang luar negri.",NONE
+S02-T04-19102026.wav,132.52,137.17,S02,Jawa,WORK_EDUCATION,"Sing dadi kekhawatiranku kuwi angel golek kerja,",NONE
+S02-T04-19102026.wav,137.59,147.49,S02,Jawa,WORK_EDUCATION,soale ing media sosial lagi rame kabar yen lulusan Teknik Informatika akeh sing nganggur.,NONE
+S02-T04-19102026.wav,148.08,151.09,S02,Jawa,WORK_EDUCATION,"Dadi, aku wedi ora entuk kerja.",NONE
+S02-T04-19102026.wav,151.93,164.54,S02,Jawa,WORK_EDUCATION,"Terus, sanajan entuk kerja, aku isih wedi yen ora ngerti apa wae sing kudu tak lakoni ing panggonan kerja.",NONE
+S02-T04-19102026.wav,174.03,186.24,S02,Jawa,WORK_EDUCATION,"miturutku, sing paling penting disinaoni kuwi katrampilan kerja bareng lan katrampilan teknis ing babagan coding.",NONE
+S02-T04-19102026.wav,187.52,197.78,S02,Jawa,WORK_EDUCATION,"Bisa awujud pemrograman web, AI, utawa nggunakake AI kanggo nggawe aplikasi.",NONE
+S02-T04-19102026.wav,198.91,212.11,S02,Jawa,WORK_EDUCATION,"Awake dhewe butuh katrampilan kerja bareng, soale ing bidang informatika, proses nggawe aplikasi kuwi nglibatake akeh pihak lan divisi.",NONE
+S02-T04-19102026.wav,216.1,224.22,S02,Jawa,WORK_EDUCATION,"Miturutku, nggarap tugas kelompok kuwi kadang nyenengake nanging kadang uga angel",NONE
+S02-T04-19102026.wav,225.11,234.83,S02,Jawa,WORK_EDUCATION,"soale, saben anggota kelompok nduweni jadwal lan cara kerja sing beda-beda",NONE
+S02-T04-19102026.wav,235.86,245.5,S02,Jawa,WORK_EDUCATION,"Kadhang ana sing cepet ngrampungake tugase, nanging ana uga sing butuh wektu luwih suwe",NONE
+S02-T04-19102026.wav,247.25,261.72,S02,Jawa,WORK_EDUCATION,"Mula, miturutku komunikasi kuwi penting banget supaya tugas kelompok bisa rampung kanthi apik lan ora ngganggu anggota liyane.",NONE
+S02-T04-19102026.wav,263.49,272.82,S02,Jawa,WORK_EDUCATION,Saiki aku isih nyoba sinau lan nambah katrampilan sing wis tak duwe nalika kuliah.,NONE
+S02-T04-19102026.wav,274.15,285.69,S02,Jawa,WORK_EDUCATION,Aku pengin luwih akeh latihan coding lan nggawe proyek dhewe supaya luwih paham babagan sing wis tak sinaoni.,NONE
+S02-T04-19102026.wav,287.02,296.0,S02,Jawa,WORK_EDUCATION,"Saliyane kuwi, aku uga pengin sinau komunikasi lan kerja bareng karo wong liya,",NONE
+S02-T04-19102026.wav,297.08,304.98,S02,Jawa,WORK_EDUCATION,soale miturutku katrampilan kuwi penting banget nalika wis mlebu ing donya kerja.,NONE
+S03-T01-20102026.wav,1.18,3.78,S03,Jawa Solo,INTRO,Halo jenengku [NAMA],NONE
+S03-T01-20102026.wav,4.31,7.02,S03,Jawa Solo,INTRO,Umurku rong puluh taun,NONE
+S03-T01-20102026.wav,7.55,11.9,S03,Jawa Solo,INTRO,Sesuk November umurku selikur,NONE
+S03-T01-20102026.wav,12.95,16.62,S03,Jawa Solo,INTRO,Eee aku ket cilik uripe ning Klaten,NONE
+S03-T01-20102026.wav,16.98,20.7,S03,Jawa Solo,INTRO,Eee seko bayi nganti SMA,NONE
+S03-T01-20102026.wav,21.24,25.64,S03,Jawa Solo,INTRO,Bar kui pindah ning Bandung nggo kuliah,NONE
+S03-T01-20102026.wav,26.68,30,S03,Jawa Solo,INTRO,Eee jurusan Teknik Informatika,NONE
+S03-T01-20102026.wav,30.95,36.43,S03,Jawa Solo,INTRO,Aku nduwe adhi siji lanang jenenge [NAMA],NONE
+S03-T01-20102026.wav,37.83,48.99,S03,Jawa Solo,INTRO,Eem umure eee rolas taun saiki SMP kelas siji,NONE
+S03-T01-20102026.wav,52.5,55.46,S03,Jawa Solo,INTRO,Teros eee,NONE
+S03-T01-20102026.wav,63.55,68.72,S03,Jawa Solo,INTRO,Ibukku asale Klaten ayahku asale Semarang,NONE
+S03-T01-20102026.wav,71.8,74.59,S03,Jawa Solo,INTRO,Eee ket cilik aku hobine main gim,NONE
+S03-T01-20102026.wav,75.96,79.38,S03,Jawa Solo,INTRO,Dadi mbiyen ki dikei kamera cilik,NONE
+S03-T01-20102026.wav,81.06,82.72,S03,Jawa Solo,INTRO,Kuwi isine Candy Crush,NONE
+S03-T01-20102026.wav,83.63,89.8,S03,Jawa Solo,INTRO,Kuwi aku dolanan Candy Crush eem mbendino,NONE
+S03-T01-20102026.wav,91.66,93.42,S03,Jawa Solo,INTRO,Tapi yo ra lali sinau lah,NONE
+S03-T01-20102026.wav,93.6,100.04,S03,Jawa Solo,INTRO,Dadi yo SD SMP SMA aku rengking siji terus,NONE
+S03-T01-20102026.wav,104.66,106.69,S03,Jawa Solo,INTRO,Jino aku ra seneng boso jowo,NONE
+S03-T01-20102026.wav,107.92,114.54,S03,Jawa Solo,INTRO,Aku paling sengit mapel ki pas SMP ro SMA ki boso jowo bar kui be indo,NONE
+S03-T01-20102026.wav,115.85,120.06,S03,Jawa Solo,INTRO,"Yo pancen angel tenan lah ngomong, opo meneh ngomong kromo dadi yo",TRUNCATED
+S03-T01-20102026.wav,121.7,128.14,S03,Jawa Solo,INTRO,"Ya begitu, nggih, sampun saking kulo matur suwun",NONE
+S03-T02-20102026.wav,1.18,12.65,S03,Jawa Solo,DAILY,"Mbendino aku tangi turu eee yo saktangine, nek ono kelas yo tangi esuk, nek ra ono yo tangine awan",NONE
+S03-T02-20102026.wav,13.24,17.24,S03,Jawa Solo,DAILY,Teros mangan yo ra tentu ping telu sedino,NONE
+S03-T02-20102026.wav,18.15,25.22,S03,Jawa Solo,DAILY,Eem esuk tekan sore biasane ning kampus nek niat,NONE
+S03-T02-20102026.wav,26.28,28.16,S03,Jawa Solo,DAILY,Nek ra niat yo ning kos tok,NONE
+S03-T02-20102026.wav,28.78,37.35,S03,Jawa Solo,DAILY,Trus mben- mben- saben mbengi mesthi nelpon ibuk,NONE
+S03-T02-20102026.wav,37.93,47,S03,Jawa Solo,DAILY,"Yo mung nggo kabar-kabaran wae, kabare ning kene sehat, teros kabare ning kono sehat po ra",NONE
+S03-T02-20102026.wav,48.48,57.77,S03,Jawa Solo,DAILY,"Terus sakliyane mbendino aku mben setu ning gerejo, gerejo katedral, numpak motor mrono",NONE
+S03-T02-20102026.wav,58.53,61.2,S03,Jawa Solo,DAILY,Eem gerejone sing sore jam limo,NONE
+S03-T02-20102026.wav,62.69,63.92,S03,Jawa Solo,DAILY,Eem,NONE
+S03-T02-20102026.wav,66.32,78.27,S03,Jawa Solo,DAILY,Sak wayah-wayah nek niat dolan dhewe yo minggu ning eee ning mall nonton film yo ro jajan-jajan lah,NONE
+S03-T02-20102026.wav,79.52,83.05,S03,Jawa Solo,DAILY,Yo sing penting ra nganti boros banget,NONE
+S03-T02-20102026.wav,85.7,89.62,S03,Jawa Solo,DAILY,Teros kadang yo dijak konco dolan,NONE
+S03-T02-20102026.wav,90.09,93.06,S03,Jawa Solo,DAILY,Yo dolane main boardgame,NONE
+S03-T02-20102026.wav,94.5,97.99,S03,Jawa Solo,DAILY,Opo yo mung ning kos dolanan UNO,NONE
+S03-T02-20102026.wav,99.25,102.53,S03,Jawa Solo,DAILY,Yo ra ono rutinitas sih sakjino tapi yo,"UNCLEAR_SPEECH, TRUNCATED"
+S03-T02-20102026.wav,104.4,107.98,S03,Jawa Solo,DAILY,Yo ora mboseni lah mbendinone,NONE
+S03-T02-20102026.wav,109.86,116.99,S03,Jawa Solo,DAILY,Eee karena saiki wes semester pitu yo,NONE
+S03-T02-20102026.wav,118.81,124.81,S03,Jawa Solo,DAILY,"Lagi mumet-mumet e nggarap TA, skripsi",NONE
+S03-T02-20102026.wav,126.63,133.92,S03,Jawa Solo,DAILY,"Yo ora turu, ora mangan, ora ngombe, ora metu kos",NONE
+S03-T02-20102026.wav,135.32,146.29,S03,Jawa Solo,DAILY,"Yo wes koyo, opo, wes koyo ra ndee urip lah sakjobone TA","UNCLEAR_SPEECH, LAUGHTER"
+S03-T02-20102026.wav,147.46,151.33,S03,Jawa Solo,DAILY,"Ya, teros",COUGH
+S03-T02-20102026.wav,158.31,159.24,S03,Jawa Solo,DAILY,Po neh yo,NONE
+S03-T02-20102026.wav,160.67,168.06,S03,Jawa Solo,DAILY,"Mmm, ohiyo aku nek- nek isih ono wektu tak sempet-sempetke main roblok",TRUNCATED
+S03-T02-20102026.wav,168.99,173.3,S03,Jawa Solo,DAILY,Yo game apapun sih sek ngen ora marai setres,NONE
+S03-T02-20102026.wav,174.1,185.93,S03,Jawa Solo,DAILY,"Nek setres yo- yo uwes setres tapi yo nek main game kan yo nggo rehat sek, nggo leren sek pikirane",NONE
+S03-T02-20102026.wav,190.48,194.42,S03,Jawa Solo,DAILY,"Teros, opo yo",NONE
+S03-T02-20102026.wav,200.59,202,S03,Jawa Solo,DAILY,Yo mung kuwi sih jino,NONE
+S03-T02-20102026.wav,203.08,211.18,S03,Jawa Solo,DAILY,"Yo paling o, aku paling seneng nek dolan kuwi karokenan, karokenan ning njobo mbengi-mbengi",NONE
+S03-T02-20102026.wav,212.63,215.85,S03,Jawa Solo,DAILY,"Mulih-mulih wes ra- wes ra ono suarane, wes entek",UNCLEAR
+S03-T02-20102026.wav,218.05,220.95,S03,Jawa Solo,DAILY,"Yo lagu opo wae lah, lagu",TRUNCATED
+S03-T02-20102026.wav,222.61,236.35,S03,Jawa Solo,DAILY,"Meh lagu sedih, lagu mbengak mbengok, lagu dangdutan, koplo, horeg, macem-macem lah",NONE
+S03-T02-20102026.wav,237.25,245.55,S03,Jawa Solo,DAILY,"Tapi sayange nek meh metu awan-awan ki jan puanas e ra umum, ngentang-ngentang tenan kuwi marai gosong",NONE
+S03-T02-20102026.wav,247.16,251.42,S03,Jawa Solo,DAILY,Dadi jarang metu nek awan yo kecuali nek ning kampus metu,NONE
+S03-T02-20102026.wav,252.67,261,S03,Jawa Solo,DAILY,"Goro-goro karhutla kuwi marai kabeh panas to dadi yo, males metu nek awan-awan",NONE
+S03-T03-20102026.wav,1.22,12.19,S03,Jawa Solo,TRAVEL,Yo nek liburan eee sing paling eee cerak ki Mei taun dua ribu dua lima,LAUGHTER
+S03-T03-20102026.wav,13.24,15.91,S03,Jawa Solo,TRAVEL,Kuwi liburan ning Singapur,NONE
+S03-T03-20102026.wav,17.05,19.09,S03,Jawa Solo,TRAVEL,Dalam rangka opo ora eling,NONE
+S03-T03-20102026.wav,20.13,29.69,S03,Jawa Solo,TRAVEL,Pokokmen ooo kae eee bapakku dijak eee konco-konco kantore liburan ning Singapur,NONE
+S03-T03-20102026.wav,30.09,33.04,S03,Jawa Solo,TRAVEL,Mumpung- mumpung sak rombongan,UNCLEAR
+S03-T03-20102026.wav,36.08,37.59,S03,Jawa Solo,TRAVEL,Yoo ning Singapur,NONE
+S03-T03-20102026.wav,38.57,40.7,S03,Jawa Solo,TRAVEL,Sing paling tak eling ki,NONE
+S03-T03-20102026.wav,41.05,50.84,S03,Jawa Solo,TRAVEL,"Bandarane Changi Airport kuwi wah, mantep tenan mantep tenan kuwi apik bianget, gede banget",NONE
+S03-T03-20102026.wav,51.59,54.3,S03,Jawa Solo,TRAVEL,Trus eem,NONE
+S03-T03-20102026.wav,55.6,57.19,S03,Jawa Solo,TRAVEL,Maksute nggo foto-foto apik lah,NONE
+S03-T03-20102026.wav,58.35,59.13,S03,Jawa Solo,TRAVEL,Trus,NONE
+S03-T03-20102026.wav,60.62,66.86,S03,Jawa Solo,TRAVEL,"Bar ning bandara kuwi yo ning hotel, leren sek, trus lanjut",NONE
+S03-T03-20102026.wav,67.45,73.82,S03,Jawa Solo,TRAVEL,"Nek ra salah eling ki, nek ra kliru ki ning, eee",NONE
+S03-T03-20102026.wav,74.87,80.42,S03,Jawa Solo,TRAVEL,"Merlion, patung merlion, tapi eee",NONE
+S03-T03-20102026.wav,81.55,88.44,S03,Jawa Solo,TRAVEL,"Mlaku, mronone mlaku seko eee hotele soale cerak",NONE
+S03-T03-20102026.wav,89.02,94.72,S03,Jawa Solo,TRAVEL,"Tapi sing mung- sing mlaku mung aku ro ibukku, liyane wegah",NONE
+S03-T03-20102026.wav,97.12,101.02,S03,Jawa Solo,TRAVEL,Trus eee,NONE
+S03-T03-20102026.wav,102.88,118.64,S03,Jawa Solo,TRAVEL,"Cerak e Merlion ki ono eee Marina Bay, yo kui mung eem pemandangan yo gedung-gedung e lah, kota-kota- gedung kotane Singapur sinh dhuwur-dhuwur kuwi sing menjulang",BACKGROUND_NOISE
+S03-T03-20102026.wav,121.13,123.08,S03,Jawa Solo,TRAVEL,Yo apik sih pas mbengi-mbengi,NONE
+S03-T03-20102026.wav,124.53,127.78,S03,Jawa Solo,TRAVEL,Trus ono eee,NONE
+S03-T03-20102026.wav,128.92,131.34,S03,Jawa Solo,TRAVEL,Pertunjukan kembang apine barang,NONE
+S03-T03-20102026.wav,132.05,140.52,S03,Jawa Solo,TRAVEL,"Kuwi apik sih kuwi koyo kok isoh ngono, pas kuwi gumun ngono kok isoh ngono yo kembang apine",NONE
+S03-T03-20102026.wav,141.56,142.23,S03,Jawa Solo,TRAVEL,Trus,NONE
+S03-T03-20102026.wav,144.14,147.95,S03,Jawa Solo,TRAVEL,Sesuk e dolan ning Universal Studio,NONE
+S03-T03-20102026.wav,149.75,154.38,S03,Jawa Solo,TRAVEL,"Yo foto-foto, yo mung mlaku-mlaku sih ning kono yo",NONE
+S03-T03-20102026.wav,156.38,164.18,S03,Jawa Solo,TRAVEL,"Karena panas dadi yo ora suwi lah ning Universal Studione, bar kuwi",TRUNCATED
+S03-T03-20102026.wav,165.78,178.6,S03,Jawa Solo,TRAVEL,Maem-maem ning koyo eee kantin karyawan ngono dadi luwih murah lah jatuhe,NONE
+S03-T03-20102026.wav,180.26,189.74,S03,Jawa Solo,TRAVEL,Mangan nasi hainam trus karo mangan nasi bebek panggang,NONE
+S03-T03-20102026.wav,189.99,194.203,S03,Jawa Solo,TRAVEL,"Nek ra salah inget, nek ra salah eling",COUGH
+S03-T03-20102026.wav,195.77,201.41,S03,Jawa Solo,TRAVEL,"Trus, yo opo yo, sing tak eling kuwi sih",NONE
+S03-T03-20102026.wav,201.68,212.6,S03,Jawa Solo,TRAVEL,"Nah, liburan liyane sing paling tak eling kuwi pas aku jik cilik, jik nek ra salah kelas limo SD pokokmen adhiku kuwi seh",TRUNCATED
+S03-T03-20102026.wav,213.46,219.36,S03,Jawa Solo,TRAVEL,"Eee bayek, seh cilik banget ngono, seh di- seh ning ndi-ndi ki digendong seh an",NONE
+S03-T03-20102026.wav,220.86,221.67,S03,Jawa Solo,TRAVEL,Trus,NONE
+S03-T03-20102026.wav,223.08,232.32,S03,Jawa Solo,TRAVEL,"Kuwi ki eee cah limo berarti bapak ibu aku adhiku karo mbah uti, mbah putri",NONE
+S03-T03-20102026.wav,232.95,240.95,S03,Jawa Solo,TRAVEL,"Kuwi ning Bali ning, aku ra eling jenenge Nusa Penida opo Nusa Dua, pokokmen kuwi ning",TRUNCATED
+S03-T03-20102026.wav,241.99,248.59,S03,Jawa Solo,TRAVEL,"Eee seko Bali ki kudu ngang- numpak prau sek mronone, yo mung setengah jam tok",NONE
+S03-T03-20102026.wav,249.3,266.13,S03,Jawa Solo,TRAVEL,"Nah kuwi, pas kuwi karena jik cilik aku jan wedi- wedi banyu banget dadi  nganti digendong ro bapak-bapak e midun prau nyebrang opo- nganti eee tepi pantaine, lucu banget sih",LAUGHTER
+S03-T03-20102026.wav,266.85,276.54,S03,Jawa Solo,TRAVEL,"Trus ning pulaune ki, eee ndelok ndelok eee hewan",NONE
+S03-T03-20102026.wav,277.4,286.45,S03,Jawa Solo,TRAVEL,"Koyo penyu, trus opo neh yo, pokokmen hewan-hewan sing ning tropikal pantai ngono lah, penyu, trus ono",TRUNCATED
+S03-T03-20102026.wav,289.25,290,S03,Jawa Solo,TRAVEL,Ikan,UNCLEAR_SPEECH
+S03-T03-20102026.wav,292.74,295.29,S03,Jawa Solo,TRAVEL,"Po neh yo, wes ra eling sih, kuwi tok sek tak eling",NONE
+S03-T03-20102026.wav,297.29,308.73,S03,Jawa Solo,TRAVEL,"Trus eem, sorene mangan seafood, nah kuwi jan enak tenan kuwi seafood- seafood e seger, fresh",NONE
+S03-T03-20102026.wav,309.86,312.38,S03,Jawa Solo,TRAVEL,Karena langsung seko laut e,NONE
+S03-T03-20102026.wav,313.42,321.77,S03,Jawa Solo,TRAVEL,"Trus ndelok eee sunset ning pinggir pantai wah tenan kuwi, apik tenan sih kuwi",NONE
+S03-T03-20102026.wav,321.9,328.12,S03,Jawa Solo,TRAVEL,"Yo mung, yo kuwi sih sing paling tak eling he he he",LAUGHTER
+S03-T04-20102026.wav,1.44,7.14,S03,Jawa Solo,WORK_EDUCATION,Aku eee ket TK nganti SMA kuwi ning Klaten,NONE
+S03-T04-20102026.wav,8.08,16.45,S03,Jawa Solo,WORK_EDUCATION,"Eem, TK, SD, SMP ne swasta neng SMA ne ning negri, SMA negri siji, SMANSA",NONE
+S03-T04-20102026.wav,17.03,30.92,S03,Jawa Solo,WORK_EDUCATION,"Eee, yo, yo ket cilik nganti saiki yo- maksute nganti SMA, yo rengking e selalu siji loro telu lah pokokmen top tiga",LAUGHTER
+S03-T04-20102026.wav,31.78,33.32,S03,Jawa Solo,WORK_EDUCATION,Yo biasane rengking siji,NONE
+S03-T04-20102026.wav,34.36,44.65,S03,Jawa Solo,WORK_EDUCATION,"Trus eee pas lulus SMA, ndelalahe ketompo SNBP, yo puji tuhan alhamdulillah",NONE
+S03-T04-20102026.wav,45.47,47.6,S03,Jawa Solo,WORK_EDUCATION,SNBP ning ITB,NONE
+S03-T04-20102026.wav,48.29,50.88,S03,Jawa Solo,WORK_EDUCATION,Pilihan siji langsung mlebu bleng,NONE
+S03-T04-20102026.wav,51.91,64.02,S03,Jawa Solo,WORK_EDUCATION,"Tapi yo mines e karna pas kae yo da mudeng meh neng ndi kuliah e yo wes lah sing penting- sing penting lulus wae lah, sing penting ketompo wae",NONE
+S03-T04-20102026.wav,64.97,70.72,S03,Jawa Solo,WORK_EDUCATION,"Yo jebul koyo ngene ki angel, tenan angel karna ketoke yo he salah jurusan ket awal",NONE
+S03-T04-20102026.wav,71.26,80.55,S03,Jawa Solo,WORK_EDUCATION,Trus eee yo karna wes semester pitu mosok yo meh metu dadi yo dalani wae,NONE
+S03-T04-20102026.wav,81.4,85.8,S03,Jawa Solo,WORK_EDUCATION,"Wis magang yoan, telung wulan nggo Kerja Praktek",NONE
+S03-T04-20102026.wav,86.3,97.73,S03,Jawa Solo,WORK_EDUCATION,"Magang e yo ning kene wes betah tenan dah ning Bandung ki, lha daripodo ngekos ning- ning luar Bandung nambah-nambahi ragat",NONE
+S03-T04-20102026.wav,99.09,113.26,S03,Jawa Solo,WORK_EDUCATION,"Trus magang e ngopo, magang e yo dadi Backend, nggawe aplikasi internal nggo perusahaan e, yo perusahaan e start up dadi yo ora sek terkenal banget lah",COUGH
+S03-T04-20102026.wav,115.47,122.28,S03,Jawa Solo,WORK_EDUCATION,"Yo tapi setidak e, wong-wong e do grapyak, wong-wong e wong jowo kabeh kebetulan, aku yo ra mudeng kok isoh koyo ngono",NONE
+S03-T04-20102026.wav,122.78,133.74,S03,Jawa Solo,WORK_EDUCATION,"Trus eem temen-temen magang yo eee do apikan, karyawan ning kono yo do apikan",NONE
+S03-T04-20102026.wav,134.37,141.5,S03,Jawa Solo,WORK_EDUCATION,Trus yo ra bosen lah ning kono meskipun yo tetep o neng ITB wae sing ngantor,NONE
+S03-T04-20102026.wav,141.91,144.65,S03,Jawa Solo,WORK_EDUCATION,Trus yo,NONE
+S03-T04-20102026.wav,145.79,151.83,S03,Jawa Solo,WORK_EDUCATION,Ketoke ra bakal njipuk magang sek nganti semester wolu,NONE
+S03-T04-20102026.wav,152.28,162.43,S03,Jawa Solo,WORK_EDUCATION,"Karna jan tenan mung nyusun proposal e marai utek budreg opo meneh nek yo nggawe anu ne tenanan, nggawe skripsine tenanan kan yo",LAUGHTER
+S03-T04-20102026.wav,163.57,167.69,S03,Jawa Solo,WORK_EDUCATION,"Tapi yo ra mudeng lah sesuk, delok wae semester ngarep",NONE
+S03-T04-20102026.wav,168.32,174.44,S03,Jawa Solo,WORK_EDUCATION,"Nek rejekine nggo magang yo magang, nek ora yo wis, ngono",NONE
+S04-T01-17102026.wav,1.70,4.30,S04,Jawa Timuran,INTRO,"Halo, kenalno jenengku [NAMA].",NONE
+S04-T01-17102026.wav,4.64,9.60,S04,Jawa Timuran,INTRO,Saiki aku lagi kuliah ning Institut Teknologi Bandung.,NONE
+S04-T01-17102026.wav,10.20,18.170,S04,Jawa Timuran,INTRO,"Kegiatanku saben dino yo ora adoh-adoh soko sinau, nggarap tugas, karo kegiatan-kegiatan liyane.",NONE
+S04-T01-17102026.wav,18.60,21.90,S04,Jawa Timuran,INTRO,"Kadang sibuk seh, tapi yo dinikmati ae.",NONE
+S04-T01-17102026.wav,23.10,25.00,S04,Jawa Timuran,INTRO,Aku asline soko Suroboyo.,NONE
+S04-T01-17102026.wav,25.90,29.10,S04,Jawa Timuran,INTRO,"Saiki ning Bandung, kuliah.",NONE
+S04-T01-17102026.wav,29.70,36.45,S04,Jawa Timuran,INTRO,Suasanane seh ning Bandung iki jelas yo adem dibanding Suroboyo.,NONE
+S04-T01-17102026.wav,37.18,47.40,S04,Jawa Timuran,INTRO,"Nek wis suwe manggon nang Bandung, yo biasane wis biasa karo cuacane, karo lingkungane, lan kebiasaan wong-wong sekitar.",NONE
+S04-T01-17102026.wav,50.00,55.00,S04,Jawa Timuran,INTRO,"Eee, aku seh biasane nganggo boso Indo.",NONE
+S04-T01-17102026.wav,56.30,61.30,S04,Jawa Timuran,INTRO,"Tapi yo kadang-kadang ono boso Jawane dikit, tergantung kancane sopo.",NONE
+S04-T01-17102026.wav,61.60,65.80,S04,Jawa Timuran,INTRO,"Nek kancane biasa nganggo boso Jowo, yo aku melu nganggo boso Jowo.",NONE
+S04-T01-17102026.wav,67.50,73.46,S04,Jawa Timuran,INTRO,"Nek ora paham biasane nganggo boso Indonesia seh, yo luwih gampang lah, wong wong Indonesia kok.",NONE
+S04-T01-17102026.wav,74.40,75.50,S04,Jawa Timuran,INTRO,Kadang yo campur.,NONE
+S04-T01-17102026.wav,78.00,83.60,S04,Jawa Timuran,INTRO,"Yo, aku ono logat Suroboyoan, kuwi kuwi khas banget.",NONE
+S04-T01-17102026.wav,84.30,88.13,S04,Jawa Timuran,INTRO,"Ngomonge rodo teges, terus ono tembung-tembung rek eee.",NONE
+S04-T01-17102026.wav,88.80,91.20,S04,Jawa Timuran,INTRO,Aku dewe nganggo logat iki.,NONE
+S04-T01-17102026.wav,91.70,98.80,S04,Jawa Timuran,INTRO,Kadang nek nyoba nga-[TRUNCATED] ngomong nganggo logat sing beda iku rodo aneh rasae yo.,NONE
+S04-T01-17102026.wav,99.00,101.60,S04,Jawa Timuran,INTRO,"Tapi yo, oke lah, bisa lah ya.",NONE
+S04-T01-17102026.wav,104.20,109.80,S04,Jawa Timuran,INTRO,"Nek wektu luang, aku senenge dolan, dolan catur.",NONE
+S04-T01-17102026.wav,110.60,117.40,S04,Jawa Timuran,INTRO,"Kadang nonton video juga, ngrungokno musik, dolan karo konco.",NONE
+S04-T01-17102026.wav,117.50,123.01,S04,Jawa Timuran,INTRO,"Tapi sing paling aku seneng seh turu, turu.",LAUGHTER
+S04-T01-17102026.wav,124.40,129.02,S04,Jawa Timuran,INTRO,"Ora kudu kegiatan sing penting banget, sing penting iso ngilangno rasa bosan.",NONE
+S04-T02-17102026.wav,0.90,8.00,S04,Jawa Timuran,DAILY,"Nek dino biasa aku biasane tangi jam enem, tapi yo ora mesti.",NONE
+S04-T02-17102026.wav,8.90,11.50,S04,Jawa Timuran,DAILY,Tergantung bengi sak durunge turu jam piro.,NONE
+S04-T02-17102026.wav,11.55,14.50,S04,Jawa Timuran,DAILY,Nek turu kemaleman yo tangine isih ngantuk banget.,NONE
+S04-T02-17102026.wav,16.90,19.40,S04,Jawa Timuran,DAILY,Akhire yo tangine rodo kesusu ngono.,NONE
+S04-T02-17102026.wav,20.00,29.10,S04,Jawa Timuran,DAILY,"Biasane aku menyang kamar mandi dhisik seh, terus adus, nyapno barang-barang kanggo kegiatan sedino iki.",NONE
+S04-T02-17102026.wav,29.90,32.70,S04,Jawa Timuran,DAILY,Nek isih ono wektu sarapan dhisik.,NONE
+S04-T02-17102026.wav,33.40,40.70,S04,Jawa Timuran,DAILY,"Sarapane yo sego karo endhog, roti, ngono lah sing ono ning omah.",NONE
+S04-T02-17102026.wav,41.40,46.60,S04,Jawa Timuran,DAILY,"Nek wis kesusu yo cuma, cuma ngombe terus langsung budal.",NONE
+S04-T02-17102026.wav,49.50,58.90,S04,Jawa Timuran,DAILY,"Awan biasane kanggo kegiatan kuliah seh, yo kuliah, ono tugas, nyoba ngrampungno siji-siji.",NONE
+S04-T02-17102026.wav,58.95,63.90,S04,Jawa Timuran,DAILY,"Tapi yo jujur eae, gampang keganggu iki ono hape.",NONE
+S04-T02-17102026.wav,64.90,70.70,S04,Jawa Timuran,DAILY,"Niat awale seh arep mriksa pesen sedelo, eh jebul malah keterusan ndelok video.",NONE
+S04-T02-17102026.wav,70.90,76.20,S04,Jawa Timuran,DAILY,"Pas ndelok jam lho kok wis suwe banget, yo mesti tau.",NONE
+S04-T02-17102026.wav,77.10,83.80,S04,Jawa Timuran,DAILY,Opo maneh nek tugas isine isih suwe tenggat waktune kadang mikir ah sesok ae lah ngono kan.,NONE
+S04-T02-17102026.wav,84.40,87.40,S04,Jawa Timuran,DAILY,"Tapi pas wis cedhak tenggat, wah bingung dewe.",NONE
+S04-T02-17102026.wav,87.60,93.40,S04,Jawa Timuran,DAILY,"Mulo saiki aku nyoba nyicil tugas luwih awal, kadang yo isih kudu nglawan rasa males.",NONE
+S04-T02-17102026.wav,95.70,103.80,S04,Jawa Timuran,DAILY,"Nek sore biasane ora ngapa-ngapain seh, yo kadang mangan, adus ngono.",NONE
+S04-T02-17102026.wav,104.50,109.80,S04,Jawa Timuran,DAILY,Nek isih ono wektu yo tugas sing durung rampung yo tak lanjutno maneh.,NONE
+S04-T02-17102026.wav,109.85,116.00,S04,Jawa Timuran,DAILY,"Tapi lek wis beres kabeh yo aku luwih seneng santai, nonton film, ngrungokno musik.",NONE
+S04-T02-17102026.wav,117.30,121.40,S04,Jawa Timuran,DAILY,"Nek bengi turu jam piro, ora mesti.",NONE
+S04-T02-17102026.wav,121.90,126.30,S04,Jawa Timuran,DAILY,Aku pengin turu luwih awal tapi kadang ono kerjaan sing durung rampung.,NONE
+S04-T02-17102026.wav,127.20,134.90,S04,Jawa Timuran,DAILY,"Kadang yo mergo kasikan nganggo hape, padahal sesuke kudu tangi isuk maneh.",NONE
+S04-T02-17102026.wav,136.00,141.70,S04,Jawa Timuran,DAILY,Mulo aku lagi nyoba ngurangi waktu dolanan bengi-bengi ben turuku luwih teratur.,NONE
+S04-T03-17102026.wav,0.90,5.70,S04,Jawa Timuran,TRAVEL,"Nek pas liburan kuliah, aku sakjane seneng loro-lorone.",NONE
+S04-T03-17102026.wav,6.70,14.20,S04,Jawa Timuran,TRAVEL,"Nek wis kesel mergo tugas numpuk, biasane pengin turu luwih suwe lan istirahat nang kos.",NONE
+S04-T03-17102026.wav,14.40,20.60,S04,Jawa Timuran,TRAVEL,"Tapi nek liburane rodo dowo, yo eman nek mung nang kamar terus.",NONE
+S04-T03-17102026.wav,21.70,29.70,S04,Jawa Timuran,TRAVEL,"Biasa aku nyoba dolan karo konco, golek panganan enak, menyang panggunan sing durung tau tak kunjungi.",NONE
+S04-T03-17102026.wav,31.00,36.10,S04,Jawa Timuran,TRAVEL,Liburan wingi aku dolan bareng konco menyang Lembang.,NONE
+S04-T03-17102026.wav,37.50,43.73,S04,Jawa Timuran,TRAVEL,Awale salah siji koncoku ngajak dolan mergo wis suwe awake dewe ora metu bareng.,NONE
+S04-T03-17102026.wav,44.20,53.78,S04,Jawa Timuran,TRAVEL,"Akhire rembukan arep menyang ngendi terus sepakat budhal esuk supaya ora kakean keno macet.",NONE
+S04-T03-17102026.wav,56.50,61.40,S04,Jawa Timuran,TRAVEL,"Eee, aku dewe budal kira-kira jam pitu esok.",NONE
+S04-T03-17102026.wav,62.20,67.80,S04,Jawa Timuran,TRAVEL,"Sakdurunge mangkat aku nyiapno jaket, eee, banyu ngombe, duwite.",NONE
+S04-T03-17102026.wav,68.90,74.90,S04,Jawa Timuran,TRAVEL,Aku numpak mobil bareng konco dadi ora perlu mikir transport dewe-dewe.,NONE
+S04-T03-17102026.wav,75.80,81.20,S04,Jawa Timuran,TRAVEL,"Nanging sak durunge budal, ono siji konco sing rodo suwe siap-siap.",NONE
+S04-T03-17102026.wav,81.80,87.20,S04,Jawa Timuran,TRAVEL,"Awake dewe wis ngenteni nang ngarep, jebul deweke isih adus.",NONE
+S04-T03-17102026.wav,87.30,89.70,S04,Jawa Timuran,TRAVEL,Yo wis pungkasane budal rodo telat.,NONE
+S04-T03-17102026.wav,92.70,102.95,S04,Jawa Timuran,TRAVEL,"Pas dhek Lembang, hawane kerasa luwih adem ketimbang nang tengah kutha Bandung.",BACKGROUND_NOISE
+S04-T03-17102026.wav,104.80,113.50,S04,Jawa Timuran,TRAVEL,"Aku seneng suasanane kaya ngono, mergo iso ngrasakno hawa seger lan ndelok pemandangan sing luwih ijo.",NONE
+S04-T03-17102026.wav,115.50,119.30,S04,Jawa Timuran,TRAVEL,Aku dewe mampir disik nang warung kanggo sarapan.,NONE
+S04-T03-17102026.wav,119.50,130.20,S04,Jawa Timuran,TRAVEL,"Aku pesen panganan anget, ombenan, soale hawa adem kuwi nggawe weteng iku luwih cepet luwe.",NONE
+S04-T03-17102026.wav,134.40,138.30,S04,Jawa Timuran,TRAVEL,Kedadeyan lucu ono.,NONE
+S04-T03-17102026.wav,139.50,146.80,S04,Jawa Timuran,TRAVEL,Jadi salah siji koncoku yakin nek dalan sing dipilih kuwi luwih cedhak.,NONE
+S04-T03-17102026.wav,148.10,152.50,S04,Jawa Timuran,TRAVEL,"Jebul sak wise dituruti, dalane malah muter adoh.",NONE
+S04-T03-17102026.wav,153.90,162.40,S04,Jawa Timuran,TRAVEL,"Yo miturutku ora masalah, mergo kedadeyan kaya ngono malah nggawe perjalanan luwih menarik.",NONE
+S04-T03-17102026.wav,162.90,173.70,S04,Jawa Timuran,TRAVEL,"Nek kabeh mlaku persis kaya rencana, yo mungkin ora ono cerita lucu ora sing iso dieling-eling sakwise mulih.",NONE
+S04-T04-17102026.wav,0.30,3.60,S04,Jawa Timuran,WORK_EDUCATION,Saiki aku kuliah nang Institut Teknologi Bandung.,NONE
+S04-T04-17102026.wav,3.60,6.60,S04,Jawa Timuran,WORK_EDUCATION,Jurusan Teknik Informatika.,NONE
+S04-T04-17102026.wav,6.60,16.56,S04,Jawa Timuran,WORK_EDUCATION,"Yo kegiatanku saben dino akeh hubungane karo komputer, pemrograman, cara nggawe program sing iso digunakno kanggo ngrampungno masalah.",NONE
+S04-T04-17102026.wav,16.77,25.94,S04,Jawa Timuran,WORK_EDUCATION,"Sakjane pas awal mlebu kuliah, aku wis ngerti nek jurusan iki bakal akeh tugas sing ono hubungane karo matematika.",NONE
+S04-T04-17102026.wav,26.70,33.09,S04,Jawa Timuran,WORK_EDUCATION,"Tapi sak wise dijalani, materine luwih akeh ketimbang sing tak bayangno.",NONE
+S04-T04-17102026.wav,34.91,42.36,S04,Jawa Timuran,WORK_EDUCATION,Salah siji alasane milih jurusan iki yo mergo aku seneng karo teknologi.,NONE
+S04-T04-17102026.wav,43.70,51.17,S04,Jawa Timuran,WORK_EDUCATION,Aku penasaran karo cara kerjae aplikasi lan saben dino tak gunakno.,NONE
+S04-T04-17102026.wav,51.30,56.77,S04,Jawa Timuran,WORK_EDUCATION,"Contone aplikasi ngerti opo sing diketik pengguno,",NONE
+S04-T04-17102026.wav,57.95,61.72,S04,Jawa Timuran,WORK_EDUCATION,kok iso komputer iku nindakake petungan sing akeh banget.,NONE
+S04-T04-17102026.wav,63.80,72.15,S04,Jawa Timuran,WORK_EDUCATION,"Soko roso penasaran kuwi aku dadi kepengin ngerti carane sistem komputer digawe, akhire yo milih Teknik Informatika.",NONE
+S04-T04-17102026.wav,72.30,80.70,S04,Jawa Timuran,WORK_EDUCATION,Mergo menurutku jurusan iki menehi kesempatan kanggo sinau bab kuwi kanthi luwih jero.,NONE
+S04-T04-17102026.wav,82.90,92.16,S04,Jawa Timuran,WORK_EDUCATION,"Nek ditakoni sing paling angel, mungkin pelajaran sing ono hubungane karo algoritma lan struktur data.",NONE
+S04-T04-17102026.wav,92.65,102.90,S04,Jawa Timuran,WORK_EDUCATION,"Soale nang kono aku ora cukup ngerti teori, aku kudu mikir langkah-langkah sing runtut supaya program sing tak gawe iso mlaku kanthi bener.",NONE
+S04-T04-17102026.wav,104.20,109.90,S04,Jawa Timuran,WORK_EDUCATION,Kadang masalah sing katon sederhana jebul nduwe akeh kemungkinan cara kanggo ngrampungnoe.,NONE
+S04-T04-17102026.wav,113.50,125.35,S04,Jawa Timuran,WORK_EDUCATION,"Nek ono tugas sing angel, biasane tak coba dewe dhisik. Aku moco maneh soale, terus mecah masalah gede dadi sawetara masalah cilik.",NONE
+S04-T04-17102026.wav,125.42,129.12,S04,Jawa Timuran,WORK_EDUCATION,Nek isih ora paham aku golek conto sing luwih sederhana.,NONE
+S04-T04-17102026.wav,129.30,135.164,S04,Jawa Timuran,WORK_EDUCATION,"Tapi nek wis suwe nyoba lan tetep buntu, aku biasane rembugan karo konco.",NONE
+S04-T04-17102026.wav,136.58,147.27,S04,Jawa Timuran,WORK_EDUCATION,"Miturutku sinau bareng kuwi migunani banget. Kadang aku wis mikir nganggo siji coro, jebul koncoku nduwe coro liyane sing luwih apik.",NONE
+S04-T04-17102026.wav,148.30,153.40,S04,Jawa Timuran,WORK_EDUCATION,"Nanging aku tetep nyoba mangerteni alasane, ora mung nyalin jawabane.",NONE
+S04-T04-17102026.wav,156.20,166.00,S04,Jawa Timuran,WORK_EDUCATION,Kuliah nang ITB iku yo sibuk. Mulo aku saiki nyoba nggawe cathetan tugas lan tenggat waktune.,NONE
+S04-T04-17102026.wav,166.50,173.50,S04,Jawa Timuran,WORK_EDUCATION,Biasane tak pilih tugas sing paling cedhek tenggate utowo sing butuh wektu paling suwe.,NONE
+S04-T04-17102026.wav,173.55,180.68,S04,Jawa Timuran,WORK_EDUCATION,"Cara iki ora mesti nggawe kabeh gampang, tapi paling ora aku ngerti opo sing kudu ditindakake luwih dhisik.",NONE
+S05-T01-20102026.wav,0.88,6.06,S05,Jawa Jogja,INTRO,"Sugeng enjing Bapak, Ibu, rencang-rencang sedaya.",NONE
+S05-T01-20102026.wav,6.80,11.84,S05,Jawa Jogja,INTRO,"Jenengku [NAMA], biasane aku dipanggil [NAMA] lah.",NONE
+S05-T01-20102026.wav,13.70,16.82,S05,Jawa Jogja,INTRO,"Umurku ki saiki wis rong puluh, rong puluh siji?",NONE
+S05-T01-20102026.wav,17.68,20.06,S05,Jawa Jogja,INTRO,Umurku saiki wis rong puluh siji taun.,NONE
+S05-T01-20102026.wav,20.60,26.90,S05,Jawa Jogja,INTRO,"Nah, soale aku kan lahir ki rong ewu lima ya, umurku rong puluh siji saiki.",NONE
+S05-T01-20102026.wav,27.52,31.66,S05,Jawa Jogja,INTRO,"Asalku, aku seko Kutha Jogja, ning Jawa.",NONE
+S05-T01-20102026.wav,32.06,42.88,S05,Jawa Jogja,INTRO,"Nah, saiki aku ki lagi kuliah ning jurusan Informatika nang Institut Teknologi Bandung, nang Bandung, nek kowe reti.",NONE
+S05-T01-20102026.wav,43.32,49.98,S05,Jawa Jogja,INTRO,"Nah, eee ning Bandung ki aku kuliah wis patang taun, arep, arep patang taun, wis arep lulus lah.",NONE
+S05-T01-20102026.wav,51.00,54.88,S05,Jawa Jogja,INTRO,"Nah, nang kuliah ki sakjane kuliahe lumayan abot.",NONE
+S05-T01-20102026.wav,54.88,66.56,S05,Jawa Jogja,INTRO,"Aku biasane ra iso, ra iso balik ning Jogja, ra iso balik nang omah, soale eee akeh lah kesibukane ning, ning Bandung.",NONE
+S05-T01-20102026.wav,67.22,73.18,S05,Jawa Jogja,INTRO,"Nah, iki saiki bar UTS, dadine aku iso balik lah, aku bisa balik.",NONE
+S05-T01-20102026.wav,75.42,82.90,S05,Jawa Jogja,INTRO,"Njur aku ki saiki wis nang Jogja patang, patang dina, ya patang dina.",NONE
+S05-T01-20102026.wav,84.36,92.20,S05,Jawa Jogja,INTRO,"Nah, eee sesuk aku bakal balik lagi nang Bandung buat kuliah, ngono.",NONE
+S05-T01-20102026.wav,94.62,100.10,S05,Jawa Jogja,INTRO,"Nah, kuliahe ki walaupun lumayan abot ya, tapi aku ki seneng ngono.",NONE
+S05-T01-20102026.wav,100.10,110.16,S05,Jawa Jogja,INTRO,"Soale aku seneng nang bidang Informatika, aku seneng ngoding, njut aku seneng nggawe-nggawe program ngono.",NONE
+S05-T01-20102026.wav,111.40,125.20,S05,Jawa Jogja,INTRO,"Nah, eee sakjane aku ki ning kuliahe abot, cuman aku ki sakjane eee sering bolos, aku, aku seneng bolos.",NONE
+S05-T01-20102026.wav,125.76,138.02,S05,Jawa Jogja,INTRO,"Soale eee selain kuliah, sakjane akeh ngono, akeh kegiatan-kegiatan liyane sing aku eee tekuni ngono.",NONE
+S05-T01-20102026.wav,139.74,148.16,S05,Jawa Jogja,INTRO,"Dadi ya kuliah ya kuliah, cuman aku ki ya seneng nggawe-nggawe liyane ngono.",NONE
+S05-T01-20102026.wav,149.76,161.38,S05,Jawa Jogja,INTRO,"Eee opo wae sih aku ya sebere ra mudheng, sing penting ngomong toh sampek tiga puluh menit, tiga puluh menit, telung, telung menit, telung menit.",NONE
+S05-T01-20102026.wav,162.24,166.70,S05,Jawa Jogja,INTRO,"Nah, cita-citaku ki eee aku pengen dadi wong sukses.",NONE
+S05-T01-20102026.wav,167.76,176.32,S05,Jawa Jogja,INTRO,"Soale nek aku dadi wong sukses, aku duwe, duwe opo jenenge, lali aku, ya ngono lah pokoke.",NONE
+S05-T02-20102026.wav,0.18,8.56,S05,Jawa Jogja,DAILY,"Dina-dinaku ki biasane diwiwiti nalika tangi esuk, kira-kira jam, jam pitu, jam pitu.",LAUGHTER
+S05-T02-20102026.wav,9.80,15.46,S05,Jawa Jogja,DAILY,"Jujur, jujur wae, nek ora ono weker, aku ki iso turu terus.",NONE
+S05-T02-20102026.wav,16.28,21.34,S05,Jawa Jogja,DAILY,"Mulane wekerku ki nganti ono telu, lan kadang ki kabeh tak pateni.",NONE
+S05-T02-20102026.wav,22.38,28.90,S05,Jawa Jogja,DAILY,"Nah, sakwise tangi, aku biasane adus, sarapan, banjur nyawang HP sedela.",NONE
+S05-T02-20102026.wav,28.90,34.64,S05,Jawa Jogja,DAILY,"Aku mriksa pesen, jadwal kuliah, lan tugas sing kudu rampung dina iku.",NONE
+S05-T02-20102026.wav,35.18,42.42,S05,Jawa Jogja,DAILY,"Nek sarapan, aku seneng mangan gudeg, soale aku ning Jogja kan, aku mangan gudeg.",NONE
+S05-T02-20102026.wav,43.36,46.32,S05,Jawa Jogja,DAILY,"Njut bar kuwi, aku ki mangkat kuliah.",NONE
+S05-T02-20102026.wav,46.74,54.50,S05,Jawa Jogja,DAILY,"Nek ono kelas, aku ki ya mlebu kelas kadang, kadang ya mbolos, ngrungokke dosen, lan nyatet sing penting-penting.",NONE
+S05-T02-20102026.wav,54.92,61.98,S05,Jawa Jogja,DAILY,"Nah, nek kelase kosong, aku biasane nggarap tugas ing kafe-kafe ngono.",NONE
+S05-T02-20102026.wav,62.40,70.58,S05,Jawa Jogja,DAILY,"Nah, tugas Informatika ki ora ono mandeke, mesti ono terus, saben minggu ki mesti ono wae sing kudu digarap ngono.",NONE
+S05-T02-20102026.wav,72.48,77.32,S05,Jawa Jogja,DAILY,"Njut lanjut awan, pas awan ki aku mangan siang karo konco-konco.",NONE
+S05-T02-20102026.wav,77.76,86.64,S05,Jawa Jogja,DAILY,"Nah, kadang mung ngobrol sing ora jelas, nanging kuwi ki sing nggawe suasana dadi santai ngono, soale kan ono konco-konco.",NONE
+S05-T02-20102026.wav,87.10,94.20,S05,Jawa Jogja,DAILY,"Nah, sakwise kuwi, aku ki bali nggarap proyek-proyek eee pribadi, proyek-proyek pribadi.",NONE
+S05-T02-20102026.wav,94.20,108.32,S05,Jawa Jogja,DAILY,"Aku nggarap tugas akhir karo eee gawean-gawean liyane lah, gawean-gawean liyane sing aku senengi, koyo, koyo opo ya, ya ngono lah, ono lah ngono.",NONE
+S05-T02-20102026.wav,109.08,118.16,S05,Jawa Jogja,DAILY,"Nah, njut sore, aku ki biasane ngaso, ngaso sedela, kadang olahraga, kadang mlaku-mlaku tok ngilangi stres.",NONE
+S05-T02-20102026.wav,118.78,124.20,S05,Jawa Jogja,DAILY,"Nek lagi ora kesel ki, aku ya seneng ngopi karo konco-konco.",NONE
+S05-T02-20102026.wav,125.70,134.12,S05,Jawa Jogja,DAILY,"Njut eee ya ngopine ya ngobrol bab opo-opo wae ngono, seko tugas nganti bab sing ora penting babar blas.",NONE
+S05-T02-20102026.wav,134.88,143.02,S05,Jawa Jogja,DAILY,"Nah, bengi aku ki mangan toh, kan nek bengi kan mangan, njut neruske nggarap opo sing durung rampung.",NONE
+S05-T02-20102026.wav,143.44,149.90,S05,Jawa Jogja,DAILY,"Nek lagi semangat, aku iso nggarap nganti wengi, nanging aku ya nyoba ngatur ngono supaya ora kebacut.",NONE
+S05-T02-20102026.wav,150.86,156.12,S05,Jawa Jogja,DAILY,"Soale nek kurang turu kan esuke malah ra iso mikir ya, nah ngono.",NONE
+S05-T02-20102026.wav,159.12,167.42,S05,Jawa Jogja,DAILY,"Sakdurunge turu, aku biasane nonton-tontonan utawa eee ngrungokke lagu sedela.",NONE
+S05-T02-20102026.wav,168.00,170.42,S05,Jawa Jogja,DAILY,Kuwi wektu kanggo ngilangi kesel sakdinane.,NONE
+S05-T02-20102026.wav,171.12,177.58,S05,Jawa Jogja,DAILY,"Nah, njur turu, bar kuwi eee ya, ya turu ya turu.",NONE
+S05-T02-20102026.wav,179.04,183.30,S05,Jawa Jogja,DAILY,"Nah, kurang lebih ngono lah eee gambaran keseharianku, keseharianku.",NONE
+S05-T02-20102026.wav,184.30,188.70,S05,Jawa Jogja,DAILY,"Ra, ra istimewa, tapi aku tetep seneng ngono.",NONE
+S05-T02-20102026.wav,189.78,195.92,S05,Jawa Jogja,DAILY,"Saben dina ono wae sing iso disinaoni, lan saben dina ono wae lakon sing lucu, ngono.",NONE
+S05-T03-20102026.wav,0.14,6.82,S05,Jawa Jogja,TRAVEL,"Wingi, aku ki lagi wae bali seko Lembang, lan aku kepengin cerita sithik.",NONE
+S05-T03-20102026.wav,7.98,10.50,S05,Jawa Jogja,TRAVEL,Dolan iki sakjane ora direncanakke tenan.,NONE
+S05-T03-20102026.wav,11.14,18.42,S05,Jawa Jogja,TRAVEL,"Wiwitane mung omong-omongan karo konco, lak koyo, ""Ayo ngadem sedela,"" ngono kan.",NONE
+S05-T03-20102026.wav,18.94,22.48,S05,Jawa Jogja,TRAVEL,"Nah, ora nganti rong dina wis budhal tenan aku karo koncoku.",NONE
+S05-T03-20102026.wav,23.14,26.98,S05,Jawa Jogja,TRAVEL,"Nah, seko Bandung kita mangkat esuk-esuk.",NONE
+S05-T03-20102026.wav,27.44,34.54,S05,Jawa Jogja,TRAVEL,"Dalane ki lumayan macet, nanging pas wis mlebu dalan munggah menyang Lembang, wah, hawane langsung bedo.",NONE
+S05-T03-20102026.wav,35.18,39.68,S05,Jawa Jogja,TRAVEL,"Adem, ayem, lan akeh wit pinus ing pinggir dalan.",NONE
+S05-T03-20102026.wav,40.40,45.48,S05,Jawa Jogja,TRAVEL,"Aku nganti mbukak kaca jendela ngono toh, mung kanggo ngrasakake hawane.",NONE
+S05-T03-20102026.wav,46.34,53.28,S05,Jawa Jogja,TRAVEL,"Njut dhisik-dhisik kita ki mampir, kita ki mampir ing warung ya, warung, warung pinggir dalan ngono.",NONE
+S05-T03-20102026.wav,53.82,56.30,S05,Jawa Jogja,TRAVEL,Aku pesen jagung bakar karo wedang bandrek.,NONE
+S05-T03-20102026.wav,57.00,59.72,S05,Jawa Jogja,TRAVEL,"Jagunge anget, legi, lan rodok pedhes.",NONE
+S05-T03-20102026.wav,60.24,64.04,S05,Jawa Jogja,TRAVEL,"Bandreke ki ngangeti awak, pas banget kanggo hawa pegunungan.",NONE
+S05-T03-20102026.wav,64.52,67.28,S05,Jawa Jogja,TRAVEL,"Aku iso mangan nganti telung jagung, ora ngapusi tenan.",NONE
+S05-T03-20102026.wav,67.98,74.92,S05,Jawa Jogja,TRAVEL,"Ya banjur kita menyang kebon stroberi, aku iso metik dhewe dadi ora mung tuku.",NONE
+S05-T03-20102026.wav,75.48,78.02,S05,Jawa Jogja,TRAVEL,"Wiwitane ki isih sopan, mung metik sithik-sithik.",NONE
+S05-T03-20102026.wav,78.64,84.66,S05,Jawa Jogja,TRAVEL,"Suwe-suwe aku malah koyo, malah koyo bocah, metik, ngresiki ing klambi, banjur langsung dipangan.",NONE
+S05-T03-20102026.wav,85.06,86.76,S05,Jawa Jogja,TRAVEL,Rasane ki kecut-kecut seger ngono.,NONE
+S05-T03-20102026.wav,87.40,90.76,S05,Jawa Jogja,TRAVEL,Kancaku malah ngguyu soale lambeku abang kabeh.,NONE
+S05-T03-20102026.wav,92.34,97.80,S05,Jawa Jogja,TRAVEL,"Njut pas awan, kita ki menyang Gunung Tangkuban Perahu jenenge, nek kowe reti.",NONE
+S05-T03-20102026.wav,97.80,103.48,S05,Jawa Jogja,TRAVEL,"Aku demen banget karo pemandangane, ono kawah gedhe sing metu kabut putih lan ambune blerang.",NONE
+S05-T03-20102026.wav,103.98,106.34,S05,Jawa Jogja,TRAVEL,Hawane adem nganti tanganku rodok kaku.,NONE
+S05-T03-20102026.wav,107.16,115.16,S05,Jawa Jogja,TRAVEL,"Kita lak foto-foto ngono toh, ngobrol, lan mung lungguh nyawang gunung, aku mikir, ""Wah, apik tenan ciptaane Gusti.""",NONE
+S05-T03-20102026.wav,115.98,121.78,S05,Jawa Jogja,TRAVEL,"Njut pas sore-sore, kita mampir ing panggonan sing akeh jajanan ngono.",NONE
+S05-T03-20102026.wav,122.34,126.52,S05,Jawa Jogja,TRAVEL,Aku nyoba susu murni anget lan roti bakar.,NONE
+S05-T03-20102026.wav,127.44,138.28,S05,Jawa Jogja,TRAVEL,"Pancen sederhana sebenernya, cuman nanging kan nalika hawane adem, panganan koyo ngono kuwi rasane luwih enak ngono tinimbang panganan restoran.",NONE
+S05-T03-20102026.wav,139.06,146.44,S05,Jawa Jogja,TRAVEL,"Nah, pas bengi, kita ki ra langsung bali, kita lungguh ning kafe cilik sing ono lampu-lampune.",NONE
+S05-T03-20102026.wav,147.14,150.04,S05,Jawa Jogja,TRAVEL,Hawane soyo adem nanging suasanane tentrem.,NONE
+S05-T03-20102026.wav,150.46,157.30,S05,Jawa Jogja,TRAVEL,"Aku ngerti, kadang wong ki butuh panggonan sing ora rame, mung kanggo ngaso lan ngobrol karo konco.",NONE
+S05-T03-20102026.wav,157.84,164.22,S05,Jawa Jogja,TRAVEL,"Dolan ki ora larang-larang tenan, ora ono sing rumit lah acarane, nanging aku bali karo ati seger.",NONE
+S05-T04-20102026.wav,0.44,6.52,S05,Jawa Jogja,WORK_EDUCATION,"Saiki aku isih dadi mahasiswa Informatika ing ITB, aku masih mahasiswa.",NONE
+S05-T04-20102026.wav,6.96,11.88,S05,Jawa Jogja,WORK_EDUCATION,Aku lagi ono ing semester-semester pungkasan lan lagi nggarap tugas akhir.,NONE
+S05-T04-20102026.wav,12.50,21.98,S05,Jawa Jogja,WORK_EDUCATION,"Topik sing tak pilih iku eee piye ya, intine ki carane nggawe basis data kuwi luwih cepet nganggo kolah pitakon.",NONE
+S05-T04-20102026.wav,22.88,32.94,S05,Jawa Jogja,WORK_EDUCATION,"Aku nyoba nggabungke kecerdasan buatan supaya si sistem iki iso ngira-ngira ngono, cara paling irit kanggo njupuk data iku piye.",NONE
+S05-T04-20102026.wav,33.58,40.78,S05,Jawa Jogja,WORK_EDUCATION,"Nah, njut mungkin ono sing mikir, ""Kok susah-susah temen,"" ngono kan, nanging nyatane topik iki nggawe aku penasaran.",NONE
+S05-T04-20102026.wav,41.30,46.70,S05,Jawa Jogja,WORK_EDUCATION,"Soale basis data kuwi ono ing endi-endi, seko aplikasi cilik nganti sistem gedhe.",NONE
+S05-T04-20102026.wav,47.16,50.68,S05,Jawa Jogja,WORK_EDUCATION,"Nek iso nggawe luwih cepet, mesti akeh sing diuntungke.",NONE
+S05-T04-20102026.wav,51.48,55.30,S05,Jawa Jogja,WORK_EDUCATION,"Nah, saliyane kuliah, aku ki ya nggarap pegawean nyata.",NONE
+S05-T04-20102026.wav,55.30,65.56,S05,Jawa Jogja,WORK_EDUCATION,"Aku tau melu ngembangke pembantu pinter berbasis kecerdasan buatan kanggo sawijining layanan, lan nggarap bagian mburine nganggo basa pemrograman sing wis umum ngono.",NONE
+S05-T04-20102026.wav,66.24,71.00,S05,Jawa Jogja,WORK_EDUCATION,Pengalaman kuwi nggawe aku ngerti bedane ilmu ing kelas karo kerja ing lapangan.,NONE
+S05-T04-20102026.wav,71.00,77.20,S05,Jawa Jogja,WORK_EDUCATION,"Ing kelas ki kabeh rapi, ing lapangan ono wae masalah sing ora ono ing buku.",NONE
+S05-T04-20102026.wav,78.30,87.32,S05,Jawa Jogja,WORK_EDUCATION,"Nah, njut aku ki ya melu lomba, lomba ngono, koyo lomba peta digital lan lomba rancangan usaha ngono.",NONE
+S05-T04-20102026.wav,87.76,97.50,S05,Jawa Jogja,WORK_EDUCATION,"Nah, pas lomba, aku ki kudu mikir cepet, soale eee kan cepet, makarya bareng kelompok, lan ngaturake gagasan ing ngarepe juri.",NONE
+S05-T04-20102026.wav,98.00,102.90,S05,Jawa Jogja,WORK_EDUCATION,"Kadang kesel, kadang stres, tapi ya pengalaman kuwi larang regane.",NONE
+S05-T04-20102026.wav,104.60,112.30,S05,Jawa Jogja,WORK_EDUCATION,"Njut eee menurut aku, bab sing paling tak sinaoni seko kuliah lan pegawean ki ngene, ora ono sing instan.",NONE
+S05-T04-20102026.wav,113.28,120.68,S05,Jawa Jogja,WORK_EDUCATION,"Soale nggawe sistem sing apik kuwi butuh wektu, kesabaran, lan ya kudu gelem salah.",NONE
+S05-T04-20102026.wav,121.14,125.38,S05,Jawa Jogja,WORK_EDUCATION,Aku ki kerep banget nemoni kleru ing sing nggawe aku pengen nyerah ngono kan.,NONE
+S05-T04-20102026.wav,126.08,129.12,S05,Jawa Jogja,WORK_EDUCATION,"Nanging nek wis kasil mlaku, rasane ki lega tenan.",NONE
+S05-T04-20102026.wav,129.56,138.38,S05,Jawa Jogja,WORK_EDUCATION,"Nah, sakwise lulus, aku ki pengen eee nggawe ing bidang sing ono hubungane karo kecerdasan buatan lan pengembangan aplikasi.",NONE
+S05-T04-20102026.wav,139.20,142.32,S05,Jawa Jogja,WORK_EDUCATION,Aku ya pengen sinau luwih dhuwur nek ono kesempatan.,NONE
+S05-T04-20102026.wav,142.92,150.66,S05,Jawa Jogja,WORK_EDUCATION,"Soale bidang iki ki owah-owahan cepet, aku kudu terus sinau supaya ora ketinggalan, ngono.",NONE
+S05-T04-20102026.wav,151.12,162.94,S05,Jawa Jogja,WORK_EDUCATION,"Nah, aku percaya lah nek pendidikan lan pengalaman kuwi kudu mlaku bareng, nggak cukup mung pinter ing teori, nanging juga kudu iso nggawe sing nyata.",NONE
+S05-T04-20102026.wav,163.58,170.26,S05,Jawa Jogja,WORK_EDUCATION,"Nah, mugi-mugi aku bisa lanjut berkembang lan migunani kanggo wong liya.",NONE
+S06-T01-20102026.wav,1.49,3.56,S06,Jawa Jogja,INTRO,"Halo konco-konco kabeh, kenalake jenengku [NAMA].",NONE
+S06-T01-20102026.wav,3.56,6.68,S06,Jawa Jogja,INTRO,"Umurku rolikur tahun, asalku seko Jogja.",NONE
+S06-T01-20102026.wav,6.68,12.30,S06,Jawa Jogja,INTRO,Aku saiki lagi kuliah ning jurusan Teknik Sipil UGM angkatan rong ewu telulikur.,NONE
+S06-T01-20102026.wav,12.30,15.90,S06,Jawa Jogja,INTRO,"Kuliah lumayan abot, nanging aku seneng tenan karo bidang iki.",NONE
+S06-T01-20102026.wav,15.90,18.92,S06,Jawa Jogja,INTRO,Sejane aku iki wong sing ora iso meneng.,NONE
+S06-T01-20102026.wav,18.92,23.20,S06,Jawa Jogja,INTRO,"Kuliah yo kuliah, nanging aku yo seneng nggawe-nggawe projekan.",NONE
+S06-T01-20102026.wav,23.20,28.80,S06,Jawa Jogja,INTRO,Sing paling sering tak gara akhir-akhir iki ya iku babagan transportasi.,NONE
+S06-T01-20102026.wav,28.80,32.06,S06,Jawa Jogja,INTRO,Teknik sipil nanging bidang e transportasi.,NONE
+S06-T01-20102026.wav,32.06,41.54,S06,Jawa Jogja,INTRO,"Dadi ning transportasi iki, adewe sinau babagan sistem transportasi, perkerasan karo perancangan.",NONE
+S06-T01-20102026.wav,41.54,46.66,S06,Jawa Jogja,INTRO,"Tapi nek saiki aku ning bagian sistem e, aku lagi melok projekan dosen.",NONE
+S06-T01-20102026.wav,46.66,52.84,S06,Jawa Jogja,INTRO,Dadi koyo neliti tentang ekosistem transportasi online ning Indonesia.,NONE
+S06-T01-20102026.wav,52.84,66.32,S06,Jawa Jogja,INTRO,"Kuwi engko output e jurnal Q1, Q2, terus press release utawa opo jenenge kuwi, warto, berita karo policy brief.",NONE
+S06-T01-20102026.wav,66.32,77.00,S06,Jawa Jogja,INTRO,"Dadi koyo kadewe nggawe rekomendasi peraturan ning pemerintah menteri-menteri ngono lah terkait hasil data survei transportasi online iki mau, hasil analisis e.",NONE
+S06-T01-20102026.wav,78.12,83.04,S06,Jawa Jogja,INTRO,"Kuwi wis mlaku seko Januari tekan saiki lah, lumayan wis pirang wulan yo iku yo.",NONE
+S06-T01-20102026.wav,84.34,98.16,S06,Jawa Jogja,INTRO,"Terus selain kuwi aku yo tau proyekan babagan struktur yo tau, analisis struktur, pemutihan rumah sakit, analisis kekuatan struktur ruko yo tau.",NONE
+S06-T01-20102026.wav,98.16,101.58,S06,Jawa Jogja,INTRO,"Dadi asisten dosen yo sering, te-tepo jenenge",NONE
+S06-T01-20102026.wav,102.62,110.52,S06,Jawa Jogja,INTRO,"bayaran ngono sering kan penak. Yo opo wae babagan teknik sipil tak lakonilah, tapi nek spesialisku dewe ki yo ning teknik sipil.",NONE
+S06-T01-20102026.wav,112.22,115.30,S06,Jawa Jogja,INTRO,"Nek jare konco-konco aku iki wonge kalem, jarene.",NONE
+S06-T01-20102026.wav,115.30,118.96,S06,Jawa Jogja,INTRO,Nanging nek wis ngomong kang teknik sipil kadang ra mandek-mandek.,NONE
+S06-T01-20102026.wav,118.96,123.20,S06,Jawa Jogja,INTRO,"Mulane ono sik ngomong aku iki cerewet yo ra popo, aku ngerti jane.",NONE
+S06-T01-20102026.wav,123.20,130.38,S06,Jawa Jogja,INTRO,"Nek waktu lengger aku seneng ngegambar, ngopi, dolan, nonton film, dolan game,",NONE
+S06-T01-20102026.wav,131.44,134.22,S06,Jawa Jogja,INTRO,"utawa olahraga, ngepit aku saiki, ngepit-ngepit.",NONE
+S06-T01-20102026.wav,134.22,142.42,S06,Jawa Jogja,INTRO,"Aku percaya urip kuwi kudu imbang, ora mung ngarep tugas terus, nanging yo kudu ngaso supaya pikiran tetep seger lan waras.",NONE
+S06-T01-20102026.wav,142.42,154.32,S06,Jawa Jogja,INTRO,"Cita-cita kuwi ra muluk-muluk, aku pengen dadi wong sing migunani, sing iso nggawe inovasi lah, nggo mbantu wong akeh, khususnya ning bidang teknik sipil.",NONE
+S06-T01-20102026.wav,154.32,156.72,S06,Jawa Jogja,INTRO,Nek ora sinau yo bakal ketinggalan jan e.,NONE
+S06-T01-20102026.wav,157.88,164.94,S06,Jawa Jogja,INTRO,Aku seneng kenalan karo wong anyar. Saben ketemu wong anyar mesti ono ae sing iso dadi pelajaran utawa malah dadi konco sing apik.,NONE
+S06-T01-20102026.wav,164.94,176.22,S06,Jawa Jogja,INTRO,"Dadi nek kepengen ngobrol teknik sipil, babagan transportasi, kuliah utawa wong pe-[TRUNCATED] utawa me-[TRUNCATED] pengen dolan bareng, ya rasa-rasa sungkan lah.",NONE
+S06-T01-20102026.wav,177.26,184.50,S06,Jawa Jogja,INTRO,"Mungkin sakmono wae perkenalane, matur nuwun sing wis ngrungokke, nek ono kurang e tak nuwun pangapuro, salam kenal kabeh.",NONE
+S06-T02-20102026.wav,0.00,6.70,S06,Jawa Jogja,DAILY,Njok dino-dino kuwi biasane diwiwiti nalika tangi isuk kira-kira jammm pitu lah.,NONE
+S06-T02-20102026.wav,6.70,9.72,S06,Jawa Jogja,DAILY,"Jujur wae nek ora ono alarm, aku iso turu terus.",NONE
+S06-T02-20102026.wav,9.72,13.06,S06,Jawa Jogja,DAILY,Mulane alarmku nganti ono telu lan kadang kabeh tak pateni.,NONE
+S06-T02-20102026.wav,13.06,18.66,S06,Jawa Jogja,DAILY,"Sakwise tangi, aku biasane adus, sarapan, banjur gawe HP sedela.",LAUGHTER
+S06-T02-20102026.wav,18.66,28.56,S06,Jawa Jogja,DAILY,"Aku ngecek, ngecek iki opo jenenge pesana, pesen-pesen, ngecek HP, cek WA ngono, jadwal kuliah, terus tugas sing kudu rampung ning dino kuwi.",NONE
+S06-T02-20102026.wav,28.56,38.56,S06,Jawa Jogja,DAILY,"Nek sarapan aku seneng mangan sega, pastine, bubur tau, gudeg, nah, lan yo kabeh wes seneng lah.",NONE
+S06-T02-20102026.wav,38.56,43.70,S06,Jawa Jogja,DAILY,"Njok, aku mangat kuliah, nek ono kelas aku mlebu kelas, ngrungokke dosen, lan nyatet sing penting.",NONE
+S06-T02-20102026.wav,43.70,51.52,S06,Jawa Jogja,DAILY,"Nek kelas iki ora ono, aku biasane nggarap tugas ning cafe, nek ra ning laboratorium bahan bangunan.",NONE
+S06-T02-20102026.wav,51.52,61.66,S06,Jawa Jogja,DAILY,"Nah, tugas sing teknik sipil kuwi iki ra ana mandeg e. Saben minggu mesti ana wae sing kudu digarap, yo akeh lah, projikan ngono, capstone design, akeh lah pokoke.",NONE
+S06-T02-20102026.wav,62.52,72.46,S06,Jawa Jogja,DAILY,"Awon aku mangan karo konco-konco, kadang mung ngobrol sing ora jelas, nanging kuwi sing nggawe suasana dadi santai, kepenak.",NONE
+S06-T02-20102026.wav,72.46,90.56,S06,Jawa Jogja,DAILY,"Sakwise iku aku bali nggarap proyek, aku nggarap tugas akhir, uga proyek-proyek liyane sing tak senengi, kayata nggawe sistem mengenai transportasi utawa melanjutkan riset, pe-update-an riset sing kudu dipaparno ning dosen sesuke, yo ngono lah.",NONE
+S06-T02-20102026.wav,90.56,95.50,S06,Jawa Jogja,DAILY,"Sore aku biasane ngaso sedela, kadang olahraga, kadang mung mlaku-mlaku ngurangi stres.",NONE
+S06-T02-20102026.wav,95.50,98.94,S06,Jawa Jogja,DAILY,"Nek lagi ora kesel, aku seneng ngopi karo konco-konco.",NONE
+S06-T02-20102026.wav,98.94,102.96,S06,Jawa Jogja,DAILY,"Ngobrol bab opo wae, seko tugas nanti bab sing ora penting babar blas.",NONE
+S06-T02-20102026.wav,102.96,107.74,S06,Jawa Jogja,DAILY,"Bengi, aku mangan bengi, banjur neruske nggarap opo sing durung rampung.",NONE
+S06-T02-20102026.wav,107.74,111.02,S06,Jawa Jogja,DAILY,"Nek lagi semangat, aku iso nggarap nganti wengi, nganti esuk bahkan.",NONE
+S06-T02-20102026.wav,111.02,118.82,S06,Jawa Jogja,DAILY,Mangane aku yo nyoba ngatur supaya ora kebacut amarga nek kurang turu esuke malah gak iso mikir lan ngantuk pol.,NONE
+S06-T02-20102026.wav,119.78,125.88,S06,Jawa Jogja,DAILY,"Sakdurunge turu, aku biasane nonton video utawa ngrungokke musik sedela.",NONE
+S06-T02-20102026.wav,125.88,134.22,S06,Jawa Jogja,DAILY,"Kuwi wektu kanggo ngurangi kesel sakdinane, banjur turu lan ngarep-arep sesuk luwih apik tinimbang dino iki.",NONE
+S06-T02-20102026.wav,134.22,138.30,S06,Jawa Jogja,DAILY,"Kuwi gambaran keseharianku ya, biasa wae lah, ora istimewa, nanging aku seneng.",NONE
+S06-T02-20102026.wav,138.30,142.70,S06,Jawa Jogja,DAILY,"Saben dina ono sing iso disinaoni, lan saben dina ono wae lakon sing cu-[TRUNCATED]",NONE
+S06-T02-20102026.wav,142.70,145.62,S06,Jawa Jogja,DAILY,kejadian-kejadian mblukutuk ngono lah.,NONE
+S06-T03-20102026.wav,0.08,5.26,S06,Jawa Jogja,TRAVEL,Wektu kepungkur aku tau lungo dolan menyang Kaliurang.,NONE
+S06-T03-20102026.wav,5.26,8.84,S06,Jawa Jogja,TRAVEL,Nek ra ya ning Parangtritis apa ning Gunung Kidul ngalah.,NONE
+S06-T03-20102026.wav,8.84,13.38,S06,Jawa Jogja,TRAVEL,Iki dolan sing paling tak elingi mergo akeh banget kedadean sing ora direncanake.,NONE
+S06-T03-20102026.wav,14.78,20.72,S06,Jawa Jogja,TRAVEL,"Awale aku lan konco, konco mung omongan iseng, ""Piye nek dolan?"" ngono.",NONE
+S06-T03-20102026.wav,20.72,22.96,S06,Jawa Jogja,TRAVEL,"""Piye nek dolan?"" ngono.",NONE
+S06-T03-20102026.wav,22.96,38.44,S06,Jawa Jogja,TRAVEL,"Ora ono rencana sing iso kuwi malah dadi tenanan. Mung sedina rong dina sakdurunge, nak dhewe wis siap-siap ngemas klambi, ngemas panganan, ngemas kabehane pokoke, lan golek info panggonan panggonan sing apik.",NONE
+S06-T03-20102026.wav,38.44,44.54,S06,Jawa Jogja,TRAVEL,"Tekan hari H, nak di budal esuk-esuk toh, hawane sik adem, dalane durung rame.",NONE
+S06-T03-20102026.wav,44.54,48.92,S06,Jawa Jogja,TRAVEL,"Ing dalan nak di mampir tuku jajanan, panganan, lan ora kroso wis tekan.",NONE
+S06-T03-20102026.wav,48.92,55.08,S06,Jawa Jogja,TRAVEL,"Nalingo ndelok pemandangane, yo, aku langsung kaget, uwapik pol.",NONE
+S06-T03-20102026.wav,56.10,59.52,S06,Jawa Jogja,TRAVEL,"Kan, kan Kaliurang kuwi kan luas, kon ndhuwur apik ya, nah",NONE
+S06-T03-20102026.wav,60.88,70.86,S06,Jawa Jogja,TRAVEL,"Ono kedadean sing lucu, nak dhewe sempet kesasar, mergo ngandelake Google Maps sing jebule nuntun menyang dalan sing ora cocok, jan, jan kucluk lah.",NONE
+S06-T03-20102026.wav,70.86,73.01,S06,Jawa Jogja,TRAVEL,Mbuh piye dalane malah dadi sempit.,NONE
+S06-T03-20102026.wav,73.01,77.56,S06,Jawa Jogja,TRAVEL,Cuk malah iki konco ku kepeleset ning kono.,NONE
+S06-T03-20102026.wav,77.56,82.58,S06,Jawa Jogja,TRAVEL,"Nanging malah kuwi sing gawe dolan iki ora dilalekke. Saiki nek dielingi, aku sing ngguyu dewe.",NONE
+S06-T03-20102026.wav,82.58,84.52,S06,Jawa Jogja,TRAVEL,Jan kepeleset iki ra umum.,NONE
+S06-T03-20102026.wav,84.52,88.40,S06,Jawa Jogja,TRAVEL,"Wes dalane sempit, dee malah kepeleset, kepungkur karo sak motor-motore.",NONE
+S06-T03-20102026.wav,89.58,92.50,S06,Jawa Jogja,TRAVEL,Aku uga nyoba panganan khas sing kono.,NONE
+S06-T03-20102026.wav,92.50,100.24,S06,Jawa Jogja,TRAVEL,"Ya kan ning Jogja, panganan khas e gudeg, ya opo sih. Ning ya nek ra mangan bakpia, paling ku rasane enak pol.",NONE
+S06-T03-20102026.wav,100.24,103.50,S06,Jawa Jogja,TRAVEL,"Nek ora kelingan ngirit, aku iso nambah nganti kaping pindho.",NONE
+S06-T03-20102026.wav,103.50,108.18,S06,Jawa Jogja,TRAVEL,"Panganan lokal ku pancen kudu dicoba, mergo kuwi sing nuduhake ciri khas daerah.",NONE
+S06-T03-20102026.wav,108.18,112.12,S06,Jawa Jogja,TRAVEL,"Karo, biasane nek gunung, Gunung Kidul ki pangane walang.",NONE
+S06-T03-20102026.wav,112.12,113.50,S06,Jawa Jogja,TRAVEL,"Nah, kuwi, walang.",NONE
+S06-T03-20102026.wav,114.68,118.92,S06,Jawa Jogja,TRAVEL,"Sore, kok ning Gunung Kidul, kan mau ning Parangtritis, yo piye.",NONE
+S06-T03-20102026.wav,118.92,123.94,S06,Jawa Jogja,TRAVEL,"Ning Kaliurang, ning Kaliurang ki panganane jadah, maksud e kok gudeg kok jadah.",NONE
+S06-T03-20102026.wav,123.94,132.74,S06,Jawa Jogja,TRAVEL,"Nah, sore kita ndelok sunset, langite warna oren campur ungu. Nah iku dadi tentrem wayam pol, ses.",NONE
+S06-T03-20102026.wav,132.74,138.56,S06,Jawa Jogja,TRAVEL,"Sakwise sibuk kuliah lan nggarap tugas, wektu kaya ngono kuwi larang regane, Jo, tenan.",NONE
+S06-T03-20102026.wav,138.56,143.78,S06,Jawa Jogja,TRAVEL,Aku ora ngapusi. Aku ngerti kadang wong kudu mandek ndelok kanggo ngono ngresake urip.,NONE
+S06-T03-20102026.wav,143.78,147.04,S06,Jawa Jogja,TRAVEL,"Dolan iki ngajak aku bab penting, ora kabeh kudu direncanake rapi.",NONE
+S06-T03-20102026.wav,147.04,150.46,S06,Jawa Jogja,TRAVEL,Kadang sing ora direncanake malah dadi cerita sing paling apik.,NONE
+S06-T03-20102026.wav,151.72,162.88,S06,Jawa Jogja,TRAVEL,"Lan sing paling penting, dolan kuwi dudu mung bab panggonane, nanging bab karo sopo dhewe lungo, sopo dhewe bareng-bareng, wis paling penting kuwi.",NONE
+S06-T03-20102026.wav,162.88,166.78,S06,Jawa Jogja,TRAVEL,"Mugi-mugi sesuk aku iso dolan meneh yo, menyang panggonan-panggonan liyane.",NONE
+S06-T03-20102026.wav,166.78,170.44,S06,Jawa Jogja,TRAVEL,"Nek kowe nduwe rekomendasi, kabarono aku, oke?",NONE
+S06-T04-20102026.wav,0.20,10.18,S06,Jawa Jogja,WORK_EDUCATION,"Lanjut, saiki aku wis dadi mahasiswa Teknik Sipil, yo, kan mau wis tak ceritakne ning perkenalan, ning UGM, angkatan telu likur utawa rong ewu telu likur.",NONE
+S06-T04-20102026.wav,11.36,22.24,S06,Jawa Jogja,WORK_EDUCATION,"Aku lagi ono ing semester-semester pungkasan lah, semester akhir, tuo ono, lan lagi nggarap tugas akhir. Topik sing tak pilih yo kuwi tentang LRT. Kuwi adalah topik",NONE
+S06-T04-20102026.wav,23.54,30.78,S06,Jawa Jogja,WORK_EDUCATION,sik menganalisis kinerja LRT dan integrasinya terhadap moda feeder.,NONE
+S06-T04-20102026.wav,30.78,43.08,S06,Jawa Jogja,WORK_EDUCATION,"Jadi, judulnya itu, iki judul iki, analisis trip assignment moda LRT terhadap integrasi moda feeder.",NONE
+S06-T04-20102026.wav,43.08,56.76,S06,Jawa Jogja,WORK_EDUCATION,Jadi intinya adalah kita mengintegrasi jalur perjalanan atau trayek moda feeder untuk menuju ke LRT dan keluar LRT.,NONE
+S06-T04-20102026.wav,56.76,61.90,S06,Jawa Jogja,WORK_EDUCATION,"Dadine, awak dewe nganalisis matriks OD, origin destination atau tujuan,",NONE
+S06-T04-20102026.wav,63.30,64.52,S06,Jawa Jogja,WORK_EDUCATION,awal tujuan dari,NONE
+S06-T04-20102026.wav,65.90,75.30,S06,Jawa Jogja,WORK_EDUCATION,"warga atau orang-orang yang pergi ke LRT. Jadi nanti, hasil e kuwi adalah jalur yang bisa kita lihat pembebanannya,",NONE
+S06-T04-20102026.wav,75.30,87.22,S06,Jawa Jogja,WORK_EDUCATION,"mana jalan sik kuwi abot utawa rame utawa paling padat, atau dalan sik sepi, sik kurang ono peminat e, po kurang sibuk lah ngono.",NONE
+S06-T04-20102026.wav,87.22,95.66,S06,Jawa Jogja,WORK_EDUCATION,"Dadi, kita dewe iso ndelok dalan kuwi ki kapasitase sepiro, tingkat keramaian, kepadatan, kesibukannya seberapa.",NONE
+S06-T04-20102026.wav,95.66,101.20,S06,Jawa Jogja,WORK_EDUCATION,"Kita juga bisa lihat trayek mana yang menghasilkan bangkitan paling banyak, tuh dari situ.",NONE
+S06-T04-20102026.wav,101.20,112.98,S06,Jawa Jogja,WORK_EDUCATION,"Ini kita bisa analisis, kita bisa membuat kebijakan rekomendasi terkait pemerataan infrastruktur maupun sarana prasarana untuk menunjang jalur-jalur lainnya.",NONE
+S06-T04-20102026.wav,114.20,125.82,S06,Jawa Jogja,WORK_EDUCATION,"Utawa opo, utawa nek semisal ra ono pemerataan, yo, kuwi engko malah dadi ketimpangan.",NONE
+S06-T04-20102026.wav,125.82,132.54,S06,Jawa Jogja,WORK_EDUCATION,"Dadi, dadine, kita dewe duwe jalur sik padat banget ngono.",NONE
+S06-T04-20102026.wav,132.54,137.24,S06,Jawa Jogja,WORK_EDUCATION,"Padahal ning daerah liyane, jalur liyane, dalan liyane kuwi ora sepadat kuwi.",NONE
+S06-T04-20102026.wav,137.24,140.96,S06,Jawa Jogja,WORK_EDUCATION,"Kan dadi ketimpangan lah yo, sering ono macet dan sebagainya.",NONE
+S06-T04-20102026.wav,142.58,150.14,S06,Jawa Jogja,WORK_EDUCATION,"Biar carane kita dewe iki iso meratakan hal tersebut agar tidak terjadi kepadatan yang berlebih lah, ngono.",NONE
+S06-T04-20102026.wav,150.14,151.64,S06,Jawa Jogja,WORK_EDUCATION,Ya intine ngono lah.,NONE
+S06-T04-20102026.wav,151.64,159.06,S06,Jawa Jogja,WORK_EDUCATION,"Integrasi moda feeder, ya, analisis tr-[TRUNCATED] trip assignment dan integrasi moda feeder ngono kuwi.",NONE
+S06-T04-20102026.wav,160.62,172.94,S06,Jawa Jogja,WORK_EDUCATION,"Dadi, pada intinya kita ingin menganalisis lah, bangkitan tarikan mana yang membangkitkan ini, keramaian, ngono lah intine.",NONE
+S06-T04-20102026.wav,174.62,184.12,S06,Jawa Jogja,WORK_EDUCATION,"Terus, yo, sakwise lulus aku pengen makarya ing bidang ono hubungane karo teknik sipil, kan.",NONE
+S06-T04-20102026.wav,184.12,194.22,S06,Jawa Jogja,WORK_EDUCATION,"Dadi dewe saiki teknik sipil kan lagi rame proyekan-proyekan ning anu lah, opo jenengane, ning Jogja, lek ra ning luar kota, nek ning Jogja kan lagi ono proyek akeh.",NONE
+S06-T04-20102026.wav,194.22,195.86,S06,Jawa Jogja,WORK_EDUCATION,Ning UGM dewe ono proyekan akeh.,NONE
+S06-T04-20102026.wav,195.86,204.16,S06,Jawa Jogja,WORK_EDUCATION,"Sik saiki aku yo pengen magang, golek magang ning proyekan-proyekan, nek aku saiki pengen magang ning LRT sih jan e.",NONE
+S06-T04-20102026.wav,204.16,210.68,S06,Jawa Jogja,WORK_EDUCATION,"Mergo yo, kan mau tugas akhir tentang LRT to, dadine yo pengen pisan golek data lah neng kono.",NONE
+S06-T04-20102026.wav,212.10,217.04,S06,Jawa Jogja,WORK_EDUCATION,"Dongakno yo, konco-konco, aku iso entuk kepastian lah seko magang LRT iki.",NONE
+S06-T04-20102026.wav,217.04,226.06,S06,Jawa Jogja,WORK_EDUCATION,"Muga-muga ndang iso mangkat ning Jakarta ngono ya. Ning iso ngerampungke sisan iki, tugas akhir e iki, ben ndang rampung, njupuk data wis rampung, lulus.",NONE
+S06-T04-20102026.wav,226.06,227.10,S06,Jawa Jogja,WORK_EDUCATION,"Amin, amin, amin, amin.",NONE
+S06-T04-20102026.wav,228.62,232.48,S06,Jawa Jogja,WORK_EDUCATION,Pungkasan e aku percaya yen pendidikan dan pengalaman kuwi kudu mlaku bareng.,NONE
+S06-T04-20102026.wav,232.48,236.94,S06,Jawa Jogja,WORK_EDUCATION,"Ora cukup mung pinter ing teori, nanging uga kudu bisa nggawe sing nyata.",NONE
+S06-T04-20102026.wav,236.96,240.76,S06,Jawa Jogja,WORK_EDUCATION,Mugi-mugi aku iso terus berkembang lan migunani kanggo wong liya.,NONE
+S06-T04-20102026.wav,240.76,249.32,S06,Jawa Jogja,WORK_EDUCATION,"Oke, mungkin semono wae sako aku, matur nuwun nggih, sampun ngrungokke tekan sakmene dawane.",NONE
+S06-T04-20102026.wav,249.32,257.12,S06,Jawa Jogja,WORK_EDUCATION,"Mugi-mugi kowe kabeh sing ngrungokke iki iso sukses, sehat, dan bermanfaat bagi nusa dan bangsa.",NONE
+S06-T04-20102026.wav,257.12,257.90,S06,Jawa Jogja,WORK_EDUCATION,"Amin, amin, amin.",NONE
+S06-T04-20102026.wav,257.90,261.10,S06,Jawa Jogja,WORK_EDUCATION,Assalamualaikum warahmatullahi wabarakatuh. Matur nuwun.,NONE
+S07-T01-20102026.wav,0.60,7.02,S07,Jawa Jogja,INTRO,Kenalke jenengku [NAMA]. Umurku patang puluh loro tahun.,NONE
+S07-T01-20102026.wav,7.02,16.78,S07,Jawa Jogja,INTRO,"Omahku ana ing Dusun Candran, RT rolas, RW kosong limo, Sidoarum, Godean, Sleman, Yogyakarta.",NONE
+S07-T01-20102026.wav,16.78,22.38,S07,Jawa Jogja,INTRO,Aku ibu rumah tangga sing nduweni ti-[TRUNCATED] telu anak.,NONE
+S07-T01-20102026.wav,24.08,32.20,S07,Jawa Jogja,INTRO,"Sakliyané dadi ibu rumah tangga, aku ugoa dadi guru PAUD ana ing kelompok bermain Qoriati Akmal.",NONE
+S07-T01-20102026.wav,33.32,43.94,S07,Jawa Jogja,INTRO,Aku seneng dadi guru PAUD amarga ketemu bocah cilik-cilik sing lagi lucu-lucune lan duwe kanca sing akeh sing padha-padha guru PAUD.,NONE
+S07-T01-20102026.wav,46.06,52.48,S07,Jawa Jogja,INTRO,"Yen wayah sore, aku uga mulang [UNCLEAR] ana ing musola cerak omahku.",NONE
+S07-T01-20102026.wav,54.86,59.44,S07,Jawa Jogja,INTRO,Aku seneng maca lan sinau senajan wis tuwo.,NONE
+S07-T01-20102026.wav,60.88,72.16,S07,Jawa Jogja,INTRO,"Amarga prinsip uripku sinau, sinau, lan sinau supaya dadi wong apik lan migunani déning wong liya.",NONE
+S07-T01-20102026.wav,73.34,77.10,S07,Jawa Jogja,INTRO,Aku uga seneng mbiyantu wong liya sing mbutuhke.,NONE
+S07-T02-20102026.wav,1.84,10.66,S07,Jawa Jogja,DAILY,Ing kesempatan iki aku arep ceritaake kegiatanku saben dina minangka ibu rumah tangga sekaligus guru PAUD.,NONE
+S07-T02-20102026.wav,12.20,17.24,S07,Jawa Jogja,DAILY,Saben dina aku tangi esuk kiro-kiro jam papat.,NONE
+S07-T02-20102026.wav,18.38,22.98,S07,Jawa Jogja,DAILY,Sakwise tangi aku langsung tedunga lan noto kasur.,NONE
+S07-T02-20102026.wav,24.10,31.58,S07,Jawa Jogja,DAILY,"Banjur aku nyapu omah, ngasa sapiring, lan nyiapeke sarapan kanggo keluarga.",NONE
+S07-T02-20102026.wav,33.84,41.90,S07,Jawa Jogja,DAILY,Sakwise kuwi aku masak kanggo maem esuk lan nyapake kabutuhan keluarga.,NONE
+S07-T02-20102026.wav,43.42,45.90,S07,Jawa Jogja,DAILY,"Sakwise kabeh wis siap,",NONE
+S07-T02-20102026.wav,46.96,61.04,S07,Jawa Jogja,DAILY,aku adus lan dandan kanggo mangkat kerja. Ora lali aku uga nyapake perlengkapan kanggo mulang bocah-bocah ing sekolah PAUD.,NONE
+S07-T02-20102026.wav,62.86,74.38,S07,Jawa Jogja,DAILY,Kira-kira jam pitu aku mangkat menyang sekolah. Tekan sekolah aku nyapake kelas lan piranti kanggo sinau.,NONE
+S07-T02-20102026.wav,75.50,81.86,S07,Jawa Jogja,DAILY,Aku uga nyambut bocah-bocah sing teko kanthi mesem lan salam.,NONE
+S07-T02-20102026.wav,83.82,97.70,S07,Jawa Jogja,DAILY,"Nalika kegiatan sinau diwiwiti, aku ngajak bocah-bocah donga bebarengan, nyanyi lagu bocah, sinau ngenal huruf lan angka, gambar lan dolanan edukatif.",NONE
+S07-T02-20102026.wav,98.44,110.62,S07,Jawa Jogja,DAILY,Aku seneng banget bisa mulang bocah-bocah cilik amarga saka kono aku bisa melu mbantu tuwuh kembang lan perkembangane bocah-bocah.,NONE
+S07-T02-20102026.wav,112.00,120.80,S07,Jawa Jogja,DAILY,"Sanajan kadang ana bocah sing nangis utawa angel diatur, aku tetep sabar lan ngadepi kanthi kebaha-[UNCLEAR].",NONE
+S07-T02-20102026.wav,121.64,130.70,S07,Jawa Jogja,DAILY,"Miturutku dadi guru PAUD kuwi kudu sabar, telaten, lan kreatif supaya bocah-bocah seneng nalika sinau.",NONE
+S07-T02-20102026.wav,133.00,138.42,S07,Jawa Jogja,DAILY,"Sakwise kegiatan ing sekolah rampung, aku mulih menyang omah.",NONE
+S07-T02-20102026.wav,138.42,144.02,S07,Jawa Jogja,DAILY,Tekan omah aku nerusake tugasku minangka ibu rumah tangga.,NONE
+S07-T02-20102026.wav,144.02,149.78,S07,Jawa Jogja,DAILY,"Aku nyiapake maem, ngresiki omah, lan nglakoni pakaryan omah liyane.",NONE
+S07-T02-20102026.wav,150.88,158.78,S07,Jawa Jogja,DAILY,Aku uga nyisihake wektu kanggo keluarga lan ngaso sedela sakwise sedina meruput nindakake kegiatan.,NONE
+S07-T02-20102026.wav,160.44,170.26,S07,Jawa Jogja,DAILY,Ing wayah sore aku biasane nyiape kebutuhan kanggo dina esuk supaya sesuk esuk ora kesusu.,NONE
+S07-T02-20102026.wav,171.18,181.28,S07,Jawa Jogja,DAILY,"Banjur ing wayah wengi aku kumpul karo keluarga, mangan bebarengan, lan crita-crita babagan kegiatan saben dina.",NONE
+S07-T02-20102026.wav,182.26,194.00,S07,Jawa Jogja,DAILY,Sakdurunge turu aku tedunga lan ngucap syukur marang Gusti Allah amarga wis diwenehi kesehatan lan kekuatan kanggo nglakoni kabeh kegiatanku.,NONE
+S07-T02-20102026.wav,195.04,200.44,S07,Jawa Jogja,DAILY,Miturutku dadi ibu rumah tangga sekaligus guru PAUD pancen ora gampang.,NONE
+S07-T02-20102026.wav,201.10,210.90,S07,Jawa Jogja,DAILY,"Nanging aku kudu tetep semangat, sabar, lan ikhlas amarga keluarga lan bocah-bocah ing sekolah dadi semangatku saben dina.",NONE
+S07-T02-20102026.wav,213.48,217.08,S07,Jawa Jogja,DAILY,Mekaten crita babagan kegiatanku saben dina.,NONE
+S07-T02-20102026.wav,217.08,229.20,S07,Jawa Jogja,DAILY,Muga-muga aku tansah diwenehi kesehatan lan kekuatan supaya bisa dadi ibu sing apik kanggo keluarga lan guru sing sabar kanggo bocah-bocah.,NONE
+S07-T03-20102026.wav,1.38,10.18,S07,Jawa Jogja,TRAVEL,Ing kesempatan iki aku arep nyritakake pengalamanku nalika liburan menyang Kaliurang.,NONE
+S07-T03-20102026.wav,11.72,20.90,S07,Jawa Jogja,TRAVEL,"Nalika dina libur sekolah, aku lan keluargaku mutusake kanggo plesiran menyang Kaliurang.",NONE
+S07-T03-20102026.wav,21.90,27.72,S07,Jawa Jogja,TRAVEL,Aku seneng banget amarga wis suwe ora dolan bareng keluarga.,NONE
+S07-T03-20102026.wav,29.26,37.18,S07,Jawa Jogja,TRAVEL,Esuk-esuk aku wis tangi lan nyiapake barang-barang sing arep digawa.,NONE
+S07-T03-20102026.wav,38.48,45.46,S07,Jawa Jogja,TRAVEL,"Sakwise kabeh siap, aku lan keluarga langsung mangkat menyang Kaliurang.",NONE
+S07-T03-20102026.wav,47.10,53.32,S07,Jawa Jogja,TRAVEL,"Sakjerone perjalanan, aku senang ndelang pemandangan ing pinggir dalan.",NONE
+S07-T03-20102026.wav,55.18,58.50,S07,Jawa Jogja,TRAVEL,Hawane saya suwe saya adem lan seger.,NONE
+S07-T03-20102026.wav,60.20,67.62,S07,Jawa Jogja,TRAVEL,Wit-witan sing ijo royo-royo lan suara manuk nggawe perjalanan dadi luwih nyenengake.,NONE
+S07-T03-20102026.wav,69.04,77.54,S07,Jawa Jogja,TRAVEL,Aku uga bisa ndeleng pemandangan Gunung Merapi saka kadoan nalika cuacane cerah.,NONE
+S07-T03-20102026.wav,79.84,89.06,S07,Jawa Jogja,TRAVEL,"Sakwise tekan Kaliurang, aku rumangsa seneng banget amarga hawane adem lan suasanane tentrem.",NONE
+S07-T03-20102026.wav,90.26,96.58,S07,Jawa Jogja,TRAVEL,Aku lan keluarga banjur mlaku-mlaku kanggo nikmati keindahan alam.,NONE
+S07-T03-20102026.wav,97.84,106.56,S07,Jawa Jogja,TRAVEL,"Ing kono aku bisa ndeleng wit-witan sing dhuwur, taman sing asri, lan pemandangan alam sing apik banget.",NONE
+S07-T03-20102026.wav,108.08,114.48,S07,Jawa Jogja,TRAVEL,Banjur aku lan keluarga dolan menyang salah siji panggonan wisata ing Kaliurang.,NONE
+S07-T03-20102026.wav,115.52,119.38,S07,Jawa Jogja,TRAVEL,Aku njupuk foto bareng keluarga kanggo kenang-kenangan.,NONE
+S07-T03-20102026.wav,120.46,131.90,S07,Jawa Jogja,TRAVEL,Ora lali aku uga tuku jajanan ing warung cedhak panggonan wisata. Jajanane enak luwih-luwih nalika imam ing hawa sing adem.,NONE
+S07-T03-20102026.wav,133.50,138.64,S07,Jawa Jogja,TRAVEL,"Sakwise mlaku-mlaku, aku lan keluarga banjur leren sedhela lan mangan bareng.",NONE
+S07-T03-20102026.wav,139.44,143.60,S07,Jawa Jogja,TRAVEL,Kita podo crita-crito lan guyu bebarengan.,NONE
+S07-T03-20102026.wav,143.60,152.48,S07,Jawa Jogja,TRAVEL,Aku rumangsa seneng amarga bisa nglampahi waktu bareng keluarga tanpa mikirke tugas utawa pakaryan saben dina.,NONE
+S07-T03-20102026.wav,153.90,163.82,S07,Jawa Jogja,TRAVEL,"Sing paling tak senengi saka liburan iki yaiku bisa nikmati hawa seger, ndeleng pemandangan sing apik, lan ngumpul bareng keluarga.",NONE
+S07-T03-20102026.wav,163.82,169.90,S07,Jawa Jogja,TRAVEL,"Miturutku, liburan ora kudu menyang panggonan sing adoh utawa larang.",NONE
+S07-T03-20102026.wav,169.90,177.18,S07,Jawa Jogja,TRAVEL,Sing penting yaiku bisa seneng-seneng lan nggawe kenangan sing apik bareng wong-wong sing ditresnani.,NONE
+S07-T03-20102026.wav,178.50,181.38,S07,Jawa Jogja,TRAVEL,Ora kerasa dina wis soyo sore.,NONE
+S07-T03-20102026.wav,182.08,185.16,S07,Jawa Jogja,TRAVEL,Aku lan keluarga banjur siap-siap mulih.,NONE
+S07-T03-20102026.wav,185.90,197.12,S07,Jawa Jogja,TRAVEL,"Senajan kesel amarga sedina muput mlaku-mlaku, aku tetep seneng lan puas amarga liburan iki menehi pengalaman sing nyenengake.",NONE
+S07-T03-20102026.wav,198.80,202.94,S07,Jawa Jogja,TRAVEL,Mekaten cerita pengalamanku nalika liburan menyang Kaliurang.,NONE
+S07-T03-20102026.wav,203.36,210.40,S07,Jawa Jogja,TRAVEL,Muga-muga aku bisa nduwe kesempatan kanggo plesiran meneh ing dina libur sabanjure.,NONE
+S07-T04-20102026.wav,0.94,7.82,S07,Jawa Jogja,WORK_EDUCATION,Ing kesempatan iki aku arep nyritakake kegiatanku saben dina minangka guru PAUD.,NONE
+S07-T04-20102026.wav,8.88,17.56,S07,Jawa Jogja,WORK_EDUCATION,"Saben dina aku tangi esuk, banjur adus lan nyiapake awake dhewe kanggo mangkat kerja.",NONE
+S07-T04-20102026.wav,18.68,34.18,S07,Jawa Jogja,WORK_EDUCATION,"Sakdurunge mangkat, aku nyiapake piranti kanggo mulang, kayata buku, alat tulis, gambar, lan dolanan edukatif sing bakal digunakake nalika sinau ing sekolah.",NONE
+S07-T04-20102026.wav,36.82,41.70,S07,Jawa Jogja,WORK_EDUCATION,"Sakwise kabeh wis siap, aku mangkat menyang sekolah kanthi semangat.",NONE
+S07-T04-20102026.wav,41.70,52.96,S07,Jawa Jogja,WORK_EDUCATION,"Tekan sekolah, aku langsung noto kelas supaya katon resik, ra-[TRUNCATED] rapi, lan nyaman kanggo bocah-bocah sinau lan dolanan.",NONE
+S07-T04-20102026.wav,54.50,60.28,S07,Jawa Jogja,WORK_EDUCATION,"Sakwise bocah-bocah teko, aku nyambut dheweke kanthi mesem lan salam.",NONE
+S07-T04-20102026.wav,61.60,71.64,S07,Jawa Jogja,WORK_EDUCATION,"Aku ngajak bocah-bocah salaman, ndedonga bebarengan, lan nyanyi lagu-lagu bocah supaya suasanane dadi nyenengake.",NONE
+S07-T04-20102026.wav,72.74,76.00,S07,Jawa Jogja,WORK_EDUCATION,"Sabanjure, kegiatan sinau diwiwiti.",NONE
+S07-T04-20102026.wav,77.16,82.16,S07,Jawa Jogja,WORK_EDUCATION,"Aku ngajari bocah-bocah ngenal huruf, angka, warna, lan wujud.",NONE
+S07-T04-20102026.wav,83.76,91.44,S07,Jawa Jogja,WORK_EDUCATION,"Kadang aku uga ngajak bocah-bocah gambar, mewarnai, nembang, nari, lan dolanan bebarengan.",NONE
+S07-T04-20102026.wav,93.38,106.70,S07,Jawa Jogja,WORK_EDUCATION,"Nalika mulang bocah PAUD, aku ora mung ngajari babagan pelajaran, nanging uga ngajari tata krama, kaya ngucap salam, matur nuwun, njaluk tulung, lan njaluk ngapura.",NONE
+S07-T04-20102026.wav,107.74,116.44,S07,Jawa Jogja,WORK_EDUCATION,"Aku uga ngajari bocah-bocah supaya gelem nuduhake dolanan, tulung-tinulung, lan ngajeni kanca-kanca.",NONE
+S07-T04-20102026.wav,117.96,125.34,S07,Jawa Jogja,WORK_EDUCATION,"Dadi guru PAUD kuwi pancen nyenengake, nanging uga mbutuhake kesabaran sing gedhe.",NONE
+S07-T04-20102026.wav,125.34,133.04,S07,Jawa Jogja,WORK_EDUCATION,Kadang ana bocah sing nangis ora gelem ditinggal wong tuwane utawa rebutan dolanan karo kancane.,NONE
+S07-T04-20102026.wav,134.22,141.00,S07,Jawa Jogja,WORK_EDUCATION,"Yen ana kedadean kaya ngono, aku kudu sabar lan menehi pangerten kanthi cara sing alus.",NONE
+S07-T04-20102026.wav,142.74,150.68,S07,Jawa Jogja,WORK_EDUCATION,"Aku rumangsa seneng nalika ndeleng bocah-bocah bisa sinau bab anyar, wani ngomong, lan saya mandiri.",NONE
+S07-T04-20102026.wav,150.68,158.68,S07,Jawa Jogja,WORK_EDUCATION,"Senajan kadang kesel, rasa keselku bisa ilang nalika ndeleng bocah-bocah padha mesem lan bungah nalika sinau.",NONE
+S07-T04-20102026.wav,160.00,166.96,S07,Jawa Jogja,WORK_EDUCATION,"Sakwise kegiatan sinau rampung, aku ngajak bocah-bocah ngerapikake dolanan lan piranti sinau.",NONE
+S07-T04-20102026.wav,166.96,172.50,S07,Jawa Jogja,WORK_EDUCATION,Banjur bocah-bocah ndedonga sakdurunge mulih lan pamit kanthi tertib.,NONE
+S07-T04-20102026.wav,174.06,183.36,S07,Jawa Jogja,WORK_EDUCATION,"Sakwise kabeh bocah mulih, aku ngerapikake kelas lan nyiapake bahan kanggo kegiatan sinau ing dina sabanjure.",NONE
+S07-T04-20102026.wav,184.66,201.76,S07,Jawa Jogja,WORK_EDUCATION,"Menurutku, dadi guru PAUD kuwi minangka pakaryan sing mulya amarga aku bisa melu ngedidik lan mbantu bocah-bocah tuwuh dadi bocah sing pinter, mandiri, sopan, lan nduweni budi pekerti sing apik.",NONE
+S07-T04-20102026.wav,203.10,210.36,S07,Jawa Jogja,WORK_EDUCATION,"Mula, aku bakal terus sinau dadi guru sing sabar, kreatif, lan tresna marang bocah-bocah.",NONE
+S07-T04-20102026.wav,212.10,216.08,S07,Jawa Jogja,WORK_EDUCATION,Makaten cerita babagan pakaryanku minangka guru PAUD.,NONE
+S07-T04-20102026.wav,216.08,224.48,S07,Jawa Jogja,WORK_EDUCATION,Muga-muga aku bisa terus menehi manfaat kanggo bocah-bocah lan dadi guru sing bisa dituladani.,NONE
+S08-T01-20102026.wav,0.41,4.17,S08,Jawa Jogja,INTRO,"Kenalke, jenengku [NAMA]",NONE
+S08-T01-20102026.wav,4.25,8.5,S08,Jawa Jogja,INTRO,Um- umurku sewidak limo taun,NONE
+S08-T01-20102026.wav,8.87,19.2,S08,Jawa Jogja,INTRO,"Omahku ono ing RT rol- Candran, Sidoarum, Godean, Sleman, Jogjakarta",TRUNCATED
+S08-T01-20102026.wav,19.21,27.54,S08,Jawa Jogja,INTRO,Sakben dinane aku dadi- dadi ibu rumah tangga,UNCLEAR SPEECH
+S08-T01-20102026.wav,27.72,32.61,S08,Jawa Jogja,INTRO,Ugo momong anakke tonggoku,NONE
+S08-T01-20102026.wav,32.62,40.78,S08,Jawa Jogja,INTRO,Kesenenganku nek tiap Sabtu karo Minggu aku sepedaan menyang pasar,NONE
+S08-T01-20102026.wav,41.18,47.75,S08,Jawa Jogja,INTRO,"Nek nong pasar, aku blonjo sayuran, beras, saliya-liyane",NONE
+S08-T01-20102026.wav,48.66,52,S08,Jawa Jogja,INTRO,Dinggo boto sakben dinane,UNCLEAR_SPEECH
+S08-T01-20102026.wav,52.18,58.89,S08,Jawa Jogja,INTRO,"Lan aku seneng kegiatan ngaji, lesir, lan njaroh",NONE
+S08-T01-20102026.wav,59.75,64.06,S08,Jawa Jogja,INTRO,"Saben ndino Setu, aku melu sekolah lansia",NONE
+S08-T01-20102026.wav,64.19,78.75,S08,Jawa Jogja,INTRO,"Ning sekolah lansia kuwi, ono pelajaran ngaji, taufik, olahraga, nggambar, mewarnai, dan sak- lan lain-lain",NONE
+S08-T01-20102026.wav,78.84,88.22,S08,Jawa Jogja,INTRO,"Aku seneng lan- sekolah lansia ugo seneng koncone okeh, tambah ngelmu, tambah ngerti agomo",NONE
+S08-T01-20102026.wav,88.26,107.08,S08,Jawa Jogja,INTRO,"Aku ugo seneng yaroh menyang ngendi-endi, ono Meduro, ono Tuban, ono Gunung Pring, ono Demak, ono Kudus, ono ngendi neh- liyo liyane",NONE
+S08-T01-20102026.wav,107.3,116.64,S08,Jawa Jogja,INTRO,"Sakliyane yaroh, aku ugo seneng melu piknik amergo piknik kuwi keno nggo refreshing",NONE
+S08-T01-20102026.wav,116.66,126,S08,Jawa Jogja,INTRO,"Sakliyane kuwi, aku seneng kecek kesehatan ono ing posyandu lan pospindu",NONE
+S08-T01-20102026.wav,126.05,131.2,S08,Jawa Jogja,INTRO,"Ning pospindu kuwi, aku ngerti kesehatane awakku",NONE
+S08-T01-20102026.wav,131.22,137.77,S08,Jawa Jogja,INTRO,Mugo-mugo aku diparingi sehat lan se- lan waras sak umur hidupku,NONE
+S08-T02-20102026.wav,0.91,8.11,S08,Jawa Jogja,DAILY,Kegiatane saben dino aku tangi turu banjur adus,NONE
+S08-T02-20102026.wav,8.51,10.57,S08,Jawa Jogja,DAILY,Adus trus solat subuh,NONE
+S08-T02-20102026.wav,10.84,14.91,S08,Jawa Jogja,DAILY,"Nek wes solat subuh, masak karo nggodog air",TRUNCATED
+S08-T02-20102026.wav,15.03,22,S08,Jawa Jogja,DAILY,"Bar kuwi, aku nyiapke bocah-bocah sarapan arep mangkat sekolah",NONE
+S08-T02-20102026.wav,22.5,28.5,S08,Jawa Jogja,DAILY,"Banjur mangkat sekolah, aku reresik ngomah tros","TRUNCATED, UNCLEAR_SPEECH."
+S08-T02-20102026.wav,28.85,39.76,S08,Jawa Jogja,DAILY,"Ngumbahi, ngesetriko, lan masak, lan- kanggo maem bocah-bocah",UNCLEAR_SPEECH
+S08-T02-20102026.wav,41.07,55.03,S08,Jawa Jogja,DAILY,"Yen- yen bocah-bocah wes bali sekolah, aku banuur nyiapke- nyiapke mandi karo sa- maem",NONE
+S08-T02-20102026.wav,55.57,64.02,S08,Jawa Jogja,DAILY,Bar kuwi aku ngun- nunggoni bocah-bocah nganti ibune kondur kerjo,BACKGROUND_NOISE
+S08-T02-20102026.wav,64.24,76.93,S08,Jawa Jogja,DAILY,"Sawise ibune kondur, aku teros banjur bal- banjur bali- aku bali ngomah","UNCLEAR_SPEECH, BACKGROUND_NOISE"
+S08-T02-20102026.wav,77.56,88.01,S08,Jawa Jogja,DAILY,"Tekan ngomah, aku reresik meneh ono ngomah lan- lan istirahat tekan esuk meneh",NONE
+S08-T03-20102026.wav,0.5,11.44,S08,Jawa Jogja,TRAVEL,"Ning kene, aku arep nyeritakke naliko aku melu yaroh ono ing Gunung Muria",NONE
+S08-T03-20102026.wav,11.94,19.58,S08,Jawa Jogja,TRAVEL,"Neng- neng Gunung Muria, aku ngojek- aku wedi aku teros nangis",NONE.
+S08-T03-20102026.wav,19.95,25.44,S08,Jawa Jogja,TRAVEL,Lan kuwi- lan kuwi aku njaluk medun ngojek alon-alon mbay-,"LAUGHTER, TRUNCATED"
+S08-T03-20102026.wav,26.39,32.27,S08,Jawa Jogja,TRAVEL,Aku wedi mergo le numpak montor banter-banter nung menyang gunung,NONE
+S08-T03-20102026.wav,32.45,40.1,S08,Jawa Jogja,TRAVEL,"Neng Gunung Muria, akeh seng podo yaroh, neng Gunung Muria ugo okeh wong dodol",NONE
+S08-T03-20102026.wav,40.28,46.95,S08,Jawa Jogja,TRAVEL,"Sakwise nung Muria, aku pindah nung Demak, nung nggone Kartini",NONE
+S08-T03-20102026.wav,46.96,54.37,S08,Jawa Jogja,TRAVEL,"Nung nggone Kartini mampir menyang pante, nung pante Kartini aku tuku iwak laut",NONE
+S08-T03-20102026.wav,54.44,58.72,S08,Jawa Jogja,TRAVEL,Neng pante ugo okeh sing do plesir,NONE
+S08-T03-20102026.wav,58.99,64.47,S08,Jawa Jogja,TRAVEL,Sakliyane kuwi aku ugo uwis tau ning Jawa Timur,NONE
+S08-T03-20102026.wav,64.96,71.11,S08,Jawa Jogja,TRAVEL,"Aku yaroh nung nggone Pak Gusdur, nung Meduro, nung Tuban",NONE
+S08-T03-20102026.wav,71.43,77.04,S08,Jawa Jogja,TRAVEL,Sakliyane kuwi ugo aku tau piknik menyang Mbandung ,NONE
+S08-T03-20102026.wav,77.45,83,S08,Jawa Jogja,TRAVEL,Aku seneng banget tuku jenang dodol nung Mbandung karo tape,NONE
+S08-T03-20102026.wav,83.63,88.46,S08,Jawa Jogja,TRAVEL,Sak jan aku wes tuwo tapi aku seneng lungo-lungo karo yaroh,NONE
+S08-T03-20102026.wav,89.1,95.13,S08,Jawa Jogja,TRAVEL,Mergo aku yaroh karo piknik kuwi keno nggo refreshing aku,NONE
+S08-T03-20102026.wav,95.14,102.66,S08,Jawa Jogja,TRAVEL,"Aku sesuk arep piknik meneh sekolah lansia, ono ing Kaliurang",NONE
+S08-T03-20102026.wav,103.34,117.83,S08,Jawa Jogja,TRAVEL,Mugo-mugo aku diparingi sehat terus iso nyambut gawe lan golek duit keno nggo seneng-seneng- nggo melu lungo-lungo yaroh barang tekan piknik,NONE
+S08-T04-20102026.wav,0.23,10.25,S08,Jawa Jogja,WORK_EDUCATION,"Gaweanku sakben ndinane sap- momong bocah telu, bocah telu kuwi isih sekolah SD",NONE
+S08-T04-20102026.wav,10.3,13.15,S08,Jawa Jogja,WORK_EDUCATION,[NAMA] kelas enem SD,NONE
+S08-T04-20102026.wav,14.45,17.7,S08,Jawa Jogja,WORK_EDUCATION,[NAMA] kelas telu SD,NONE
+S08-T04-20102026.wav,18.06,20.89,S08,Jawa Jogja,WORK_EDUCATION,[NAMA] kelas siji SD,UNCLEAR_SPEECH
+S08-T04-20102026.wav,21.03,24.9,S08,Jawa Jogja,WORK_EDUCATION,Cah-cah kuwi sekolah ono ing Jabal Nur,NONE
+S08-T04-20102026.wav,24.99,28.64,S08,Jawa Jogja,WORK_EDUCATION,"Wayah esuk, aku wes ngrukun neng omahe",UNCLEAR_SPEECH
+S08-T04-20102026.wav,29.23,33.91,S08,Jawa Jogja,WORK_EDUCATION,Nyiapke ugo rampene sekolah karo sarapan,NONE
+S08-T04-20102026.wav,34.36,41.11,S08,Jawa Jogja,WORK_EDUCATION,"Len wes sarapan, bocah mangkat sekolah, aku banjur resik-resik omah",NONE
+S08-T04-20102026.wav,41.95,47.43,S08,Jawa Jogja,WORK_EDUCATION,"Nek wes resik-resik ngomah, jemur, wes njemur nanti nggosok ",NONE
+S08-T04-20102026.wav,49.19,56.13,S08,Jawa Jogja,WORK_EDUCATION,Lan nyap- nyiapke maem sek- kanggo sore,BACKGROUND_NOISE
+S08-T04-20102026.wav,56.62,62,S08,Jawa Jogja,WORK_EDUCATION,Bocah-bocah kuwi pinter nanging kadang ono sing ketinggalan,NONE
+S08-T04-20102026.wav,62.28,66.88,S08,Jawa Jogja,WORK_EDUCATION,"Sing ketinggalan kadang buku, kadang kudung",NONE
+S08-T04-20102026.wav,67.33,71.59,S08,Jawa Jogja,WORK_EDUCATION,Ning anak-anak kuwi ning anak do pinte-,TRUNCATED
+S08-T04-20102026.wav,71.72,78.4,S08,Jawa Jogja,WORK_EDUCATION,Kadang nek sore aku sok ngeterke renang karo nunggoni sampe rampu-,TRUNCATED
+S08-T04-20102026.wav,78.59,82.25,S08,Jawa Jogja,WORK_EDUCATION,Aku seneng ndelokke bocah-bocah kuwi renang,NONE
+S08-T04-20102026.wav,82.42,86.91,S08,Jawa Jogja,WORK_EDUCATION,Aku iso ndelok cah-cah do latihan rena-,TRUNCATED
+S08-T04-20102026.wav,87.05,89.8,S08,Jawa Jogja,WORK_EDUCATION,Senajan kesel nanging atiku sene-,TRUNCATED
+S08-T04-20102026.wav,90.11,95.89,S08,Jawa Jogja,WORK_EDUCATION,Mo- momong bocah-bocah kuwi kadang-kadang yo anyel tapi atiku seneng,NONE
+S08-T04-20102026.wav,95.97,105.53,S08,Jawa Jogja,WORK_EDUCATION,"Sakliyane momong, aku ugo nyiapke nggo persiapan kegiatan anak-anak sekolah koyoto margede",UNCLEAR_SPEECH
+S08-T04-20102026.wav,105.53,111.46,S08,Jawa Jogja,WORK_EDUCATION,"Aku kudu nggawekke jajanan, margede dianakke dino rebo",NONE
+S08-T04-20102026.wav,112.13,119.14,S08,Jawa Jogja,WORK_EDUCATION,Tiap margede bocah-bocah kon nggowo jajanan karo wadah karo duit,NONE
+S08-T04-20102026.wav,119.68,122.96,S08,Jawa Jogja,WORK_EDUCATION,"Yen setu minggu, aku prei le momo-",TRUNCATED
+S08-T04-20102026.wav,123,125.27,S08,Jawa Jogja,WORK_EDUCATION,Dino kuwi keno tak nggo istiraha-,TRUNCATED
+S08-T04-20102026.wav,125.27,131.18,S08,Jawa Jogja,WORK_EDUCATION,Mugo-mugo aku diparingi sehat iso karo tetep momong karo sepedaan,BACKGROUND_NOISE
+S09-T01-20102026.wav,0,4.7,S09,Jawa Jogja,INTRO,"Kenalake, jenengku [NAMA]",BACKGROUND_NOISE
+S09-T01-20102026.wav,4.96,8.65,S09,Jawa Jogja,INTRO,Tapi konco-konco biasane njeluk aku [NAMA] ,BACKGROUND_NOISE
+S09-T01-20102026.wav,8.88,14.67,S09,Jawa Jogja,INTRO,Aku laer ning Jogjakarta lan saiki umurku wes mlebu wolulas taun,NONE
+S09-T01-20102026.wav,15.13,20.25,S09,Jawa Jogja,INTRO,"Nek ditekoni omahku ngendi, aku asline wong Sleman, Jogjakarta",NONE
+S09-T01-20102026.wav,20.36,27.55,S09,Jawa Jogja,INTRO,"Nek ngomongke babagan hobi, aku ki seneng banget karo sing jenenge dolan ning alam",BACKGROUND_NOISE
+S09-T01-20102026.wav,27.81,32.35,S09,Jawa Jogja,INTRO,Kanggo aku. kegiatan kuwi dudu mung nggo ngguwang wektu,BACKGROUND_NOISE
+S09-T01-20102026.wav,32.65,40.2,S09,Jawa Jogja,INTRO,Tapi wis koyok tombo setres sawise kesel mikirake urip karo tugas sing ora ono entekke,NONE
+S09-T01-20102026.wav,40.68,47.87,S09,Jawa Jogja,INTRO,"Nek wes nemu wektu nggo nindakke hobiku kuwi, rasane pikiran dadi adem lan siap nompo kenyataan meneh",BACKGROUND_NOISE
+S09-T01-20102026.wav,48.6,61.4,S09,Jawa Jogja,INTRO,"Sakliyane dolan menyang alam, minongko wong Sleman sing omah lan kegiatane ora adoh seko suasana jogja, aku yo seneng banget nikmati perjalanan ning ndalan",BACKGROUND_NOISE
+S09-T01-20102026.wav,62.62,67.17,S09,Jawa Jogja,INTRO,"Ndelok pemandangan ning pinggir dalan, nyawang uwong sing lalu lalang",NONE
+S09-T01-20102026.wav,67.4,74.18,S09,Jawa Jogja,INTRO,"Utowo mung sekedar ngrungokke musik ning perjalanan, kuwi wes cukup nggawe pikiran dadi seger meneh",NONE
+S09-T01-20102026.wav,75.12,81.68,S09,Jawa Jogja,INTRO,Saiki kegiatanku luwih akeh kanggo fokus sinau lan ngembangke keterampilan anyar,BACKGROUND_NOISE
+S09-T01-20102026.wav,82.17,90.57,S09,Jawa Jogja,INTRO,"Utamane sing berbau teknologi, media, lan coro nggawe materi utowo karyo sing kreatif lan migunani",BACKGROUND_NOISE
+S09-T01-20102026.wav,90.65,96.16,S09,Jawa Jogja,INTRO,"Senajang kadangkolo, tugase teko barengan lan nggawe mumet",NONE
+S09-T01-20102026.wav,96.48,101.94,S09,Jawa Jogja,INTRO,Nanging aku nyoba tetep menikmati prosese ben orang gampang jenuh,NONE
+S09-T01-20102026.wav,102.44,112.01,S09,Jawa Jogja,INTRO,Kanggo aku sing paling penting yoiku iso njogo semangat lan konsisten nggayuh target sing wis tak susun kanggo masa depan,BACKGROUND_NOISE
+S09-T01-20102026.wav,113.78,120.66,S09,Jawa Jogja,INTRO,"Mulo seko kuwi, neng kene aku pengen banget nambah konco lan paseduluran anyar",NONE
+S09-T01-20102026.wav,121.11,128.67,S09,Jawa Jogja,INTRO,"Aku yakin, saben wong sing tak temoni pasti nduwe cerito, pengalaman, utowo keahlian sing bedo-bedo",NONE
+S09-T01-20102026.wav,128.94,132.16,S09,Jawa Jogja,INTRO,Sing iso dadi pelajaran anyar kanggo aku,BACKGROUND_NOISE
+S09-T02-20102026.wav,0,3.79,S09,Jawa Jogja,DAILY,Keseharianku biasane diwiwiti seko esuk,NONE
+S09-T02-20102026.wav,4.15,12.82,S09,Jawa Jogja,DAILY,"Sakwise tangi lan nyiapake awak, agenda pisanan sing kudu dilakoni yoiku mrikso jadwal kuliah lan numpuk tugas",BACKGROUND_NOISE
+S09-T02-20102026.wav,13.36,21.46,S09,Jawa Jogja,DAILY,"Yen entuk jadwal kelas esuk, rasane kudu perjuangan banget ngengumpulke nyowo ben ora telat mlebu kampus",NONE
+S09-T02-20102026.wav,22.08,27.6,S09,Jawa Jogja,DAILY,"Seko omah ning daerah Sleman, aku kudu nempuh perjalanan menyang kampus",NONE
+S09-T02-20102026.wav,28.24,30.77,S09,Jawa Jogja,DAILY,Perjalanan esuk kuwi rasane macem-macem,NONE
+S09-T02-20102026.wav,31.35,34.37,S09,Jawa Jogja,DAILY,Ono kolane dalane rame lan macet,NONE
+S09-T02-20102026.wav,35.04,44.13,S09,Jawa Jogja,DAILY,"Tapi kadangkolo yo nyenengake, amargo iso ngrasakake howo seger lan ndelok suasana jogja sing wis mulai sibuk",NONE
+S09-T02-20102026.wav,45.44,54,S09,Jawa Jogja,DAILY,"Ning perjalanan, tak sempetke ngrungokke musik nggo modal semangat sakdurunge ketemu materi kuliah lan dosen",BACKGROUND_NOISE
+S09-T02-20102026.wav,55.43,60.08,S09,Jawa Jogja,DAILY,"Nek wes tekan kampus, kegiatanku ya koyok mahasiswa umume",BACKGROUND_NOISE
+S09-T02-20102026.wav,60.43,67.12,S09,Jawa Jogja,DAILY,"Mlebu kelas, ngrungokke penjelasan seko dosen, lan mestine diskusi bareng konco-konco",NONE
+S09-T02-20102026.wav,69.07,76.95,S09,Jawa Jogja,DAILY,Saiki aku lagi akeh sinau lan nggarap hal-hal sing berhubungan karo teknologi lan pengembangan media,NONE
+S09-T02-20102026.wav,77.63,83.92,S09,Jawa Jogja,DAILY,Dadi kegiatan kuliahku kerep banget adep-adepan karo leptop lan macem-macem proyek,NONE
+S09-T02-20102026.wav,85.96,92.13,S09,Jawa Jogja,DAILY,Sing paling seru sekaligus nggawe mumet yoiku yen wis mlebu musim tugas lan ujian,NONE
+S09-T02-20102026.wav,92.67,97.42,S09,Jawa Jogja,DAILY,Tugas-tugas sing teko barengan kuwi kadang nggawe jam turu rodok terganggu,NONE
+S09-T02-20102026.wav,97.77,105.28,S09,Jawa Jogja,DAILY,"Tapi yo piye meneh, kabeh kuwi pancen wes dadi perangan seko proses lan tanggung jawab dadi mahasiswa",NONE
+S09-T02-20102026.wav,107.55,114.12,S09,Jawa Jogja,DAILY,"Senajan sibuk karo urusan akademik, aku tetep ngusahake nduwe wektu kanggo istirahat",NONE
+S09-T02-20102026.wav,114.83,125.24,S09,Jawa Jogja,DAILY,"Nek ono jedo kelas, utowo sakwise rampung kuliah, aku lan konco-konco biasane nggolek warung utowo kantin nggo ngisi weteng lan ngobrol santai",NONE
+S09-T02-20102026.wav,126.05,132.79,S09,Jawa Jogja,DAILY,Lha nek wes ketemu wektu luang sing luwih dowo utowo pas weekend,BACKGROUND_NOISE
+S09-T02-20102026.wav,132.79,139.54,S09,Jawa Jogja,DAILY,Aku luwih seneng dolan ning alam utowo mung sekedar jalan-jalan golek howo seger ning sekitar jogja,NONE
+S09-T02-20102026.wav,140.94,150.7,S09,Jawa Jogja,DAILY,"Kanggo aku, ndelok pemandangan alam lan adoh sitik seko layar laptop, kuwi wis koyok resep paling ampuh nggo ngilangke setres lan ngisi energi meneh",NONE
+S09-T03-20102026.wav,0.09,4.3,S09,Jawa Jogja,TRAVEL,Ceritane diwiwiti ning sawijining preinan,BACKGROUND_NOISE
+S09-T03-20102026.wav,4.89,10.45,S09,Jawa Jogja,TRAVEL,Sakwise seminggu wutuh sirah rasane mumet mikirake pasinaon lan macem-macem proyek,NONE
+S09-T03-20102026.wav,10.94,17.18,S09,Jawa Jogja,TRAVEL,Aku lan konco-konco sepakat kanggo dolan menyang daerah alam ning sekitar jogja,NONE
+S09-T03-20102026.wav,17.82,20.44,S09,Jawa Jogja,TRAVEL,Awak dhewe ora milih panggonan sing kadohan,NONE
+S09-T03-20102026.wav,20.8,27.8,S09,Jawa Jogja,TRAVEL,"Sing penting hawane adem, pemandangane asri, lan cukup kanggo nggawe pikiran dadi seger meneh",NONE
+S09-T03-20102026.wav,29.57,35.79,S09,Jawa Jogja,TRAVEL,"Kiro-kiro esuk ngruput sakwise kabeh siap, awak dhewe langsung mangkat numpak motor",NONE
+S09-T03-20102026.wav,36.34,39.22,S09,Jawa Jogja,TRAVEL,Perjalanan esuk kuwi rasane nyenengake banget,NONE
+S09-T03-20102026.wav,40.38,46.42,S09,Jawa Jogja,TRAVEL,"Howo Sleman lan daerah sekitar sing ijih adem, ditambah angin esuk sik ngenani awak",NONE
+S09-T03-20102026.wav,46.83,52.96,S09,Jawa Jogja,TRAVEL,Rasane langsung biso ngilangke roso ngantuk lan roso kesel sing numpuk seminggu iki,BACKGROUND_NOISE
+S09-T03-20102026.wav,53.77,57.41,S09,Jawa Jogja,TRAVEL,"Ning ndalan, awak dhewe ora kesusu",BACKGROUND_NOISE
+S09-T03-20102026.wav,57.91,67.13,S09,Jawa Jogja,TRAVEL,"Angger ono pemandangan sing apik utowo suasane sing tenang, awak dhewe bakal alon-alon sambi ngrungokke musik lan ngobrol santai ning dalan",NONE
+S09-T03-20102026.wav,69.08,74.78,S09,Jawa Jogja,TRAVEL,"Sakwise nempuh perjalanan sing lumayan, akhire awak dhewe tekan ning panggonan tujuan",NONE
+S09-T03-20102026.wav,75.19,79.26,S09,Jawa Jogja,TRAVEL,Yoiku daerah perbukitan lan alam sing ijo royo-royo,NONE
+S09-T03-20102026.wav,79.89,89.61,S09,Jawa Jogja,TRAVEL,"Pas mudun seko motor lan nyawang pemandang ning sekitar, rasane koyok kabeh beban, tugas, lan mumet kuliah langsung ilang saknaliko",NONE
+S09-T03-20102026.wav,90.69,95,S09,Jawa Jogja,TRAVEL,"Pemandangan wit-witan sing rindang, howo resik sing beda",NONE
+S09-T03-20102026.wav,96.47,100.91,S09,Jawa Jogja,TRAVEL,"Lan suasana alam sing tenang, nggawe atiku dadi adem",BACKGROUND_NOISE
+S09-T03-20102026.wav,101.68,105.13,S09,Jawa Jogja,TRAVEL,"Ning kono, kegiatanku yo ora neko-neko",NONE
+S09-T03-20102026.wav,105.48,111.56,S09,Jawa Jogja,TRAVEL,"Cukup lungguhan ning pinggir, pesen teh anget, lan nyemil gorengan sing ijih mbulat mbulet",NONE
+S09-T03-20102026.wav,112.28,114.99,S09,Jawa Jogja,TRAVEL,Karo nyawang pemandangan seko ndhuwur,NONE
+S09-T03-20102026.wav,116.21,124.45,S09,Jawa Jogja,TRAVEL,"Ora lali, momen-momen koyok ngene iki mesti tak manfaatke kanggo foto-foto lan ngerekam video sethithik nggo kenang-kenangan",NONE
+S09-T03-20102026.wav,124.9,134,S09,Jawa Jogja,TRAVEL,"Kanggo aku, liburan ning alam kuwi pancen dadi coro paling ampuh kanggo mbalekke tenogo sakdurunge bali adep-adepan karo kenyataan",NONE
+S09-T03-20102026.wav,135.32,142.33,S09,Jawa Jogja,TRAVEL,"Sakwise dino wis sore lan srengenge wis mulai surup, awak dhewe akhire siap-siap kanggo bali menyang omah",NONE
+S09-T03-20102026.wav,143.37,152.74,S09,Jawa Jogja,TRAVEL,"Senajan awakke rasane podo pegel amargo perjalanan numpak motor, tapi ing njero atine rasane seneng lan plong banget",NONE
+S09-T03-20102026.wav,153.65,162.97,S09,Jawa Jogja,TRAVEL,"Perjalanan liburan singkat iki, ngelingake aku yen ning antoro kesibukan lan target-target urip sing kudu digayuh",BACKGROUND_NOISE
+S09-T03-20102026.wav,163.56,168.96,S09,Jawa Jogja,TRAVEL,Awake dhewe tetep butuh wektu kanggo rehat lan menikmati keindahan alam,NONE
+S09-T03-20102026.wav,169.91,178.47,S09,Jawa Jogja,TRAVEL,"Mbasan tekan ngomah, pikiran wes dadi adem lan siap nompo kenyataan meneh, kanggo ngadepi minggu sing anyar",NONE
+S09-T04-20102026.wav,0.05,10.06,S09,Jawa Jogja,WORK_EDUCATION,"Nek dieling-eling meneh, perjalanan nganti isoh kuliah ning UNY, iki koyo dene dalan sing kebak perjuangan lan cerito",NONE
+S09-T04-20102026.wav,10.74,16.71,S09,Jawa Jogja,WORK_EDUCATION,Mbiyen aku tau njajal macem-macem seleksi lan nduwe bayangan pengen mlebu jurusan liyo,BACKGROUND_NOISE
+S09-T04-20102026.wav,17.44,21.33,S09,Jawa Jogja,WORK_EDUCATION,Nanging sing jenenge dalan urip kuwi kerep banget nggawe kejutan,NONE
+S09-T04-20102026.wav,21.91,30.35,S09,Jawa Jogja,WORK_EDUCATION,"Sakwise liwat proses sing lumayan dowo, takdir akhire nuntun aku dadi bagian seko kampus Karang Malang iki",NONE
+S09-T04-20102026.wav,31.34,34.92,S09,Jawa Jogja,WORK_EDUCATION,Awal-awale pancen butuh adaptasi lan penyesuaian,NONE
+S09-T04-20102026.wav,35.41,46.84,S09,Jawa Jogja,WORK_EDUCATION,"Nanging pas wis mlebu lan njalani kuliah ning jurusan teknologi pendidikan Universitas Negri Jogjakarta, aku justru nemu donyo anyar sing seru banget",NONE
+S09-T04-20102026.wav,47.43,51,S09,Jawa Jogja,WORK_EDUCATION,Neng kene aku ora mung sinau teori pendidikan biasa,NONE
+S09-T04-20102026.wav,51.5,64.86,S09,Jawa Jogja,WORK_EDUCATION,"Tapi yo sinau kepiye carane nggabungke pendidikan karo teknologi, media, lan nggawe mekanik ben proses sinau kuwi dadi luwih interaktif lan nyenengake",NONE
+S09-T04-20102026.wav,66.68,72.7,S09,Jawa Jogja,WORK_EDUCATION,"Dadi mahasiswa teknologi pendidikan UNY, kuwi gaweane ora adoh-adoh seko layar leptop",NONE
+S09-T04-20102026.wav,73.24,83.15,S09,Jawa Jogja,WORK_EDUCATION,"Saben dinane, sakliyane mlebu kelas lan ngrungokke dosen, awak dhewe kerep banget diwenehi tugas nggawe lan nyusun materi pembelajaran",NONE
+S09-T04-20102026.wav,83.86,93.48,S09,Jawa Jogja,WORK_EDUCATION,"Mulai seko nyusun perbandingan model kurikulum, nggawe kuis interaktif nganggo platform game, nganti ngerancang media pembelajaran visual sing menarik",NONE
+S09-T04-20102026.wav,95.7,104.12,S09,Jawa Jogja,WORK_EDUCATION,"Kadang kolo, yen tugas-tugas proyek lan ujian wes teko barengan, rasane pancen kudu siap-siap begadang lan muter otak",BACKGROUND_NOISE
+S09-T04-20102026.wav,105.06,113.75,S09,Jawa Jogja,WORK_EDUCATION,"Tapi yo piye meneh, kabeh kuwi dadi bagian seko proses ngasah kemampuan ben awake dhewe siap ning donyo kerjo mengko",NONE
+S09-T04-20102026.wav,115.42,123.19,S09,Jawa Jogja,WORK_EDUCATION,"Nek babagan cito-cita, ing masa depan aku pengen banget ngetrapke ilmu sing tak sinau ing UNY",NONE
+S09-T04-20102026.wav,123.77,132.33,S09,Jawa Jogja,WORK_EDUCATION,Iki kanggo nggawe karyo utowo inovasi nyoto ning bidang teknologi pendidikan lan pengembangan software pembelajaran,BACKGROUND_NOISE
+S09-T04-20102026.wav,132.92,144.42,S09,Jawa Jogja,WORK_EDUCATION,"Aku percoyo, pendidikan sing dikemas kanthi kreatif lan nggunakake teknologi sing tepat bakal mbantu akeh uwong supoyo luwih gampang lan seneng pas sinau",NONE
+S10-T01-20102026.wav,1.00,6.12,S10,Jawa Jogja,INTRO,"Halo kanca-kanca kabeh, jenengku [NAMA] lan biasane aku diundang [NAMA].",NONE
+S10-T01-20102026.wav,7.08,10.06,S10,Jawa Jogja,INTRO,"Aku asale saka Jogja, umurku telu likur taun.",NONE
+S10-T01-20102026.wav,11.04,17.50,S10,Jawa Jogja,INTRO,Saiki aku kuliah ning Fakultas Kedokteran Universitas Sebelas Maret Surakarta lan lagi nglakoni koas.,NONE
+S10-T01-20102026.wav,18.20,23.78,S10,Jawa Jogja,INTRO,"Koas kuwi tahap nalika mahasiswa kedokteran sinau langsung ning rumah sakit, ora mung ning kelas.",NONE
+S10-T01-20102026.wav,24.60,26.02,S10,Jawa Jogja,INTRO,Tahap iki pancen abot.,NONE
+S10-T01-20102026.wav,26.72,34.38,S10,Jawa Jogja,INTRO,"Nanging aku seneng, amarga ilmu sing biyen mung tak waca ning buku saiki bisa tak delok langsung ning pasien.",NONE
+S10-T01-20102026.wav,35.54,40.52,S10,Jawa Jogja,INTRO,"Sadurunge koas, yaiko-[TRUNCATED] yaiku nalika preklinik, aku ora mung kuliah.",TRUNCATED
+S10-T01-20102026.wav,40.98,42.88,S10,Jawa Jogja,INTRO,Aku uga aktif ing organisasi.,NONE
+S10-T01-20102026.wav,43.88,46.66,S10,Jawa Jogja,INTRO,Aku mela-[TRUNCATED] melu CIMSA lan Kastrat de Geneeskunde.,TRUNCATED
+S10-T01-20102026.wav,47.42,50.70,S10,Jawa Jogja,INTRO,"Ning CIMSA, aku tau dadi Human Resource Development Director,",NONE
+S10-T01-20102026.wav,51.50,56.74,S10,Jawa Jogja,INTRO,yaiku bagian sing ngurusi pengembangan anggota lan uga dadi Advanced Trainer.,NONE
+S10-T01-20102026.wav,57.62,61.24,S10,Jawa Jogja,INTRO,"Ing Kastrat de Geneeskunde, aku tau dadi wakil ketua eksternal.",NONE
+S10-T01-20102026.wav,61.94,71.92,S10,Jawa Jogja,INTRO,"Aku uga tau dadi asisten laboratorium fisiologi, yaiku ndampingi mahasiswa semester siji lan loro nalika sinau ning laboratorium fisiologi.",NONE
+S10-T01-20102026.wav,73.42,78.52,S10,Jawa Jogja,INTRO,"Saka kegiatan-kegiatan kuwi, aku ngerti yen aku seneng nerangke ilmu marang wong liya.",NONE
+S10-T01-20102026.wav,79.30,81.48,S10,Jawa Jogja,INTRO,"Mula, aku uga seneng melu lomba.",NONE
+S10-T01-20102026.wav,82.12,91.36,S10,Jawa Jogja,INTRO,"Aku wis lima kali oleh juara siji ing lomba poster publik lan total aku wis luwih saka sepuluh kali menang ing macem-macem lomba, kalebu lomba video edukasi.",NONE
+S10-T01-20102026.wav,92.54,100.42,S10,Jawa Jogja,INTRO,"Ing lomba kuwi, aku sinau ngowahi ilmu sing rumit dadi pesen sing gampang dimangerteni lan sinau makarya bareng tim.",NONE
+S10-T01-20102026.wav,101.94,104.74,S10,Jawa Jogja,INTRO,"Nek aku kudu nggambarke awakku dhewe, ana telung bab.",NONE
+S10-T01-20102026.wav,105.26,109.02,S10,Jawa Jogja,INTRO,"Sepisan, aku seneng nerangke ilmu supaya gampang dimangerteni.",NONE
+S10-T01-20102026.wav,109.66,114.42,S10,Jawa Jogja,INTRO,"Kapindho, aku seneng nggoleki sebab akibat saka sawijining perkara, ora mung ngapalke.",NONE
+S10-T01-20102026.wav,115.48,121.64,S10,Jawa Jogja,INTRO,"Katelu, aku seneng nyiapke kabeh sadurunge, kayata jadwal lan piranti kanggo dina sesuk.",NONE
+S10-T01-20102026.wav,122.66,127.32,S10,Jawa Jogja,INTRO,"Kadang lomba kuwi uga dadi kesempatan kanggo dolan. Mula nek ana wektu longgar,",NONE
+S10-T01-20102026.wav,127.76,131.24,S10,Jawa Jogja,INTRO,"aku seneng dolan, luwih-luwih nek bisa sinambi lomba.",NONE
+S10-T02-20102026.wav,1.66,3.82,S10,Jawa Jogja,DAILY,Aku arep crita keseharianku nalika koas.,NONE
+S10-T02-20102026.wav,4.86,7.08,S10,Jawa Jogja,DAILY,Dinaku diwiwiti jam papat esuk.,NONE
+S10-T02-20102026.wav,7.68,10.30,S10,Jawa Jogja,DAILY,"Jujur wae, kadang aku isih kepengin turu maneh.",NONE
+S10-T02-20102026.wav,11.04,13.82,S10,Jawa Jogja,DAILY,"Nanging, eee, jadwal koas ora bisa ditunda.",NONE
+S10-T02-20102026.wav,14.40,16.62,S10,Jawa Jogja,DAILY,Dadi aku kudu tangi lan siap-siap.,NONE
+S10-T02-20102026.wav,17.68,24.06,S10,Jawa Jogja,DAILY,"Sawise adus lan sarapan, aku ndeleng jadwal lan tugas dina iku, banjur mangkat menyang rumah sakit.",NONE
+S10-T02-20102026.wav,25.20,30.16,S10,Jawa Jogja,DAILY,Biasane aku ana ing Rumah Sakit UNS utawa Rumah Sakit Dokter Moewardi.,NONE
+S10-T02-20102026.wav,31.42,35.96,S10,Jawa Jogja,DAILY,Kegiatanku ning rumah sakit gumantung stase sing lagi tak jalani.,NONE
+S10-T02-20102026.wav,37.06,40.20,S10,Jawa Jogja,DAILY,Stase kuwi giliran departemen sing dilakoni mahasiswa koas.,NONE
+S10-T02-20102026.wav,41.10,48.16,S10,Jawa Jogja,DAILY,"Aku wis lan lagi nglakoni stase ing sawetara departemen, kayata penyakit dalam, bedah, lan anestesi.",NONE
+S10-T02-20102026.wav,49.46,58.84,S10,Jawa Jogja,DAILY,"Ing stase-stase kuwi, biasane aku melu visit, mriksa pasien, nulis cathetan, lan ngerjakake tugas saka dosen pembimbing.",NONE
+S10-T02-20102026.wav,59.84,65.12,S10,Jawa Jogja,DAILY,"Kadang aku uga kudu nyiapake, eee, nyiapke laporan kasus utawa presentasi.",NONE
+S10-T02-20102026.wav,66.30,69.74,S10,Jawa Jogja,DAILY,Visite kuwi biasane dadi wiwitan kegiatan ing rumah sakit.,NONE
+S10-T02-20102026.wav,70.24,78.34,S10,Jawa Jogja,DAILY,"Ing kono, aku nyiapke cathetan pasien, ngrungok-[TRUNCATED] eee, ngrungokake penjelasan dokter pembimbing, lan nyathet apa sing kudu ditindaklanjuti.",TRUNCATED
+S10-T02-20102026.wav,79.08,87.92,S10,Jawa Jogja,DAILY,"Saka visit, aku sinau yen siji pasien kuwi ora mung bab diagnosis, nanging uga bab kepiye kondisine saka dina menyang dina.",NONE
+S10-T02-20102026.wav,88.76,91.10,S10,Jawa Jogja,DAILY,"Nalika awan, aku mangan karo kanca-kanca koas.",NONE
+S10-T02-20102026.wav,92.04,96.66,S10,Jawa Jogja,DAILY,"Obrolane kadang, eee, bab kasus, kadang ya bab sing ora penting.",NONE
+S10-T02-20102026.wav,97.40,104.78,S10,Jawa Jogja,DAILY,"Nanging wektu kuwi penting, amarga bisa nggawe awak lan pikiran luwih santai sadurunge nerusake kegiatan.",NONE
+S10-T02-20102026.wav,105.96,111.42,S10,Jawa Jogja,DAILY,"Nek jadwal wis longgar, sore aku olahraga, banjur sinau utawa ngerjakake tugas ning kafe.",NONE
+S10-T02-20102026.wav,112.30,117.46,S10,Jawa Jogja,DAILY,Aku butuh wektu kaya ngono kanggo ngurangi kesel lan nyegerake pikiran.,NONE
+S10-T02-20102026.wav,118.74,120.68,S10,Jawa Jogja,DAILY,Bengi aku mangan banjur ngaso.,NONE
+S10-T02-20102026.wav,121.18,125.08,S10,Jawa Jogja,DAILY,"Nek lagi jaga, jadwale beda, lan turu dadi barang larang.",NONE
+S10-T02-20102026.wav,125.96,128.88,S10,Jawa Jogja,DAILY,"Nalika jaga, aku melu mantau pasien nganti bengi.",NONE
+S10-T02-20102026.wav,129.52,134.32,S10,Jawa Jogja,DAILY,"Kadang ana pasien anyar sing kudu dipriksa, kadang kondisi pasien owah.",NONE
+S10-T02-20102026.wav,134.98,140.90,S10,Jawa Jogja,DAILY,Ing kono aku sinau mutusake apa sing kudu ditindakake dhisik lan kapan kudu nglapor marang dokter.,NONE
+S10-T02-20102026.wav,142.56,145.38,S10,Jawa Jogja,DAILY,Mulane aku nyoba ngatur wektu supaya ora kebacut.,NONE
+S10-T02-20102026.wav,146.04,149.62,S10,Jawa Jogja,DAILY,"Amarga nek kurang turu, esuke angel mikir lan gampang salah.",NONE
+S10-T02-20102026.wav,150.74,155.26,S10,Jawa Jogja,DAILY,"Ning rumah sakit, kesalahan cilik bisa ngganggu pasien, mulane aku kudu tetep waspada.",NONE
+S10-T02-20102026.wav,156.90,160.64,S10,Jawa Jogja,DAILY,"Ing pungkasane stase, biasane ana ujian lan laporan kasus.",NONE
+S10-T02-20102026.wav,161.58,165.22,S10,Jawa Jogja,DAILY,"Mulane aku kudu sinau saka pasien nyata, ora mung saka buku.",NONE
+S10-T02-20102026.wav,166.14,170.74,S10,Jawa Jogja,DAILY,"Sadurunge turu, aku ndeleng jadwal sesuk lan mesthekake kabeh piranti wis siap.",NONE
+S10-T02-20102026.wav,171.64,176.34,S10,Jawa Jogja,DAILY,"Cara iki nggawe esuke aku ora kesusu, amarga dinaku diwiwiti esuk banget.",NONE
+S10-T02-20102026.wav,177.24,179.42,S10,Jawa Jogja,DAILY,Saben dina ana pasien anyar lan ilmu anyar.,NONE
+S10-T02-20102026.wav,180.32,183.38,S10,Jawa Jogja,DAILY,"Mulane, sanajan kesel, aku tetep seneng nglakoni koas.",NONE
+S10-T03-20102026.wav,1.60,6.58,S10,Jawa Jogja,TRAVEL,"Aku arep crita dolan sing paling tak elingi, yaiku dolan sinambi lomba menyang Padang.",NONE
+S10-T03-20102026.wav,7.58,11.64,S10,Jawa Jogja,TRAVEL,Aku lan kanca awale mung omong-omongan arep melu lomba ning kono.,NONE
+S10-T03-20102026.wav,12.38,15.46,S10,Jawa Jogja,TRAVEL,"Nanging ora nyana, eee, rencana kuwi malah dadi tenan.",NONE
+S10-T03-20102026.wav,16.08,19.32,S10,Jawa Jogja,TRAVEL,"Sawise lomba rampung, aku duwe wektu kanggo dolan sedhela.",NONE
+S10-T03-20102026.wav,20.10,22.26,S10,Jawa Jogja,TRAVEL,Aku tuku nasi Padang ing Lamun Ombak.,NONE
+S10-T03-20102026.wav,23.04,29.60,S10,Jawa Jogja,TRAVEL,"Nasi Padang ing Padang, eee, dhewe pancen kudu dicoba, amarga kuwi panganan khas saka daerah kono.",NONE
+S10-T03-20102026.wav,30.62,33.20,S10,Jawa Jogja,TRAVEL,"Banjur, aku mampir menyang masjid sing ana pantaine.",NONE
+S10-T03-20102026.wav,34.30,39.76,S10,Jawa Jogja,TRAVEL,"Ndeleng segara, eee, saka cedhak masjid nggawe atiku tentrem, apa maneh sawise rampung lomba.",NONE
+S10-T03-20102026.wav,40.88,44.62,S10,Jawa Jogja,TRAVEL,Nanging kedadeyan sing paling lucu muncul pas aku tuku tiket pesawat.,NONE
+S10-T03-20102026.wav,45.40,46.86,S10,Jawa Jogja,TRAVEL,"Mbake sing ngladeni takon,",NONE
+S10-T03-20102026.wav,47.50,50.70,S10,Jawa Jogja,TRAVEL,"""Kak, iki per-[TRUNCATED] iki perjalanane isih sasi ngarep, ya?""",TRUNCATED
+S10-T03-20102026.wav,51.30,55.12,S10,Jawa Jogja,TRAVEL,"Aku kaget, lan saka kono aku ngerti yen aku salah mesen tiket.",NONE
+S10-T03-20102026.wav,55.72,60.94,S10,Jawa Jogja,TRAVEL,"Dadi dina kuwi aku ora bisa budhal, lan akhire kudu nginep ing Padang sedina maneh.",NONE
+S10-T03-20102026.wav,61.80,68.06,S10,Jawa Jogja,TRAVEL,"Nalika kedadeyan, aku pancen kaget, nanging saiki nek dielingi, aku isih ngguyu dhewe.",NONE
+S10-T03-20102026.wav,68.90,73.28,S10,Jawa Jogja,TRAVEL,Saka kono aku sinau yen rencana sing mleset kadang malah nambah crita.,NONE
+S10-T03-20102026.wav,74.02,77.24,S10,Jawa Jogja,TRAVEL,Mugi-mugi mbesuk aku isih bisa dolan sinambi lomba maneh.,NONE
+S10-T04-20102026.wav,0.98,3.10,S10,Jawa Jogja,WORK_EDUCATION,Aku arep crita bab pendidikan lan rencanaku.,NONE
+S10-T04-20102026.wav,4.38,8.24,S10,Jawa Jogja,WORK_EDUCATION,Aku isih dadi mahasiswa kedokteran Universitas Sebelas Maret lan lagi koas.,NONE
+S10-T04-20102026.wav,9.14,14.62,S10,Jawa Jogja,WORK_EDUCATION,"Latihan klinikku ana ing Rumah Sakit UNS lan rumah sakit jejaring, kalebu Rumah Sakit Dokter Moewardi.",NONE
+S10-T04-20102026.wav,15.76,20.26,S10,Jawa Jogja,WORK_EDUCATION,"Sadurunge koas, nalika preklinik, aku duwe pengalaman organisasi sing lumayan akeh.",NONE
+S10-T04-20102026.wav,21.32,26.16,S10,Jawa Jogja,WORK_EDUCATION,"Ing CIMSA, aku dadi trainer ing National Leadership Summit lan Training New Trainer.",NONE
+S10-T04-20102026.wav,26.98,31.62,S10,Jawa Jogja,WORK_EDUCATION,Aku uga tau dadi pembicara ing Pre-Activity Training The Explorer CIMSA.,NONE
+S10-T04-20102026.wav,32.72,36.28,S10,Jawa Jogja,WORK_EDUCATION,"Ing Kastrat de Geneeskunde, aku tau dadi mentor ing Scientific Training.",NONE
+S10-T04-20102026.wav,37.44,41.02,S10,Jawa Jogja,WORK_EDUCATION,Aku uga tau dadi wakil ketua operasional MEDSMOTION.,NONE
+S10-T04-20102026.wav,41.96,45.48,S10,Jawa Jogja,WORK_EDUCATION,"Eee, MEDSMOTION kuwi lomba keilmiahan paling gedhe ing FK UNS.",NONE
+S10-T04-20102026.wav,47.10,51.60,S10,Jawa Jogja,WORK_EDUCATION,"Saka kono, aku ngerti bedane ilmu ing kelas karo nyambut gawe ing lapangan.",NONE
+S10-T04-20102026.wav,53.10,61.30,S10,Jawa Jogja,WORK_EDUCATION,Aku uga tau nampa penghargaan mahasiswa berprestasi ing Malam Apresiasi FK UNS lan dadi awardee Beasiswa Cendekia Baznas.,NONE
+S10-T04-20102026.wav,62.56,67.92,S10,Jawa Jogja,WORK_EDUCATION,"Ing lomba, aku kudu mikir cepet, makarya bareng tim, lan presentasi ing ngarepe juri.",NONE
+S10-T04-20102026.wav,68.64,71.94,S10,Jawa Jogja,WORK_EDUCATION,"Kadang kesel lan stres, nanging pengalaman kuwi larang regane.",NONE
+S10-T04-20102026.wav,73.02,75.88,S10,Jawa Jogja,WORK_EDUCATION,"Saka kabeh pengalaman kuwi, caraku sinau dadi luwih jelas.",NONE
+S10-T04-20102026.wav,76.62,78.44,S10,Jawa Jogja,WORK_EDUCATION,Aku seneng nggoleki sebab akibat.,NONE
+S10-T04-20102026.wav,78.94,88.56,S10,Jawa Jogja,WORK_EDUCATION,"Nek aku ngerti kenapa penyakit kedadeyan lan kenapa terapi tertentu dipilih, ilmune ora gampang lali lan bisa tak sambungake karo kasus liyane, ora mung ngapalke.",NONE
+S10-T04-20102026.wav,90.06,92.80,S10,Jawa Jogja,WORK_EDUCATION,"Ing koas, aku uga sinau komunikasi.",NONE
+S10-T04-20102026.wav,93.38,101.12,S10,Jawa Jogja,WORK_EDUCATION,"Nerangake kondisi pasien marang keluargane kudu nganggo basa sing gampang dimangerteni, ora mung nganggo istilah medis.",NONE
+S10-T04-20102026.wav,102.22,105.48,S10,Jawa Jogja,WORK_EDUCATION,Kuwi padha karo nalika aku nerangke ilmu liwat poster lan training.,NONE
+S10-T04-20102026.wav,106.58,116.62,S10,Jawa Jogja,WORK_EDUCATION,"Aku uga sinau makarya bareng tim ing rumah sakit, saka dokter pembimbing, kanca-kanca koas, nganti perawat, amarga pasien ora bisa diurus dhewe-dhewe.",NONE
+S10-T04-20102026.wav,118.38,125.18,S10,Jawa Jogja,WORK_EDUCATION,"Aku wis kulina nerangke ilm-[TRUNCATED] ilmu liwat poster, video, lan training, mula aku duwe rencana kanggo mbesuk.",TRUNCATED
+S10-T04-20102026.wav,126.08,134.46,S10,Jawa Jogja,WORK_EDUCATION,"Sawise lulus, aku pengin terus makarya ing bidang kedokteran, nggawe platform edukasi kesehatan, lan nerusake sekolah spesialis.",NONE
+S10-T04-20102026.wav,135.56,142.70,S10,Jawa Jogja,WORK_EDUCATION,"Platform kuwi tak pengini dadi jalaran, eee, kanggo nuduhake ilmu kedok-[TRUNCATED] ilmu kesehatan, eee, marang wong akeh.",TRUNCATED
+S10-T04-20102026.wav,143.92,149.48,S10,Jawa Jogja,WORK_EDUCATION,"Aku uga ngerti yen ilmu kedokteran terus owah, dadi aku ter-[TRUNCATED] kudu terus sinau, kalebu liwat sekolah spesialis.",TRUNCATED
+S10-T04-20102026.wav,151.70,154.10,S10,Jawa Jogja,WORK_EDUCATION,Aku percaya ilmu lan pengalaman kudu mlaku bareng.,NONE
+S10-T04-20102026.wav,154.94,156.40,S10,Jawa Jogja,WORK_EDUCATION,Pinter ing teori durung cukup.,NONE
+S10-T04-20102026.wav,157.00,159.76,S10,Jawa Jogja,WORK_EDUCATION,Aku uga kudu makarya kanthi tliti lan tanggung jawab.,NONE

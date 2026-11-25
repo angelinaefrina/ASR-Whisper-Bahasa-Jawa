@@ -1,0 +1,11 @@
+data/raw/
+data/segments/
+checkpoints/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+*.wav
+*.pt
+*.bin
+*.safetensors
