@@ -1,0 +1,17 @@
+{
+  "run_name": "freeze_lr3e-05_ep3_jw",
+  "experiment_group": "freeze",
+  "fold": 1,
+  "best_val_wer": 0.5550811272416738,
+  "best_val_cer": 0.23154800783801438,
+  "best_epoch": 3.0,
+  "best_step": 228,
+  "test_wer": null,
+  "test_cer": null,
+  "train_loss": 2.16647561077486,
+  "train_wall_time_seconds": 1181.41,
+  "peak_gpu_memory_allocated_mb": 3167.5,
+  "trainable_params": 153580800,
+  "total_params": 241734912,
+  "best_model_dir": "checkpoints/finetuning/fold1/freeze_lr3e-05_ep3_jw/best_model"
+}

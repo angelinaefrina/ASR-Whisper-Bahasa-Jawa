@@ -1,0 +1,17 @@
+{
+  "run_name": "lr3e-05_ep3_full_id",
+  "experiment_group": "language",
+  "fold": 1,
+  "best_val_wer": 0.4594363791631085,
+  "best_val_cer": 0.16149575440888309,
+  "best_epoch": 3.0,
+  "best_step": 228,
+  "test_wer": null,
+  "test_cer": null,
+  "train_loss": 1.7669978361380727,
+  "train_wall_time_seconds": 1307.24,
+  "peak_gpu_memory_allocated_mb": 4495.38,
+  "trainable_params": 241734912,
+  "total_params": 241734912,
+  "best_model_dir": "checkpoints/finetuning/fold1/lr3e-05_ep3_full_id/best_model"
+}
