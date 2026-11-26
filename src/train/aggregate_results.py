@@ -95,9 +95,9 @@ def collect(fold_dir: Path) -> list[dict[str, Any]]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--runs_root", default=str(REPO_ROOT / "results" / "finetuning" / "runs"))
-    parser.add_argument("--out_dir", default=str(REPO_ROOT / "results" / "finetuning"))
+    parser.add_argument("--out_dir", default=str(REPO_ROOT / "results" / "finetuning" / "metrics"))
     parser.add_argument("--fold1", type=int, default=1)
-    parser.add_argument("--cv_folds", type=int, nargs="*", default=[2, 3])
+    parser.add_argument("--cv_folds", type=int, nargs="*", default=[2, 3, 4, 5])
     args = parser.parse_args()
     runs_root = Path(args.runs_root)
     out_dir = Path(args.out_dir)
@@ -118,14 +118,14 @@ def main() -> int:
     if cv_rows:
         cv = pd.DataFrame(cv_rows)
         cv = cv[cv["test_wer"].notna()].sort_values(["fold", "run_name"])
-        cv.to_csv(out_dir / "cv_folds_2_3.csv", index=False)
+        cv.to_csv(out_dir / "cv_folds.csv", index=False)
         print("\n" + cv[["fold", "run_name", "best_val_wer", "test_wer", "test_cer"]].to_string(index=False))
         if len(cv):
             print(
                 f"\nCV mean test WER={cv['test_wer'].mean():.4f} "
                 f"CER={cv['test_cer'].mean():.4f} ({len(cv)} folds)"
             )
-        print(f"Wrote {out_dir / 'cv_folds_2_3.csv'} ({len(cv)} runs)")
+        print(f"Wrote {out_dir / 'cv_folds.csv'} ({len(cv)} runs)")
     else:
         print("No cross-validation runs with test metrics found")
     return 0

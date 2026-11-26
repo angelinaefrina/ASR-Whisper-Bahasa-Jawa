@@ -27,7 +27,7 @@ save_total_limit: 2
 early_stopping_patience: 0
 output_root: results/finetuning/runs
 checkpoint_root: checkpoints/finetuning
-run_name: id_lr3e-05_ep3_full
+run_name: lr3e-05_ep3_full_id
 experiment_group: language
 hf_cache_dir: ../hf-cache
 attn_implementation: null

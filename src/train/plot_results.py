@@ -64,7 +64,7 @@ def style_figure(fig: plt.Figure, title: str) -> None:
     fig.text(
         0.02,
         0.01,
-        "Values are also available in fold1_experiments.csv / cv_folds_2_3.csv.",
+        "Values are also available in results/finetuning/metrics/.",
         color=MUTED,
         fontsize=8,
     )
@@ -226,7 +226,51 @@ def plot_cv(df: pd.DataFrame, out_path: Path) -> None:
         style_axis(ax, label, "", label)
         ax.set_ylim(0, max(0.05, np.nanmax(np.r_[val, test]) * 1.22))
     axes[0].legend(frameon=False, fontsize=8, labelcolor=INK_SECONDARY)
-    style_figure(fig, "Partial cross-validation: folds 2-3")
+    style_figure(fig, "Cross-validation: folds 2-5")
+    fig.tight_layout(rect=[0.02, 0.04, 0.98, 0.92])
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(out_path, dpi=150, facecolor=SURFACE)
+    plt.close(fig)
+
+
+def plot_decoding(df: pd.DataFrame, out_path: Path) -> None:
+    if df.empty or "beam_size" not in df:
+        return
+    data = df[df["split"] == "test"].copy()
+    if data.empty:
+        return
+    folds = sorted(data["fold"].unique())
+    x = np.arange(len(folds))
+    width = 0.34
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.3))
+    for ax, (col, label) in zip(axes, [("wer", "WER"), ("cer", "CER")]):
+        greedy = [
+            data.loc[(data["fold"] == f) & (data["beam_size"] == 1), col].mean()
+            for f in folds
+        ]
+        beam = [
+            data.loc[(data["fold"] == f) & (data["beam_size"] == 5), col].mean()
+            for f in folds
+        ]
+        ax.bar(x - width / 2, greedy, width, color="#2a78d6", label="Greedy")
+        ax.bar(x + width / 2, beam, width, color="#eb6834", label="Beam-5")
+        for offset, values in [(-width / 2, greedy), (width / 2, beam)]:
+            for xi, value in zip(x + offset, values):
+                if np.isfinite(value):
+                    ax.text(
+                        xi,
+                        value + 0.005,
+                        f"{value:.3f}",
+                        ha="center",
+                        va="bottom",
+                        fontsize=7,
+                        color=INK_SECONDARY,
+                    )
+        ax.set_xticks(x, [f"Fold {f}" for f in folds])
+        style_axis(ax, label, "", label)
+        ax.set_ylim(0, max(0.05, np.nanmax(np.r_[greedy, beam]) * 1.22))
+    axes[0].legend(frameon=False, fontsize=8, labelcolor=INK_SECONDARY)
+    style_figure(fig, "Test-set decoding: greedy vs beam-5")
     fig.tight_layout(rect=[0.02, 0.04, 0.98, 0.92])
     out_path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out_path, dpi=150, facecolor=SURFACE)
@@ -242,8 +286,9 @@ def main() -> int:
     args = parser.parse_args()
     results_dir = resolve_dir(args.results_dir)
     figures_dir = results_dir / "figures"
-    fold1_path = results_dir / "fold1_experiments.csv"
-    cv_path = results_dir / "cv_folds_2_3.csv"
+    fold1_path = results_dir / "metrics" / "fold1_experiments.csv"
+    cv_path = results_dir / "metrics" / "cv_folds.csv"
+    decoding_path = results_dir / "metrics" / "decoding_comparison.csv"
 
     if not fold1_path.exists():
         print(f"No fold-1 summary found: {fold1_path}")
@@ -288,7 +333,10 @@ def main() -> int:
 
     if cv_path.exists():
         cv = pd.read_csv(cv_path)
-        plot_cv(cv, figures_dir / "cv_folds_2_3.png")
+        plot_cv(cv, figures_dir / "cv_folds.png")
+    if decoding_path.exists():
+        decoding = pd.read_csv(decoding_path)
+        plot_decoding(decoding, figures_dir / "decoding_comparison.png")
 
     print(f"Figures written to {figures_dir}")
     return 0

@@ -1,0 +1,17 @@
+{
+  "run_name": "cv_fold4_lr3e-05_ep3_id",
+  "experiment_group": "cv",
+  "fold": 4,
+  "best_val_wer": 0.40825285338015804,
+  "best_val_cer": 0.13549400342661336,
+  "best_epoch": 3.0,
+  "best_step": 237,
+  "test_wer": 0.2548856548856549,
+  "test_cer": 0.07643578141315698,
+  "train_loss": 1.8803144059603727,
+  "train_wall_time_seconds": 648.77,
+  "peak_gpu_memory_allocated_mb": 4494.91,
+  "trainable_params": 241734912,
+  "total_params": 241734912,
+  "best_model_dir": "checkpoints/finetuning/fold4/cv_fold4_lr3e-05_ep3_id/best_model"
+}

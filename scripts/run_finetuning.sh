@@ -5,7 +5,7 @@
 #   bash scripts/run_finetuning.sh baseline
 #   bash scripts/run_finetuning.sh single-fold 4
 #   bash scripts/run_finetuning.sh fold1-grid
-#   bash scripts/run_finetuning.sh cv 2 3
+#   bash scripts/run_finetuning.sh cv 2 3 4 5
 #   bash scripts/run_finetuning.sh all
 #   bash scripts/run_finetuning.sh lr-grid
 #   bash scripts/run_finetuning.sh aggregate
@@ -82,7 +82,7 @@ lr_grid() {
 }
 
 best_lr_from_csv() {
-  "$PYTHON_BIN" - "results/finetuning/fold1_experiments.csv" <<'PY' | tr -d '\r'
+  "$PYTHON_BIN" - "results/finetuning/metrics/fold1_experiments.csv" <<'PY' | tr -d '\r'
 import sys
 import pandas as pd
 
@@ -96,7 +96,7 @@ PY
 }
 
 best_epochs_from_csv() {
-  "$PYTHON_BIN" - "results/finetuning/fold1_experiments.csv" "$BEST_LR" <<'PY' | tr -d '\r'
+  "$PYTHON_BIN" - "results/finetuning/metrics/fold1_experiments.csv" "$BEST_LR" <<'PY' | tr -d '\r'
 import sys
 import pandas as pd
 
@@ -114,7 +114,7 @@ PY
 }
 
 best_config_from_csv() {
-  "$PYTHON_BIN" - "results/finetuning/fold1_experiments.csv" <<'PY' | tr -d '\r'
+  "$PYTHON_BIN" - "results/finetuning/metrics/fold1_experiments.csv" <<'PY' | tr -d '\r'
 import sys
 import pandas as pd
 
@@ -171,7 +171,7 @@ cv_runs() {
   load_best_config
   local folds=("$@")
   if [[ ${#folds[@]} -eq 0 ]]; then
-    folds=(2 3)
+    folds=(2 3 4 5)
   fi
   for fold in "${folds[@]}"; do
     run_one "$fold" "cv_fold${fold}_lr${BEST_LR}_ep${BEST_EPOCHS}_${BEST_LANG}" cv \
@@ -210,7 +210,7 @@ case "${1:-help}" in
   cv) shift; cv_runs "$@"; aggregate ;;
   all)
     fold1_grid
-    cv_runs 2 3
+    cv_runs 2 3 4 5
     aggregate
     plot_results
     ;;
@@ -221,11 +221,11 @@ case "${1:-help}" in
   aggregate) aggregate ;;
   plot) plot_results ;;
   help)
-    sed -n '2,20p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '2,21p' "$0" | sed 's/^# \{0,1\}//'
     exit 0
     ;;
   *)
-    sed -n '2,20p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '2,21p' "$0" | sed 's/^# \{0,1\}//'
     exit 1
     ;;
 esac
