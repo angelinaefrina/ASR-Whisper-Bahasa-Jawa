@@ -1,0 +1,5 @@
+models: [small, large-v3]
+languages: [jw]
+decodings: [beam5]
+folds: [1, 2, 3, 4, 5]
+split: test

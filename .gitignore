@@ -9,3 +9,9 @@ __pycache__/
 *.pt
 *.bin
 *.safetensors
+
+# hasil smoke test / cache
+experiments/runs/_smoke/
+.gradio/
+flagged/
+hf-cache/

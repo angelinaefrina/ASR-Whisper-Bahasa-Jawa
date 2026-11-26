@@ -1,0 +1,5 @@
+models: [small, medium, large-v3]
+languages: [jw, id, auto]
+decodings: [beam5]
+folds: [1]
+split: val

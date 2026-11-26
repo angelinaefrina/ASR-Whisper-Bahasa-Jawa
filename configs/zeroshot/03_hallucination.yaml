@@ -1,0 +1,7 @@
+models: [small, large-v3]
+languages: [jw]
+decodings: [greedy_nofilter, greedy, beam5, beam5_fallback]
+folds: [1]
+split: val
+max_gap_clips: 40
+min_gap: 1.5

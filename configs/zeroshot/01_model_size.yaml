@@ -1,0 +1,5 @@
+models: [tiny, base, small, medium, large-v3, large-v3-turbo]
+languages: [jw]
+decodings: [greedy, beam5]
+folds: [1]
+split: val

@@ -1,10 +1,24 @@
 # requirements.txt
+# Versi dikunci supaya hasil bisa direproduksi (spesifikasi 5A).
+# Install: python -m pip install -r requirements.txt
+
+# --- data ---
 datasets==5.2.0
 pandas==3.0.1
 pyarrow==26.0.1
-
+numpy==2.5.0
 soundfile==0.14.0
-openai-whisper
-torch
-jiwer
-gradio
+scipy==1.18.1               # resampling audio demo (mic 44.1/48 kHz -> 16 kHz)
+PyYAML==6.0.4
+
+# --- model ---
+torch==2.15.0
+openai-whisper==20250625     # zero-shot (src/inference/transcribe.py)
+transformers==5.24.1         # fine-tuning (src/train) & demo
+accelerate==1.16.0
+
+# --- evaluasi ---
+jiwer==4.0.0
+
+# --- demo ---
+gradio==6.32.0
