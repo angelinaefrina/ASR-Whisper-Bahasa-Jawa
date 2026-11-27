@@ -6,5 +6,11 @@ pyarrow==26.0.1
 soundfile==0.14.0
 openai-whisper
 torch
+transformers
+accelerate
+peft
+pyyaml
 jiwer
+matplotlib
+tensorboard
 gradio

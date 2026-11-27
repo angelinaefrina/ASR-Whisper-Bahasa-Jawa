@@ -1,0 +1,28 @@
+{
+  "checkpoint": "checkpoints/finetuning/fold1/medium_lora_r16_lr1e-04_ep3_id/best_model",
+  "fold": 1,
+  "split": "test",
+  "language": "id",
+  "max_length": 128,
+  "limit": null,
+  "results": [
+    {
+      "beam_size": 1,
+      "samples": 178,
+      "wer": 0.4968579807289485,
+      "cer": 0.12815070310427168,
+      "runtime_seconds": 178.08,
+      "samples_per_second": 0.9996,
+      "peak_gpu_memory_allocated_mb": 2934.6
+    },
+    {
+      "beam_size": 5,
+      "samples": 178,
+      "wer": 0.4733975701717637,
+      "cer": 0.11992570973733085,
+      "runtime_seconds": 558.71,
+      "samples_per_second": 0.3186,
+      "peak_gpu_memory_allocated_mb": 2934.6
+    }
+  ]
+}

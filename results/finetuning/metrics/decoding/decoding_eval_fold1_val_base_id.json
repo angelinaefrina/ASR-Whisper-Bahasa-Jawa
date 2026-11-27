@@ -1,0 +1,28 @@
+{
+  "checkpoint": "checkpoints/finetuning/fold1/base_lr3e-05_ep3_full_id/best_model",
+  "fold": 1,
+  "split": "val",
+  "language": "id",
+  "max_length": 128,
+  "limit": null,
+  "results": [
+    {
+      "beam_size": 1,
+      "samples": 119,
+      "wer": 0.6208368915456874,
+      "cer": 0.25261267145656435,
+      "runtime_seconds": 12.8,
+      "samples_per_second": 9.2948,
+      "peak_gpu_memory_allocated_mb": 0.0
+    },
+    {
+      "beam_size": 5,
+      "samples": 119,
+      "wer": 0.5815542271562767,
+      "cer": 0.2353037230568256,
+      "runtime_seconds": 40.26,
+      "samples_per_second": 2.9555,
+      "peak_gpu_memory_allocated_mb": 0.0
+    }
+  ]
+}

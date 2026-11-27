@@ -101,6 +101,11 @@ DEFAULTS: dict[str, Any] = {
     "resume_from_checkpoint": None,
     "overwrite": False,
     "report_to": "tensorboard",
+    "use_lora": False,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_target_modules": ["q_proj", "v_proj"],
 }
 
 
@@ -172,6 +177,11 @@ def build_parser(defaults: dict[str, Any]) -> argparse.ArgumentParser:
     p.add_argument("--resume_from_checkpoint", default=defaults["resume_from_checkpoint"])
     p.add_argument("--overwrite", type=str2bool, default=defaults["overwrite"])
     p.add_argument("--report_to", default=defaults["report_to"])
+    p.add_argument("--use_lora", type=str2bool, default=defaults["use_lora"])
+    p.add_argument("--lora_r", type=int, default=defaults["lora_r"])
+    p.add_argument("--lora_alpha", type=int, default=defaults["lora_alpha"])
+    p.add_argument("--lora_dropout", type=float, default=defaults["lora_dropout"])
+    p.add_argument("--lora_target_modules", nargs="+", default=defaults["lora_target_modules"])
     return p
 
 
@@ -205,21 +215,31 @@ def display_path(path: str | Path) -> str:
 def make_run_name(args: argparse.Namespace) -> str:
     if args.run_name:
         return args.run_name
-    mode = "frozen" if args.freeze_encoder else "full"
+    mode = "lora" if args.use_lora else ("frozen" if args.freeze_encoder else "full")
     budget = f"steps{args.max_steps}" if args.max_steps > 0 else f"ep{args.num_train_epochs:g}"
     lr = f"{args.learning_rate:g}"
-    return f"f{args.fold}_{mode}_lr{lr}_{budget}_{args.train_language}_s{args.seed}"
+    model_slug = args.model_name.rsplit("/", 1)[-1].replace("whisper-", "")
+    prefix = f"f{args.fold}" if model_slug == "small" else f"f{args.fold}_{model_slug}"
+    return f"{prefix}_{mode}_lr{lr}_{budget}_{args.train_language}_s{args.seed}"
 
 
-def get_precision(args: argparse.Namespace) -> tuple[bool, bool]:
+def get_device() -> str:
+    if torch.cuda.is_available():
+        return "cuda"
+    if hasattr(torch.backends, "mps") and torch.backends.mps.is_available():
+        return "mps"
+    return "cpu"
+
+
+def get_precision(args: argparse.Namespace, device: str) -> tuple[bool, bool]:
+    if device != "cuda":
+        return False, False
     if args.precision == "fp32":
         return False, False
     if args.precision == "bf16":
         return True, False
     if args.precision == "fp16":
         return False, True
-    if not torch.cuda.is_available():
-        return False, False
     if torch.cuda.is_bf16_supported():
         return True, False
     return False, True
@@ -469,14 +489,14 @@ def main(argv: list[str] | None = None) -> int:
 
     print(f"Train examples: {len(train_ds)}; val examples: {len(val_ds)}", flush=True)
 
-    print(f"Loading model: {args.model_name}", flush=True)
+    device = get_device()
+    print(f"Loading model: {args.model_name} (device={device})", flush=True)
     model_kwargs: dict[str, Any] = {}
     if args.attn_implementation:
         model_kwargs["attn_implementation"] = args.attn_implementation
     model = WhisperForConditionalGeneration.from_pretrained(args.model_name, **model_kwargs)
-    model.to("cuda" if torch.cuda.is_available() else "cpu")
 
-    if args.freeze_encoder:
+    if args.freeze_encoder and not args.use_lora:
         for param in model.model.encoder.parameters():
             param.requires_grad = False
 
@@ -487,6 +507,22 @@ def main(argv: list[str] | None = None) -> int:
     if args.gradient_checkpointing:
         model.config.use_cache = False
 
+    if args.use_lora:
+        from peft import LoraConfig, get_peft_model
+
+        if args.gradient_checkpointing:
+            model.enable_input_require_grads()
+        lora_config = LoraConfig(
+            r=args.lora_r,
+            lora_alpha=args.lora_alpha,
+            lora_dropout=args.lora_dropout,
+            target_modules=args.lora_target_modules,
+            bias="none",
+        )
+        model = get_peft_model(model, lora_config)
+
+    model.to(device)
+
     total_params = sum(p.numel() for p in model.parameters())
     trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
     print(
@@ -495,8 +531,8 @@ def main(argv: list[str] | None = None) -> int:
         flush=True,
     )
 
-    bf16, fp16 = get_precision(args)
-    use_cpu = not torch.cuda.is_available()
+    bf16, fp16 = get_precision(args, device)
+    use_cpu = device == "cpu"
     training_args = Seq2SeqTrainingArguments(
         output_dir=str(checkpoint_dir),
         run_name=run_name,
@@ -530,6 +566,7 @@ def main(argv: list[str] | None = None) -> int:
         activation_checkpointing=args.gradient_checkpointing,
         activation_checkpointing_kwargs={"use_reentrant": False},
         dataloader_num_workers=0,
+        dataloader_pin_memory=(device == "cuda"),
         remove_unused_columns=False,
         label_names=["labels"],
         seed=args.seed,
@@ -576,12 +613,15 @@ def main(argv: list[str] | None = None) -> int:
         print("Evaluating locked test split...", flush=True)
         test_metrics = trainer.evaluate(eval_dataset=test_ds, metric_key_prefix="test")
 
-    peak_alloc = (
-        torch.cuda.max_memory_allocated() / 2**20 if torch.cuda.is_available() else 0.0
-    )
-    peak_reserved = (
-        torch.cuda.max_memory_reserved() / 2**20 if torch.cuda.is_available() else 0.0
-    )
+    if device == "cuda":
+        peak_alloc = torch.cuda.max_memory_allocated() / 2**20
+        peak_reserved = torch.cuda.max_memory_reserved() / 2**20
+    elif device == "mps" and hasattr(torch, "mps") and hasattr(torch.mps, "current_allocated_memory"):
+        peak_alloc = torch.mps.current_allocated_memory() / 2**20
+        peak_reserved = 0.0
+    else:
+        peak_alloc = 0.0
+        peak_reserved = 0.0
     eval_history = [dict(entry) for entry in trainer.state.log_history if "eval_wer" in entry]
     best_eval_metrics = (
         min(eval_history, key=lambda entry: entry["eval_wer"]) if eval_history else {}

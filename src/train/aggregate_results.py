@@ -57,6 +57,8 @@ def summary_to_row(summary: dict[str, Any], summary_path: Path) -> dict[str, Any
     return {
         "run_name": summary.get("run_name", run_dir.name),
         "experiment_group": infer_group(summary, config),
+        "model_name": config.get("model_name", "openai/whisper-small"),
+        "use_lora": config.get("use_lora", False),
         "fold": summary.get("fold"),
         "learning_rate": config.get("learning_rate"),
         "num_train_epochs": config.get("num_train_epochs"),
