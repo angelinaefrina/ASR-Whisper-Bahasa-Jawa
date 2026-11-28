@@ -1,0 +1,13 @@
+{
+  "run_name": "zs_large-v3-turbo_jw_beam5",
+  "model": "large-v3-turbo",
+  "language": "jw",
+  "decoding": "beam5",
+  "n_clips": 33,
+  "n_nonempty": 32,
+  "hallucination_rate": 0.9696969696969697,
+  "mean_words": 14.93939393939394,
+  "rate_corpus_gap": 1.0,
+  "rate_digital_silence": 0.6666666666666666,
+  "rate_white_noise": 1.0
+}

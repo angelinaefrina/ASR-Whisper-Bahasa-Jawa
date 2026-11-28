@@ -1,0 +1,13 @@
+{
+  "run_name": "zs_large-v3_jw_beam5",
+  "model": "large-v3",
+  "language": "jw",
+  "decoding": "beam5",
+  "n_clips": 33,
+  "n_nonempty": 33,
+  "hallucination_rate": 1.0,
+  "mean_words": 2.8484848484848486,
+  "rate_corpus_gap": 1.0,
+  "rate_digital_silence": 1.0,
+  "rate_white_noise": 1.0
+}

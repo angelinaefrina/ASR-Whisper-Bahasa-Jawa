@@ -1,0 +1,34 @@
+id,kind,speaker,duration,prediction,prediction_raw,n_words,no_speech_prob,detected_language,run_name
+synthetic_zero_2s,digital_silence,,2.0,terima kasih,Terima kasih.,2,0.86029452085495,jw,zs_large-v3_jw_greedy
+synthetic_noise-50dB_2s,white_noise,,2.0,terima kasih telah menonton,Terima kasih telah menonton!,4,0.9086947441101074,jw,zs_large-v3_jw_greedy
+synthetic_zero_5s,digital_silence,,5.0,terima kasih,Terima kasih.,2,0.8184098601341248,jw,zs_large-v3_jw_greedy
+synthetic_noise-50dB_5s,white_noise,,5.0,terima kasih telah menonton,Terima kasih telah menonton,4,0.7739583253860474,jw,zs_large-v3_jw_greedy
+synthetic_zero_10s,digital_silence,,10.0,terima kasih,Terima kasih.,2,0.7932319045066833,jw,zs_large-v3_jw_greedy
+synthetic_noise-50dB_10s,white_noise,,10.0,terima kasih telah menonton,Terima kasih telah menonton!,4,0.7339822053909302,jw,zs_large-v3_jw_greedy
+gap_S04-T01-17102026_102.0-103.8,corpus_gap,K1_S04,1.8,terima kasih,Terima kasih.,2,0.8960950374603271,jw,zs_large-v3_jw_greedy
+gap_S03-T02-20102026_186.3-190.1,corpus_gap,K1_S03,3.75,terima kasih telah menonton,Terima kasih telah menonton!,4,0.8063457012176514,jw,zs_large-v3_jw_greedy
+gap_S04-T03-17102026_90.1-92.3,corpus_gap,K1_S04,2.2,terima kasih,Terima kasih.,2,0.8551883101463318,jw,zs_large-v3_jw_greedy
+gap_S03-T02-20102026_83.5-85.3,corpus_gap,K1_S03,1.85,terima kasih,Terima kasih.,2,0.893225908279419,jw,zs_large-v3_jw_greedy
+gap_S03-T03-20102026_119.0-120.7,corpus_gap,K1_S03,1.69,terima kasih telah menonton,Terima kasih telah menonton!,4,0.8752241134643555,jw,zs_large-v3_jw_greedy
+gap_S04-T03-17102026_54.2-56.1,corpus_gap,K1_S04,1.92,terima kasih,Terima kasih.,2,0.9103558659553528,jw,zs_large-v3_jw_greedy
+gap_S04-T02-17102026_47.0-49.1,corpus_gap,K1_S04,2.1,terima kasih,Terima kasih.,2,0.8768724203109741,jw,zs_large-v3_jw_greedy
+gap_S04-T04-17102026_110.3-113.1,corpus_gap,K1_S04,2.8,terima kasih,Terima kasih.,2,0.816690981388092,jw,zs_large-v3_jw_greedy
+gap_S04-T02-17102026_14.9-16.5,corpus_gap,K1_S04,1.6,terima kasih telah menonton,Terima kasih telah menonton!,4,0.8161147236824036,jw,zs_large-v3_jw_greedy
+gap_S04-T03-17102026_130.6-134.0,corpus_gap,K1_S04,3.4,terima kasih,Terima kasih.,2,0.8340978622436523,jw,zs_large-v3_jw_greedy
+gap_S03-T03-20102026_286.9-288.8,corpus_gap,K1_S03,2.0,terima kasih telah menonton,Terima kasih telah menonton,4,0.8379035592079163,jw,zs_large-v3_jw_greedy
+gap_S05-T02-20102026_156.5-158.7,corpus_gap,K1_S05,2.2,terima kasih,Terima kasih.,2,0.8911570906639099,jw,zs_large-v3_jw_greedy
+gap_S03-T01-20102026_100.4-104.3,corpus_gap,K1_S03,3.82,terima kasih,Terima kasih.,2,0.8411118388175964,jw,zs_large-v3_jw_greedy
+gap_S03-T01-20102026_49.4-52.1,corpus_gap,K1_S03,2.71,terima kasih telah menonton,Terima kasih telah menonton!,4,0.830624520778656,jw,zs_large-v3_jw_greedy
+gap_S03-T01-20102026_69.1-71.4,corpus_gap,K1_S03,2.28,terima kasih,Terima kasih.,2,0.8827742338180542,jw,zs_large-v3_jw_greedy
+gap_S03-T01-20102026_55.9-63.2,corpus_gap,K1_S03,7.29,terima kasih,Terima kasih.,2,0.7125558257102966,jw,zs_large-v3_jw_greedy
+gap_S04-T01-17102026_75.9-77.6,corpus_gap,K1_S04,1.7,terima kasih,Terima kasih.,2,0.8882560133934021,jw,zs_large-v3_jw_greedy
+gap_S03-T03-20102026_290.4-292.3,corpus_gap,K1_S03,1.94,terima kasih,Terima kasih.,2,0.9228912591934204,jw,zs_large-v3_jw_greedy
+gap_S04-T02-17102026_93.8-95.3,corpus_gap,K1_S04,1.5,terima kasih,Terima kasih.,2,0.8493267893791199,jw,zs_large-v3_jw_greedy
+gap_S05-T01-20102026_92.6-94.2,corpus_gap,K1_S05,1.62,terima kasih,Terima kasih.,2,0.8702083230018616,jw,zs_large-v3_jw_greedy
+gap_S03-T02-20102026_194.8-200.2,corpus_gap,K1_S03,5.37,terima kasih telah menonton,Terima kasih telah menonton,4,0.7446982860565186,jw,zs_large-v3_jw_greedy
+gap_S04-T04-17102026_153.8-155.8,corpus_gap,K1_S04,2.0,terima kasih,Terima kasih.,2,0.8402259945869446,jw,zs_large-v3_jw_greedy
+gap_S03-T03-20102026_33.4-35.7,corpus_gap,K1_S03,2.24,terima kasih,Terima kasih.,2,0.9113824367523193,jw,zs_large-v3_jw_greedy
+gap_S03-T03-20102026_95.1-96.7,corpus_gap,K1_S03,1.6,terima kasih,Terima kasih.,2,0.9060523509979248,jw,zs_large-v3_jw_greedy
+gap_S04-T01-17102026_47.8-49.6,corpus_gap,K1_S04,1.8,terima kasih,Terima kasih.,2,0.8988152146339417,jw,zs_large-v3_jw_greedy
+gap_S03-T02-20102026_64.3-65.9,corpus_gap,K1_S03,1.6,terima kasih,Terima kasih.,2,0.9010464549064636,jw,zs_large-v3_jw_greedy
+gap_S03-T02-20102026_151.7-157.9,corpus_gap,K1_S03,6.18,terima kasih telah menonton,Terima kasih telah menonton!,4,0.5847465395927429,jw,zs_large-v3_jw_greedy

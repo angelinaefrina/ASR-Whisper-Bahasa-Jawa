@@ -1,0 +1,13 @@
+{
+  "run_name": "zs_large-v3-turbo_jw_beam5_fallback",
+  "model": "large-v3-turbo",
+  "language": "jw",
+  "decoding": "beam5_fallback",
+  "n_clips": 33,
+  "n_nonempty": 31,
+  "hallucination_rate": 0.9393939393939394,
+  "mean_words": 5.818181818181818,
+  "rate_corpus_gap": 0.9629629629629629,
+  "rate_digital_silence": 0.6666666666666666,
+  "rate_white_noise": 1.0
+}

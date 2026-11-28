@@ -1,0 +1,49 @@
+{
+  "run_name": "zs_large-v3_jw_beam5",
+  "stage": "zeroshot",
+  "model": "large-v3",
+  "checkpoint": "openai-whisper:large-v3",
+  "language": "jw",
+  "decoding": "beam5",
+  "decoding_options": {
+    "temperature": 0.0,
+    "beam_size": 5
+  },
+  "fold": 1,
+  "split": "val",
+  "device": "cuda",
+  "runtime_s": 267.0,
+  "audio_s": 735.5,
+  "rtf": 0.363,
+  "limit": null,
+  "config": "configs/zeroshot/01_model_size.yaml",
+  "timestamp": "2026-11-28T11:16:38",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "openai-whisper": "20250625",
+    "transformers": "5.22.1",
+    "jiwer": "4.0.0",
+    "numpy": "2.4.6",
+    "gpu": "Tesla T4"
+  },
+  "n_samples": 118,
+  "wer": 0.6976744186046512,
+  "cer": 0.2772391125718981,
+  "wer_baku": 0.6373815676141258,
+  "cer_baku": 0.26840816326530614,
+  "substitutions": 627,
+  "deletions": 163,
+  "insertions": 20,
+  "hits": 371,
+  "n_ref_words": 1161,
+  "sub_rate": 0.5400516795865633,
+  "del_rate": 0.14039621016365203,
+  "ins_rate": 0.017226528854435832,
+  "n_hallucination": 0,
+  "hallucination_rate": 0.0,
+  "n_empty_prediction": 0,
+  "detected_language_counts": {
+    "jw": 118
+  }
+}

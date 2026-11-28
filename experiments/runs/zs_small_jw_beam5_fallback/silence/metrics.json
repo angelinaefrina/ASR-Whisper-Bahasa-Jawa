@@ -1,0 +1,13 @@
+{
+  "run_name": "zs_small_jw_beam5_fallback",
+  "model": "small",
+  "language": "jw",
+  "decoding": "beam5_fallback",
+  "n_clips": 33,
+  "n_nonempty": 7,
+  "hallucination_rate": 0.21212121212121213,
+  "mean_words": 1.8181818181818181,
+  "rate_corpus_gap": 0.2222222222222222,
+  "rate_digital_silence": 0.0,
+  "rate_white_noise": 0.3333333333333333
+}
