@@ -16,9 +16,12 @@ torch==2.15.0
 openai-whisper==20250625     # zero-shot (src/inference/transcribe.py)
 transformers==5.24.1         # fine-tuning (src/train) & demo
 accelerate==1.16.0
+peft                         # LoRA fine-tuning (whisper-medium)
 
-# --- evaluasi ---
+# --- evaluasi & visualisasi ---
 jiwer==4.0.0
+matplotlib
+tensorboard
 
 # --- demo ---
 gradio==6.32.0
