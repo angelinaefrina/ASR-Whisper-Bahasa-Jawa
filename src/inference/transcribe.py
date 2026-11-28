@@ -167,6 +167,16 @@ def transcribe_array(model, audio: np.ndarray, lang: str, decoding: str, device:
     }
 
 
+def apply_normalization(pred: pd.DataFrame) -> pd.DataFrame:
+    for suffix, standardize in (("", False), ("_baku", True)):
+        for col in ("reference", "prediction"):
+            pred[col + suffix] = [
+                normalize(t, standardize_orthography=standardize)
+                for t in pred[f"{col}_raw"].fillna("").astype(str)
+            ]
+    return pred
+
+
 def compute_metrics(pred: pd.DataFrame) -> dict:
     df = pred.dropna(subset=["reference"]).copy()
     df["reference"] = df["reference"].astype(str)
@@ -177,10 +187,14 @@ def compute_metrics(pred: pd.DataFrame) -> dict:
     refs, hyps = df["reference"].tolist(), df["prediction"].tolist()
     words = jiwer.process_words(refs, hyps)
     n_ref_words = words.hits + words.substitutions + words.deletions
+    refs_baku = df["reference_baku"].astype(str).tolist()
+    hyps_baku = df["prediction_baku"].fillna("").astype(str).tolist()
     out = {
         "n_samples": len(df),
         "wer": words.wer,
         "cer": jiwer.cer(refs, hyps),
+        "wer_baku": jiwer.wer(refs_baku, hyps_baku),
+        "cer_baku": jiwer.cer(refs_baku, hyps_baku),
         "substitutions": words.substitutions,
         "deletions": words.deletions,
         "insertions": words.insertions,
@@ -213,7 +227,7 @@ def add_row_flags(pred: pd.DataFrame) -> pd.DataFrame:
 def update_experiment_log(row: dict) -> None:
     EXPERIMENT_LOG.parent.mkdir(parents=True, exist_ok=True)
     cols = ["run_name", "owner", "stage", "config", "fold", "split", "wer", "cer",
-            "n_samples", "runtime_s", "timestamp", "notes"]
+            "wer_baku", "cer_baku", "n_samples", "runtime_s", "timestamp", "notes"]
     log = pd.read_csv(EXPERIMENT_LOG) if EXPERIMENT_LOG.exists() else pd.DataFrame(columns=cols)
     key = (log["run_name"] == row["run_name"]) & (log["fold"].astype(str) == str(row["fold"])) & (
         log["split"] == row["split"]
@@ -224,7 +238,7 @@ def update_experiment_log(row: dict) -> None:
 
 def write_run(out_dir: Path, pred: pd.DataFrame, meta: dict) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
-    pred = add_row_flags(pred)
+    pred = add_row_flags(apply_normalization(pred))
     pred.to_csv(out_dir / "predictions.csv", index=False, encoding="utf-8")
     metrics = {**meta, **compute_metrics(pred)}
     (out_dir / "metrics.json").write_text(json.dumps(metrics, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -252,7 +266,7 @@ def run_one(model_name, lang, decoding, fold, split, device, limit=0, overwrite=
         res = transcribe_array(model, read_audio(resolve_audio(r.audio_path)), lang, decoding, device)
         rows.append({
             "id": r.id, "speaker": r.speaker, "topic": r.topic,
-            "reference": r.text_norm, "prediction": normalize(res["text"]), "run_name": run_name,
+            "reference_raw": r.text_norm, "run_name": run_name,
             "fold": fold, "split": split,
             **{c: getattr(r, c) for c in META_COLUMNS},
             "prediction_raw": res["text"], "detected_language": res["language"],
@@ -278,12 +292,14 @@ def run_one(model_name, lang, decoding, fold, split, device, limit=0, overwrite=
     }
     metrics = write_run(out_dir, pd.DataFrame(rows), meta)
     print(f"  WER={metrics['wer']:.4f} CER={metrics['cer']:.4f} "
+          f"WER_baku={metrics['wer_baku']:.4f} CER_baku={metrics['cer_baku']:.4f} "
           f"halusinasi={metrics['n_hallucination']} kosong={metrics['n_empty_prediction']} "
           f"({runtime:.0f} dtk) -> {out_dir.relative_to(REPO_ROOT)}")
     if not limit:
         update_experiment_log({
             "run_name": run_name, "owner": OWNER, "stage": "zeroshot", "config": config_path,
             "fold": fold, "split": split, "wer": round(metrics["wer"], 4), "cer": round(metrics["cer"], 4),
+            "wer_baku": round(metrics["wer_baku"], 4), "cer_baku": round(metrics["cer_baku"], 4),
             "n_samples": metrics["n_samples"], "runtime_s": meta["runtime_s"],
             "timestamp": meta["timestamp"], "notes": f"device={device}",
         })
@@ -409,10 +425,9 @@ def cmd_rescore(args) -> None:
     for path in args.paths:
         path = Path(path)
         pred = pd.read_csv(path)
-        if "prediction_raw" not in pred:
-            pred["prediction_raw"] = pred["prediction"]
-        pred["prediction"] = pred["prediction_raw"].fillna("").astype(str).map(normalize)
-        pred["reference"] = pred["reference"].fillna("").astype(str).map(normalize)
+        for col in ("reference", "prediction"):
+            if f"{col}_raw" not in pred:
+                pred[f"{col}_raw"] = pred[col]
         run_name = str(pred["run_name"].iloc[0])
         run_name = run_name.replace("_javanese_", "_jw_").replace("_indonesian_", "_id_")
         run_name = run_name.replace("beam5_no_context", "beam5")
@@ -433,10 +448,12 @@ def cmd_rescore(args) -> None:
         update_experiment_log({
             "run_name": run_name, "owner": OWNER, "stage": "zeroshot", "config": "rescore",
             "fold": fold, "split": split, "wer": round(metrics["wer"], 4), "cer": round(metrics["cer"], 4),
+            "wer_baku": round(metrics["wer_baku"], 4), "cer_baku": round(metrics["cer_baku"], 4),
             "n_samples": metrics["n_samples"], "runtime_s": "", "timestamp": meta["timestamp"],
-            "notes": "dihitung ulang dari notebook Colab (prediksi dinormalisasi)",
+            "notes": "dihitung ulang dari notebook Colab (referensi dan prediksi dinormalisasi)",
         })
-        print(f"{run_name} fold{fold}/{split}: WER={metrics['wer']:.4f} CER={metrics['cer']:.4f}")
+        print(f"{run_name} fold{fold}/{split}: WER={metrics['wer']:.4f} CER={metrics['cer']:.4f} "
+              f"WER_baku={metrics['wer_baku']:.4f} CER_baku={metrics['cer_baku']:.4f}")
     cmd_summarize(args)
 
 
@@ -453,13 +470,16 @@ def cmd_summarize(args) -> None:
     df = pd.DataFrame(rows)
     TABLES_DIR.mkdir(parents=True, exist_ok=True)
     cols = ["run_name", "model", "language", "decoding", "fold", "split", "n_samples", "wer", "cer",
+            "wer_baku", "cer_baku",
             "sub_rate", "del_rate", "ins_rate", "n_hallucination", "n_empty_prediction", "runtime_s", "rtf"]
-    df = df[[c for c in cols if c in df]].sort_values(["split", "fold", "wer"])
+    df = df.reindex(columns=cols).sort_values(["split", "fold", "wer"])
     df.to_csv(TABLES_DIR / "zeroshot_all_runs.csv", index=False)
 
     agg = (df.groupby(["run_name", "model", "language", "decoding", "split"])
              .agg(folds=("fold", "nunique"), wer_mean=("wer", "mean"), wer_std=("wer", "std"),
-                  cer_mean=("cer", "mean"), cer_std=("cer", "std"))
+                  cer_mean=("cer", "mean"), cer_std=("cer", "std"),
+                  wer_baku_mean=("wer_baku", "mean"), wer_baku_std=("wer_baku", "std"),
+                  cer_baku_mean=("cer_baku", "mean"), cer_baku_std=("cer_baku", "std"))
              .reset_index().sort_values(["split", "wer_mean"]))
     agg.to_csv(TABLES_DIR / "zeroshot_summary.csv", index=False)
     print(f"-> results/tables/zeroshot_all_runs.csv ({len(df)} baris), zeroshot_summary.csv")
