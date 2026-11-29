@@ -7,6 +7,7 @@ datasets==5.2.0
 pandas==3.0.1
 pyarrow==26.0.1
 numpy==2.5.0
+matplotlib==3.11.2
 soundfile==0.14.0
 scipy==1.18.1               # resampling audio demo (mic 44.1/48 kHz -> 16 kHz)
 PyYAML==6.0.4

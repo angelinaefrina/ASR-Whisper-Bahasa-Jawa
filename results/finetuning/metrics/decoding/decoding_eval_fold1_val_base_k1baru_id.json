@@ -1,0 +1,30 @@
+{
+  "checkpoint": "checkpoints/finetuning/fold1/k1baru_base_lr3e-05_ep3_full_id/best_model",
+  "fold": 1,
+  "split": "val",
+  "data_splits_dir": "data/splits_k1_baru",
+  "autocast_dtype": "bf16",
+  "language": "id",
+  "max_length": 128,
+  "limit": null,
+  "results": [
+    {
+      "beam_size": 1,
+      "samples": 118,
+      "wer": 0.5977605512489234,
+      "cer": 0.24848979591836734,
+      "runtime_seconds": 10.79,
+      "samples_per_second": 10.9374,
+      "peak_gpu_memory_allocated_mb": 278.55
+    },
+    {
+      "beam_size": 5,
+      "samples": 118,
+      "wer": 0.5426356589147286,
+      "cer": 0.2259591836734694,
+      "runtime_seconds": 35.53,
+      "samples_per_second": 3.3211,
+      "peak_gpu_memory_allocated_mb": 278.55
+    }
+  ]
+}

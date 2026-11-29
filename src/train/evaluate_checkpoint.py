@@ -32,7 +32,19 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--output", required=True)
     parser.add_argument("--hf-cache-dir", default=None)
+    parser.add_argument(
+        "--data-splits-dir",
+        default="data/splits",
+        help="Folder split (mis. data/splits_k1_baru). Default sama dengan perilaku lama.",
+    )
+    parser.add_argument(
+        "--autocast-dtype",
+        default="bf16",
+        choices=["bf16", "fp16", "none"],
+        help="Autocast saat generate di CUDA. Default bf16 = perilaku lama.",
+    )
     args = parser.parse_args()
+    autocast_dtype = {"bf16": torch.bfloat16, "fp16": torch.float16, "none": None}[args.autocast_dtype]
 
     if args.hf_cache_dir:
         cache = Path(args.hf_cache_dir).expanduser().resolve()
@@ -76,7 +88,7 @@ def main() -> int:
     model.generation_config.task = "transcribe"
     model.generation_config.max_length = args.max_length
 
-    dataset = load_split(args.fold, args.split)
+    dataset = load_split(args.fold, args.split, splits_dir=args.data_splits_dir)
     if args.limit:
         dataset = dataset.select(range(min(args.limit, len(dataset))))
     print(f"Evaluating fold {args.fold}/{args.split}: {len(dataset)} examples", flush=True)
@@ -112,7 +124,11 @@ def main() -> int:
         with torch.inference_mode():
             for idx, feature in enumerate(features):
                 input_features = torch.tensor(feature, dtype=torch.float32, device=device).unsqueeze(0)
-                with torch.autocast(device_type="cuda", dtype=torch.bfloat16, enabled=device == "cuda"):
+                with torch.autocast(
+                    device_type="cuda",
+                    dtype=autocast_dtype or torch.bfloat16,
+                    enabled=device == "cuda" and autocast_dtype is not None,
+                ):
                     generated = model.generate(
                         input_features,
                         num_beams=beam_size,
@@ -161,6 +177,8 @@ def main() -> int:
         "checkpoint": str(checkpoint.relative_to(REPO_ROOT) if checkpoint.is_relative_to(REPO_ROOT) else checkpoint),
         "fold": args.fold,
         "split": args.split,
+        "data_splits_dir": args.data_splits_dir,
+        "autocast_dtype": args.autocast_dtype,
         "language": args.language,
         "max_length": args.max_length,
         "limit": args.limit or None,

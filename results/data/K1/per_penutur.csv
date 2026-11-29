@@ -1,0 +1,11 @@
+speaker,gender,tipe,dialek,segmen,menit,kata
+K1_S01,M,non-native,Jawa,98,12.6,1307
+K1_S02,M,non-native,Jawa,65,9.6,844
+K1_S03,F,native,Jawa Solo,118,12.2,1161
+K1_S04,M,native,Jawa Timuran,87,9.1,992
+K1_S05,M,native,Jawa Jogja,98,10.7,1310
+K1_S06,M,native,Jawa Jogja,116,12.2,1622
+K1_S07,F,native,Jawa Jogja,80,10.6,1080
+K1_S08,F,native,Jawa Jogja,63,7.4,625
+K1_S09,F,native,Jawa Jogja,79,9.2,1095
+K1_S10,F,native,Jawa Jogja,99,7.8,1139

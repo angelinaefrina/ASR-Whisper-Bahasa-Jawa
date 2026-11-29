@@ -1,0 +1,30 @@
+{
+  "checkpoint": "checkpoints/finetuning_k1k2/fold1/k1k2_lr3e-05_ep3_full_id/best_model",
+  "fold": 1,
+  "split": "val",
+  "data_splits_dir": "data/splits_k1k2",
+  "autocast_dtype": "bf16",
+  "language": "id",
+  "max_length": 128,
+  "limit": null,
+  "results": [
+    {
+      "beam_size": 1,
+      "samples": 118,
+      "wer": 0.4763135228251507,
+      "cer": 0.17273469387755103,
+      "runtime_seconds": 29.82,
+      "samples_per_second": 3.9569,
+      "peak_gpu_memory_allocated_mb": 928.22
+    },
+    {
+      "beam_size": 5,
+      "samples": 118,
+      "wer": 0.45047372954349696,
+      "cer": 0.1613061224489796,
+      "runtime_seconds": 94.11,
+      "samples_per_second": 1.2539,
+      "peak_gpu_memory_allocated_mb": 928.22
+    }
+  ]
+}
