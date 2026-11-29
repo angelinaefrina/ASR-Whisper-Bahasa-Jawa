@@ -1,0 +1,17 @@
+{
+  "run_name": "k1k2_base_lr3e-05_ep3_id",
+  "experiment_group": "korpus_k2_model_compare",
+  "fold": 1,
+  "best_val_wer": 0.5805340223944875,
+  "best_val_cer": 0.24571428571428572,
+  "best_epoch": 2.0,
+  "best_step": 324,
+  "test_wer": null,
+  "test_cer": null,
+  "train_loss": 2.5283651499100674,
+  "train_wall_time_seconds": 1032.78,
+  "peak_gpu_memory_allocated_mb": 834.33,
+  "trainable_params": 72593920,
+  "total_params": 72593920,
+  "best_model_dir": "checkpoints/finetuning_k1k2/fold1/k1k2_base_lr3e-05_ep3_id/best_model"
+}

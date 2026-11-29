@@ -1,0 +1,17 @@
+{
+  "run_name": "k1baru_base_lr3e-05_ep3_full_id",
+  "experiment_group": "k1_baru",
+  "fold": 1,
+  "best_val_wer": 0.5977605512489234,
+  "best_val_cer": 0.24848979591836734,
+  "best_epoch": 3.0,
+  "best_step": 228,
+  "test_wer": null,
+  "test_cer": null,
+  "train_loss": 2.6990010320094595,
+  "train_wall_time_seconds": 509.65,
+  "peak_gpu_memory_allocated_mb": 835.13,
+  "trainable_params": 72593920,
+  "total_params": 72593920,
+  "best_model_dir": "checkpoints/finetuning/fold1/k1baru_base_lr3e-05_ep3_full_id/best_model"
+}
