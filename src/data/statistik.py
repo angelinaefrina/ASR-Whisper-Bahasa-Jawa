@@ -7,10 +7,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-OUT = Path("results/data")
+OUT = Path("results/data/K1")
 (OUT / "figures").mkdir(parents=True, exist_ok=True)
 
-m = pd.read_csv("data/manifests/segments_K1.csv")
+m = pd.read_csv("data/manifests/segments_K1_baru.csv")
 kept = m[m.keep].copy()
 kept["n_kata"] = kept.text_norm.str.split().str.len()
 vocab_all = set(" ".join(kept.text_norm).split())
