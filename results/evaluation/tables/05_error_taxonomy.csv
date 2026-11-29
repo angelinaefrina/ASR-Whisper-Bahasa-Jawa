@@ -1,8 +1,8 @@
 category,count,share
-phonetic_orthographic_near,1343,0.35157068062827224
-lexical_substitution,1261,0.3301047120418848
-javanese_orthographic_variant,446,0.11675392670157068
-insertion,412,0.10785340314136126
-deletion,321,0.08403141361256544
-indonesian_interference,21,0.00549738219895288
-word_boundary_split_merge,16,0.004188481675392671
+phonetic_orthographic_near,1307,0.3777456647398844
+lexical_substitution,1264,0.3653179190751445
+insertion,420,0.12138728323699421
+deletion,319,0.09219653179190751
+javanese_orthographic_variant,116,0.03352601156069364
+indonesian_interference,20,0.005780346820809248
+word_boundary_split_merge,14,0.004046242774566474

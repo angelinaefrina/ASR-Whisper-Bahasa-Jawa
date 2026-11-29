@@ -9,8 +9,8 @@
     {
       "beam_size": 1,
       "samples": 178,
-      "wer": 0.44197737746124843,
-      "cer": 0.14466702042982224,
+      "wer": 0.4222873900293255,
+      "cer": 0.14103839267953053,
       "runtime_seconds": 22.68,
       "samples_per_second": 7.8479,
       "peak_gpu_memory_allocated_mb": 278.55
@@ -18,8 +18,8 @@
     {
       "beam_size": 5,
       "samples": 178,
-      "wer": 0.4072056975282782,
-      "cer": 0.12549747943751657,
+      "wer": 0.3870967741935484,
+      "cer": 0.12187520721437571,
       "runtime_seconds": 83.78,
       "samples_per_second": 2.1245,
       "peak_gpu_memory_allocated_mb": 278.55

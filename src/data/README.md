@@ -98,13 +98,19 @@ Teks referensi di split sudah dinormalisasi. **Prediksi model juga harus dinorma
 ```python
 import sys
 sys.path.append("src/data")
-from normalize_text import normalize
+from normalisasi_teks import normalize
  
 pred_norm = normalize(prediksi_model)
 # hitung WER/CER antara ex["text"] dan pred_norm
 ```
  
 Jangan membuat fungsi normalisasi sendiri. Kalau aturannya berbeda, angka WER antar eksperimen tidak bisa dibandingkan.
+
+Secara default, `normalize()` juga menyeragamkan varian ortografi Bahasa Jawa.
+Untuk menghitung hasil pembanding tanpa standardisasi ortografi, gunakan
+`normalize(teks, standardize_orthography=False)` pada referensi dan prediksi.
+Pada evaluasi fine-tuning, referensi yang menjadi kosong tetap disertakan dan
+kata prediksi dihitung sebagai insersi.
  
 Aturan yang dipakai:
  
@@ -119,7 +125,7 @@ Aturan yang dipakai:
 | `e` tunggal | **Tidak dihapus** (bisa akhiran -e, mis. *output e*) |
 | Segmen berisi `[NAMA]` / `[UNCLEAR]` | Segmen dikeluarkan dari data (18 segmen) |
  
-Untuk melihat contohnya: `python src/data/normalize_text.py`.
+Untuk melihat contohnya: `python src/data/normalisasi_teks.py`.
  
 ---
 
