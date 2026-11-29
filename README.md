@@ -12,7 +12,7 @@ Bahasa Jawa merupakan bahasa daerah dengan jumlah penutur besar di Indonesia, na
 
 Pada proyek ini, kami menguji seberapa jauh **adaptasi (*fine-tuning*) Whisper pada korpus suara Bahasa Jawa berukuran kecil** dapat meningkatkan akurasi transkripsi, serta membedah secara kuantitatif **mengapa** kesalahan terjadi dan **apa** perbaikan paling berdampak:
 
-- **Fine-tuning memangkas error secara drastis**: Model `openai/whisper-small` yang di-*fine-tune* dengan evaluasi *5-fold speaker-independent cross-validation* mencapai **WER 34.15%** dan **CER 11.08%** (`beam_size=5`), jauh lebih baik dibanding baseline *zero-shot* (`whisper-small` zero-shot >100% WER; bahkan `whisper-large-v3` zero-shot masih ~84.7% WER pada Fold 1 Val).
+- **Fine-tuning memangkas error secara drastis**: Model `openai/whisper-small` yang di-*fine-tune* dengan evaluasi *5-fold speaker-independent cross-validation* mencapai **WER 34.15%** dan **CER 11.08%** (`beam_size=5`), jauh lebih baik dibanding baseline *zero-shot* (lihat [Evaluasi Zero-Shot](#evaluasi-zero-shot-model-pretrained)).
 - **Ukuran model tidak selalu "lebih besar lebih baik" pada data kecil**: Pada Fold 1 Test (`beam=5`), `whisper-small` full fine-tuning (**32.26% WER**) mengungguli `whisper-base` full fine-tuning (**40.72%**) maupun `whisper-medium` LoRA `r=16` (**47.34%**).
 - **Beam search terbukti signifikan**: Menggunakan `beam_size=5` menurunkan 5-fold WER sebesar **-2.70 pp** dibanding greedy decoding (`beam=1`, *paired bootstrap* $p < 0.0001$).
 - **Akar masalah utama bukan sekadar akustik, melainkan OOV & ortografi**:
@@ -70,6 +70,59 @@ Implementasi di [`src/data/normalisasi_teks.py`](src/data/normalisasi_teks.py):
 
 ## Hasil Utama & Analisis
 
+### Evaluasi Zero-Shot (Model Pretrained)
+
+Model Whisper *pretrained* diuji tanpa pelatihan tambahan menggunakan `openai-whisper` 20250625. Semua angka di bagian ini dihitung **dengan standardisasi ejaan** (kolom `wer_baku` dan `cer_baku` pada [`results/zeroshot/zeroshot_all_runs.csv`](results/zeroshot/zeroshot_all_runs.csv)). WER dapat melebihi 100% karena kata sisipan ikut dihitung sebagai kesalahan.
+
+#### Pengaruh Ukuran Model
+
+Validasi Fold 1 (118 segmen yang dinilai; 1 dari 119 segmen memiliki referensi kosong setelah normalisasi), token bahasa `jw`.
+
+| Model | WER greedy | WER beam5 | CER greedy | CER beam5 |
+| :--- | ---: | ---: | ---: | ---: |
+| tiny | 163.3% | 191.0% | 87.9% | 124.7% |
+| base | 119.6% | 126.4% | 74.5% | 64.7% |
+| small | 173.7% | 271.2% | 186.2% | 201.7% |
+| medium | 87.8% | 85.1% | 49.5% | 41.6% |
+| large-v3 | 77.4% | 63.7% | 44.1% | 26.8% |
+| large-v3-turbo | 67.5% | **59.9%** | 26.7% | **23.7%** |
+
+#### Pengaruh Token Bahasa
+
+Validasi Fold 1 (118 segmen yang dinilai), `beam=5`, ditulis sebagai WER / CER.
+
+| Model | `jw` | `id` | `auto` |
+| :--- | :---: | :---: | :---: |
+| base | 126.4% / 64.7% | 130.0% / 78.3% | 120.6% / 65.8% |
+| small | 271.2% / 201.7% | 74.2% / 35.5% | 110.1% / 64.3% |
+| medium | 85.1% / 41.6% | 80.9% / 46.4% | 92.9% / 46.5% |
+| large-v3 | 63.7% / 26.8% | 68.8% / 35.8% | 83.8% / 39.0% |
+| large-v3-turbo | **59.9% / 23.7%** | 69.9% / 33.5% | 71.1% / 34.8% |
+
+Token dengan WER terendah berbeda antarmodel: `auto` untuk base, `id` untuk small dan medium, serta `jw` untuk large-v3 dan large-v3-turbo.
+
+#### Baseline pada Data Test
+
+Baseline memakai token `id`, sama dengan model fine-tuned.
+
+**Test Fold 1 (178 segmen)**
+
+| Model | WER greedy | WER beam5 | CER greedy | CER beam5 |
+| :--- | ---: | ---: | ---: | ---: |
+| base | 96.5% | 88.8% | 45.6% | 37.5% |
+| small | 81.0% | 76.8% | 29.4% | 25.6% |
+| medium | 77.8% | 70.3% | 33.9% | 23.3% |
+| large-v3-turbo | 59.5% | **56.3%** | 18.5% | **15.4%** |
+
+**whisper-small pada 5 fold (rata-rata ± simpangan baku)**
+
+| Decoding | WER | CER |
+| :--- | :---: | :---: |
+| greedy | 75.26 ± 6.80% | 29.91 ± 5.06% |
+| beam5 | 72.76 ± 3.33% | 28.54 ± 2.99% |
+
+> Pada tabel ini, seluruh segmen dihitung seperti pada evaluasi model fine-tuned, termasuk satu segmen Fold 2 yang referensinya kosong setelah normalisasi. transcribe.py tidak menghitung segmen tersebut, sehingga rata-rata dari CSV di repositori sedikit berbeda (WER beam5 72.75%, bukan 72.76%)..
+
 ### 1. Evaluasi 5-Fold CV (`whisper-small`) & Dampak Standarisasi Ortografi
 
 | Cakupan Evaluasi | WER (Raw) | WER (Ortografi Baku) | $\Delta$ WER | CER (Raw → Baku) | Bootstrap $p$ |
@@ -124,7 +177,7 @@ ASR-Whisper-Bahasa-Jawa/
 ├── experiments/
 │   └── demo/app.py                       # Aplikasi web demo interaktif (Gradio)
 ├── notebooks/
-│   └── Eksperimen_ZeroShot.ipynb         # Notebook eksperimen zero-shot
+│   └── Eksperimen ZeroShot.ipynb         # Notebook eksperimen zero-shot
 ├── results/
 │   ├── finetuning/                       # Metrik, log training, dan grafik fine-tuning
 │   └── evaluation/                       # Laporan, 16 tabel CSV, dan 6 grafik analisis kesalahan
@@ -207,29 +260,112 @@ python src/evaluation/plot_error_analysis.py
 
 Output ditulis ke `results/evaluation/summary.md`, `results/evaluation/tables/`, dan `results/evaluation/figures/`.
 
-### 5. Inferensi CLI & Demo Interaktif (Gradio)
+### 5. Inferensi & Eksperimen Zero-Shot (CLI)
 
-**Inferensi Zero-Shot CLI:**
+Eksperimen zero-shot dijalankan di Google Colab (GPU T4) melalui [`src/inference/transcribe.py`](src/inference/transcribe.py). Audio segmen di `data/segments/` harus sudah dibuat (langkah 2).
+
+| Subperintah | Fungsi |
+| :--- | :--- |
+| `run` | Mentranskripsi satu atau beberapa buah kumpulan pada fold/split data dengan kombinasi model, token bahasa, dan decoding, lalu menghitung WER/CER |
+| `silence` | Menguji halusinasi pada audio tanpa ucapan (6 klip buatan dan jeda pada audio korpus) |
+| `summarize` | Merekap metrik semua run menjadi tabel CSV |
+| `file` | Mentranskripsi satu file audio |
+| `check-lang` | Memeriksa token bahasa `jw` dan `id` pada tokenizer |
+| `rescore` | Menghitung ulang WER/CER dari prediksi yang sudah ada |
+
+Opsi `--models`, `--languages`, `--decodings`, dan `--folds` menimpa isi file di [`configs/zeroshot/`](configs/zeroshot/). Beberapa eksperimen memakai kombinasi yang berbeda dari isi file konfigurasi, sehingga opsinya ditulis lengkap di bawah.
+
+> Perintah `run` melewati hasil yang sudah ada di `experiments/runs/`; tambahkan `--overwrite` untuk menjalankannya ulang. Perintah `silence` dan `rescore` tidak melewatinya, sehingga hasil lama langsung tertimpa.
+
+**Eksperimen 1: pengaruh ukuran model** (validasi Fold 1, token `jw`)
 ```bash
-python src/inference/transcribe.py --help
+python src/inference/transcribe.py run --config configs/zeroshot/01_model_size.yaml
 ```
 
-**Demo Web Interaktif (Gradio):**
+**Eksperimen 2: pengaruh token bahasa** (validasi Fold 1, `jw` / `id` / `auto`)
 ```bash
-# Menggunakan checkpoint lokal hasil fine-tuning
-python experiments/demo/app.py --finetuned checkpoints/finetuning/fold1/lr3e-05_ep3_full_id/best_model
-
-# Atau langsung dari Hugging Face Hub
-python experiments/demo/app.py --finetuned <user>/<repo-hf-hub>
+python src/inference/transcribe.py run --config configs/zeroshot/02_language.yaml \
+  --models base small medium large-v3 large-v3-turbo
 ```
+
+**Eksperimen 3: pengaruh decoding terhadap halusinasi.** Perintah pertama untuk audio berisi ucapan, perintah kedua untuk audio tanpa ucapan. Perintah kedua mengambil jeda dari audio korpus di `data/raw/Korpus_Bahasa_Jawa/` (jeda disini maksudnya adalah gap antar segment transkripsi); jika folder tersebut tidak ada, hanya klip buatan yang diuji.
+```bash
+python src/inference/transcribe.py run --config configs/zeroshot/03_hallucination.yaml \
+  --models small large-v3 large-v3-turbo
+python src/inference/transcribe.py silence --config configs/zeroshot/03_hallucination.yaml \
+  --models small large-v3 large-v3-turbo
+```
+
+**Eksperimen 4: baseline pada data test** (token `id`). Perintah pertama untuk perbandingan empat model pada Fold 1, perintah kedua untuk `small` pada 5 fold.
+```bash
+python src/inference/transcribe.py run --config configs/zeroshot/04_test_cv.yaml \
+  --models base small medium large-v3-turbo --languages id --decodings greedy beam5 --folds 1
+python src/inference/transcribe.py run --config configs/zeroshot/04_test_cv.yaml \
+  --models small --languages id --decodings greedy beam5 --folds 1 2 3 4 5
+```
+
+**Rekap hasil dan transkripsi satu file**
+```bash
+python src/inference/transcribe.py summarize
+python src/inference/transcribe.py file path/ke/audio.wav --model small --language id --decoding beam5
+```
+
+`run`, `silence`, dan `summarize` menulis tabel ke `results/tables/`. Tabel hasil eksperimen yang dilaporkan disimpan di [`results/zeroshot/`](results/zeroshot/).
+
+### 6. Demo Interaktif (Gradio)
+
+Demo [`experiments/demo/app.py`](experiments/demo/app.py) menampilkan transkripsi model **pretrained** dan **fine-tuned** secara berdampingan. Audio dapat diunggah, direkam, atau dipilih dari contoh test set Fold 1 (jika audio segmen tersedia). WER/CER dihitung jika transkripsi referensi diisi.
+
+**Menjalankan di komputer lokal** (model diunduh otomatis dari Hugging Face saat pertama kali dipakai):
+```bash
+python experiments/demo/app.py --finetuned Ferdinand-Gabe/whisper_small_finetuned_Kelompok05_iwak
+```
+
+Buka `http://127.0.0.1:7860`. `--finetuned` juga menerima folder lokal berisi model yang sudah diunduh.
+
+| Opsi | Fungsi |
+| :--- | :--- |
+| `--pretrained` | Model pembanding (bawaan: `openai/whisper-small`) |
+| `--finetuned` | Folder lokal atau nama repo Hugging Face model fine-tuned |
+| `--finetuned-language` | Token bahasa model fine-tuned (bawaan: `id`) |
+| `--preload` | Memuat kedua model sebelum halaman dibuka |
+| `--port` | Port aplikasi (bawaan: `7860`) |
+| `--share` | Membuat tautan publik Gradio |
+
+Catatan penggunaan:
+- Pilihan awal token bahasa pretrained di halaman demo adalah `jw`. Untuk **small**, ubah menjadi **`id`**, karena small dengan `jw` banyak berhalusinasi. Untuk large-v3, `jw` memberi WER terendah pada data validasi.
+- Bandingkan model dengan ukuran yang sama, misalnya `--pretrained openai/whisper-base` dengan model fine-tuned base.
+- Demo dapat dijalankan di CPU, tetapi lebih lambat dibanding GPU.
+- Demo memakai Hugging Face Transformers, sehingga hasil pretrained dapat sedikit berbeda dari tabel zero-shot (`openai-whisper`).
+- Model medium LoRA memerlukan library `peft` dan mengunduh model dasar `openai/whisper-medium`.
+
+**Menjalankan di Google Colab (GPU).** Dari folder repositori, jalankan demo di latar belakang:
+```python
+!pip install -q gradio jiwer soundfile
+!nohup python -u experiments/demo/app.py --finetuned Ferdinand-Gabe/whisper_small_finetuned_Kelompok05_iwak --preload --port 7860 > demo.log 2>&1 &
+```
+Tunggu hingga `!tail -n 5 demo.log` menampilkan `Running on local URL`, lalu buat tautannya:
+```python
+from google.colab.output import eval_js
+print(eval_js("google.colab.kernel.proxyPort(7860)"))
+```
+Hentikan demo dengan `!pkill -f experiments/demo/app.py`. Pada tautan proxy ini, pemutar audio di browser dapat tampil `0:00` walaupun transkripsi tetap berjalan. Jika pemuatan model LoRA gagal karena versi `torchao` tidak cocok, jalankan `!pip uninstall -y torchao` dan `!pip install -q -U peft`.
 
 ---
 
 ## Penyimpanan Model (Checkpoint)
 
-Karena ukuran bobot model terlalu besar untuk GitHub (`checkpoints/` di-gitignore), model hasil fine-tuning disimpan secara terpisah:
-- **Link Checkpoint Model Terbaik (`whisper-small` 5-fold)**: *(TBD — akan diisi setelah finalisasi & upload ke Google Drive / Hugging Face Hub)*
-- **Model Pretrained Referensi**: [`openai/whisper-base`](https://huggingface.co/openai/whisper-base), [`openai/whisper-small`](https://huggingface.co/openai/whisper-small), [`openai/whisper-medium`](https://huggingface.co/openai/whisper-medium)
+Karena ukuran bobot model terlalu besar untuk GitHub (`checkpoints/` di-gitignore), model hasil fine-tuning disimpan di Hugging Face Hub:
+
+| Model | Metode | Tautan |
+| :--- | :--- | :--- |
+| whisper-base | Full fine-tuning | [whisper_base_finetuned_Kelompok05_iwak](https://huggingface.co/Ferdinand-Gabe/whisper_base_finetuned_Kelompok05_iwak) |
+| whisper-small | Full fine-tuning | [whisper_small_finetuned_Kelompok05_iwak](https://huggingface.co/Ferdinand-Gabe/whisper_small_finetuned_Kelompok05_iwak) |
+| whisper-medium | LoRA (`r=16`, `q_proj`/`v_proj`), hanya adapter | [whisper_medium_lora_finetuned_Kelompok05_iwak](https://huggingface.co/Ferdinand-Gabe/whisper_medium_lora_finetuned_Kelompok05_iwak) |
+
+Model medium hanya berisi adapter LoRA, sehingga memerlukan `peft` dan model dasar `openai/whisper-medium`.
+
+**Model pretrained yang digunakan:** [`tiny`](https://huggingface.co/openai/whisper-tiny), [`base`](https://huggingface.co/openai/whisper-base), [`small`](https://huggingface.co/openai/whisper-small), [`medium`](https://huggingface.co/openai/whisper-medium), [`large-v3`](https://huggingface.co/openai/whisper-large-v3), dan [`large-v3-turbo`](https://huggingface.co/openai/whisper-large-v3-turbo). Eksperimen zero-shot memuat bobotnya melalui library `openai-whisper`; fine-tuning dan demo memuatnya dari Hugging Face Hub.
 
 ---
 
@@ -238,3 +374,6 @@ Karena ukuran bobot model terlalu besar untuk GitHub (`checkpoints/` di-gitignor
 - Hu, E. J., et al. (2022). *LoRA: Low-Rank Adaptation of Large Language Models*. ICLR.
 - Hugging Face Transformers, Datasets, Accelerate, & PEFT: https://huggingface.co/docs
 - JiWER (WER/CER evaluation): https://github.com/jitsi/jiwer
+- OpenAI Whisper (repositori dan library `openai-whisper` 20250625): https://github.com/openai/whisper
+- Model pretrained Whisper di Hugging Face Hub: https://huggingface.co/openai
+- Gradio (antarmuka demo): https://github.com/gradio-app/gradio
