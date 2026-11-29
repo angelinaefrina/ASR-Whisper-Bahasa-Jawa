@@ -4,13 +4,13 @@
 Korpus Fase 1 (tag v1.1-koreksi)
         │
         ▼
-check_corpus.py        → (opsional) cek format audio & konsistensi anotasi
+cek_korpus.py        → (opsional) cek format audio & konsistensi anotasi
         │
         ▼
-segment_audio.py       → potong audio per segmen + buat manifest
-        │                 memakai normalize_text.py
+segmentasi_audio.py       → potong audio per segmen + buat manifest
+        │                 memakai normalisasi_teks.py
         ▼
-build_splits.py        → 5 fold speaker-independent (train/val/test)
+split_fold.py        → 5 fold speaker-independent (train/val/test)
         │
         ▼
 load_dataset.py        → load_split(fold, split) → HF Dataset siap pakai
@@ -98,7 +98,7 @@ Teks referensi di split sudah dinormalisasi. **Prediksi model juga harus dinorma
 ```python
 import sys
 sys.path.append("src/data")
-from normalize_text import normalize
+from normalisasi_teks import normalize
  
 pred_norm = normalize(prediksi_model)
 # hitung WER/CER antara ex["text"] dan pred_norm
@@ -119,7 +119,7 @@ Aturan yang dipakai:
 | `e` tunggal | **Tidak dihapus** (bisa akhiran -e, mis. *output e*) |
 | Segmen berisi `[NAMA]` / `[UNCLEAR]` | Segmen dikeluarkan dari data (18 segmen) |
  
-Untuk melihat contohnya: `python src/data/normalize_text.py`.
+Untuk melihat contohnya: `python src/data/normalisasi_teks.py`.
  
 ---
 
@@ -130,14 +130,14 @@ Untuk melihat contohnya: `python src/data/normalize_text.py`.
 | `cek_korpus.py` | Mengecek format audio (16 kHz, mono, 16-bit), kecocokan file, timestamp, tumpang tindih | Opsional |
 | `normalisasi_teks.py` | `normalize()` dan `should_drop()` | Dipakai lewat import |
 | `segmentasi_audio.py` | Memotong audio per segmen (padding 0,1 detik) + buat manifest | **Ya, sekali di tiap lingkungan** |
-| `build_splits.py` | Membuat 5 fold + `split_summary.csv`, dengan pengecekan kebocoran penutur | Tidak (hasilnya sudah di repo) |
+| `split_fold.py` | Membuat 5 fold + `split_summary.csv`, dengan pengecekan kebocoran penutur | Tidak (hasilnya sudah di repo) |
 | `load_dataset.py` | `load_split(fold, split)` | Dipakai lewat import |
 
 Contoh opsi:
  
 ```bash
-python src/data/check_corpus.py --annotation data/raw/Korpus_Bahasa_Jawa/annotation/annotation.csv
-python src/data/build_splits.py --extra_train data/manifests/segments_K2.csv   # korpus lain, HANYA ke training
+python src/data/cek_korpus.py --annotation data/raw/Korpus_Bahasa_Jawa/annotation/annotation.csv
+python src/data/split_fold.py --extra_train data/manifests/segments_K2.csv   # korpus lain, HANYA ke training
 ```
 
 Opsi `--extra_train` disiapkan untuk korpus kelompok lain. Data dari korpus itu hanya masuk ke training, tidak pernah ke validation/test.
@@ -148,7 +148,7 @@ Opsi `--extra_train` disiapkan untuk korpus kelompok lain. Data dari korpus itu 
  
 | Masalah | Penyebab & solusi |
 |---|---|
-| `FileNotFoundError: ... file audio tidak ditemukan` | Audio segmen belum dibuat. Jalankan `python src/data/segment_audio.py`. |
+| `FileNotFoundError: ... file audio tidak ditemukan` | Audio segmen belum dibuat. Jalankan `python src/data/segmentasi_audio.py`. |
 | Error meminta install `torchcodec` | Kemungkinan memakai versi lama `load_dataset.py`. Pull versi terbaru; loader sekarang memakai soundfile. |
 | `ArrowNotImplementedError: Unsupported cast from large_string` | Muncul di pandas/Python versi sangat baru dengan versi lama loader. Pull versi terbaru. |
 | `ModuleNotFoundError` setelah `pip install` | Paket terpasang di Python lain. Pakai `python -m pip install ...`. |
