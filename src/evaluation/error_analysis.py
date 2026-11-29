@@ -38,6 +38,7 @@ from src.evaluation.metrics import (
     paired_bootstrap_wer_test,
     standardize_javanese_orthography,
 )
+from src.data.normalisasi_teks import normalize
 
 
 def normalize_event_label(raw: Any) -> str:
@@ -65,7 +66,7 @@ def build_train_vocabs(splits_dir: Path, folds: list[int]) -> dict[int, Counter[
         train_df = pd.read_csv(splits_dir / f"fold{fold}" / "train.csv")
         counter: Counter[str] = Counter()
         for text in train_df["text_norm"].dropna():
-            counter.update(str(text).strip().split())
+            counter.update(normalize(str(text)).split())
         vocabs[fold] = counter
     return vocabs
 
@@ -79,7 +80,7 @@ def enrich_predictions(
     beam_size: int,
 ) -> pd.DataFrame:
     """Join prediction CSV with test metadata and compute utterance metrics + features."""
-    pred_df = pd.read_csv(pred_csv)
+    pred_df = pd.read_csv(pred_csv, keep_default_na=False)
     meta_df = pd.read_csv(split_csv)
     merged = pred_df.merge(meta_df, on="id", how="left", validate="one_to_one")
     merged["fold"] = fold
@@ -405,8 +406,18 @@ def simulate_oof_lexicon_postprocessing(
 
 def simulate_orthographic_standardization(df: pd.DataFrame) -> dict[str, Any]:
     """Measure WER/CER impact of unifying bidirectional Javanese spelling variants (a/o, wes/wis, etc.)."""
+    basic = df.copy()
+    if {"reference_basic", "prediction_basic"}.issubset(basic.columns):
+        basic["reference"] = basic["reference_basic"]
+        basic["prediction"] = basic["prediction_basic"]
+        basic_metrics = [
+            compute_utterance_metrics(r, h)
+            for r, h in zip(basic["reference"], basic["prediction"])
+        ]
+        for column in basic_metrics[0]:
+            basic[column] = [row[column] for row in basic_metrics]
     sim_rows = []
-    for rec in df.itertuples(index=False):
+    for rec in basic.itertuples(index=False):
         m = compute_utterance_metrics(
             standardize_javanese_orthography(rec.reference),
             standardize_javanese_orthography(rec.prediction),
@@ -414,10 +425,10 @@ def simulate_orthographic_standardization(df: pd.DataFrame) -> dict[str, Any]:
         m["id"] = rec.id
         sim_rows.append(m)
     sim_df = pd.DataFrame(sim_rows)
-    base_m = compute_corpus_metrics(df)
+    base_m = compute_corpus_metrics(basic)
     new_m = compute_corpus_metrics(sim_df)
     boot = paired_bootstrap_wer_test(
-        df.sort_values("id").reset_index(drop=True),
+        basic.sort_values("id").reset_index(drop=True),
         sim_df.sort_values("id").reset_index(drop=True),
     )
     return {
@@ -694,6 +705,9 @@ def write_executive_summary(
     lines = [
         "# Laporan Evaluasi & Analisis Kesalahan ASR Bahasa Jawa (Whisper)",
         "",
+        "Prediksi dan referensi dinormalisasi dengan aturan terkini, termasuk standardisasi ortografi. "
+        "Referensi yang menjadi kosong tetap dihitung; prediksi yang tidak kosong dihitung sebagai insersi.",
+        "",
         "Dokumen ini menyajikan analisis menyeluruh **Deskriptif → Diagnostik/Prediktif → Preskriptif** "
         "atas hasil evaluasi 5-fold *speaker-independent cross-validation* (904 ujaran, 10 penutur) dan "
         "perbandingan ukuran model pada Fold 1 (178 ujaran).",
@@ -726,10 +740,8 @@ def write_executive_summary(
 
     lines += [
         "",
-        "> **Insight Ukuran Model**: `whisper-small` (full fine-tuning) mencapai WER terbaik (**32.26%**) di Fold 1, "
-        "mengungguli `whisper-base` (40.72%) dan `whisper-medium` LoRA `r=16` (47.34%). Menariknya, CER `medium_lora` "
-        "(11.99%) relatif dekat dengan `base` (12.55%) meski WER lebih tinggi — indikasi bahwa LoRA 3 epoch hanya pada `q_proj/v_proj` "
-        "mengalami *under-adaptation* di level kata pada korpus kecil (~600 segmen latih).",
+        "> Perbandingan ini mencakup perbedaan metode adaptasi, bukan hanya ukuran model: "
+        "`base` dan `small` menggunakan full fine-tuning, sedangkan `medium` menggunakan LoRA.",
         "",
         "### 1.3 Taksonomi Kesalahan Kata (5-Fold `whisper-small`, `beam=5`)",
         "",
@@ -811,7 +823,7 @@ def write_executive_summary(
     ]
     for r in ortho_table.itertuples(index=False):
         lines.append(
-            f"| {r.scope} | {r.baseline_wer*100:.2f}% | {r.standardized_wer*100:.2f}% | "
+            f"| {r.scope.replace('|', '—')} | {r.baseline_wer*100:.2f}% | {r.standardized_wer*100:.2f}% | "
             f"**{r.delta_wer_pp:+.2f} pp** | {r.baseline_cer*100:.2f}% | {r.standardized_cer*100:.2f}% | {r.bootstrap_p_value:.4f} |"
         )
 
@@ -819,11 +831,11 @@ def write_executive_summary(
         "",
         "### Ringkasan Rencana Aksi & Saran Perbaikan (Bab 10 Laporan)",
         "1. **Sudah Diimplementasikan (Immediate Impact)**:",
-        "   - **Beam Search (`beam=5`)**: menurunkan 5-fold WER sebesar **-2.70 pp** ($p < 0.0001$).",
-        f"   - **Standarisasi Ortografi Bahasa Jawa** di `src/data/normalisasi_teks.py` (`a`/`o` jejeg-miring, `i`/`e`, `dh`/`d`, pemendekan `trus`→`terus`, dan pembersihan filler `eem`): menurunkan 5-fold WER tambahan sebesar **{ortho_table.iloc[1]['delta_wer_pp']:+.2f} pp** ($p < 0.0001$) serta menghilangkan *pseudo-OOV* tanpa menambah data luar.",
+        f"   - **Beam Search (`beam=5`)**: perubahan 5-fold WER sebesar **{boot_beam['delta_wer']*100:+.2f} pp**.",
+        f"   - **Standarisasi Ortografi Bahasa Jawa** di `src/data/normalisasi_teks.py` (`a`/`o` jejeg-miring, `i`/`e`, `dh`/`d`, pemendekan `trus`→`terus`): perubahan 5-fold WER sebesar **{ortho_table.iloc[1]['delta_wer_pp']:+.2f} pp**.",
         "2. **Quick Win Inferensi (Tanpa Re-training)**: Tambahkan `no_repeat_ngram_size=3` pada `generate()` di inferensi/demo untuk mencegah halusinasi repetisi ekstrem (seperti `K1_S10-T04-20102026_0024`, 637.5% WER).",
         "3. **Saran Perbaikan Training & Regularisasi (Future Work — Perlu Tuning di Validation Set)**:",
-        "   - Uji **regularisasi ringan** secara bertahap (`label_smoothing_factor=0.05–0.1`, `apply_spec_augment=True`) dan **speed perturbation (0.9x–1.1x)** untuk menekan *catastrophic forgetting* pada kata OOV umum serta penalti bicara cepat (+7.05 pp per +1 kata/detik), sambil memantau *train vs val loss* agar tidak terjadi *underfitting*.",
+        "   - Uji **regularisasi ringan** secara bertahap (`label_smoothing_factor=0.05–0.1`, `apply_spec_augment=True`) dan **speed perturbation (0.9x–1.1x)** sambil memantau *train vs val loss*.",
         "   - Untuk `whisper-medium` LoRA, perluas `target_modules` ke seluruh proyeksi linear (`q/k/v/out_proj, fc1, fc2`) dengan epoch lebih panjang (6–10 epoch) + *early stopping*.",
         "4. **Saran Pengembangan Korpus (Jangka Menengah)**: Tambah keragaman penutur **Jawa Solo** (saat ini baru 1 penutur `K1_S03`) dan perluas cakupan kosakata OOV Bahasa Jawa pada perekaman lanjutan yang telah melalui *quality control* ketat.",
         "",

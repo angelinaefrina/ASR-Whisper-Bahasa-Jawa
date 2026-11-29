@@ -105,6 +105,12 @@ pred_norm = normalize(prediksi_model)
 ```
  
 Jangan membuat fungsi normalisasi sendiri. Kalau aturannya berbeda, angka WER antar eksperimen tidak bisa dibandingkan.
+
+Secara default, `normalize()` juga menyeragamkan varian ortografi Bahasa Jawa.
+Untuk menghitung hasil pembanding tanpa standardisasi ortografi, gunakan
+`normalize(teks, standardize_orthography=False)` pada referensi dan prediksi.
+Pada evaluasi fine-tuning, referensi yang menjadi kosong tetap disertakan dan
+kata prediksi dihitung sebagai insersi.
  
 Aturan yang dipakai:
  

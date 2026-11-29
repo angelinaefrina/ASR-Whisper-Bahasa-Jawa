@@ -224,8 +224,8 @@ def compute_utterance_metrics(ref: str, hyp: str) -> dict[str, Any]:
             "substitutions": 0,
             "deletions": 0,
             "insertions": n_hyp,
-            "wer": float(n_hyp > 0),
-            "cer": float(len(hyp_clean) > 0),
+            "wer": float(n_hyp),
+            "cer": float(len(hyp_clean)),
             "char_hits": 0,
             "char_substitutions": 0,
             "char_deletions": 0,
@@ -358,8 +358,6 @@ def extract_word_edits(
     for rec in df.itertuples(index=False):
         ref_clean = str(rec.reference).strip()
         hyp_clean = str(rec.prediction).strip()
-        if not ref_clean:
-            continue
         w_out = jiwer.process_words(ref_clean, hyp_clean)
         ref_tokens = w_out.references[0]
         hyp_tokens = w_out.hypotheses[0]

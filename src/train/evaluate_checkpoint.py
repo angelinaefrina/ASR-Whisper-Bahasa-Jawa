@@ -83,6 +83,7 @@ def main() -> int:
 
     features = []
     references = []
+    references_basic = []
     for example in dataset:
         audio = example["audio"]
         feature = processor.feature_extractor(
@@ -91,7 +92,8 @@ def main() -> int:
             return_tensors="np",
         ).input_features[0]
         features.append(feature)
-        references.append(normalize(example["text"]))
+        references_basic.append(normalize(example["text"], standardize_orthography=False))
+        references.append(normalize(references_basic[-1]))
 
     output_path = Path(args.output)
     if not output_path.is_absolute():
@@ -103,6 +105,7 @@ def main() -> int:
     for beam_size in args.beam_sizes:
         print(f"\nBeam size {beam_size}", flush=True)
         predictions = []
+        predictions_basic = []
         if torch.cuda.is_available():
             torch.cuda.reset_peak_memory_stats()
         started = time.time()
@@ -119,7 +122,8 @@ def main() -> int:
                 text = processor.tokenizer.decode(
                     generated[0], skip_special_tokens=True, clean_up_tokenization_spaces=False
                 )
-                predictions.append(normalize(text))
+                predictions_basic.append(normalize(text, standardize_orthography=False))
+                predictions.append(normalize(predictions_basic[-1]))
                 if (idx + 1) % 25 == 0:
                     elapsed = time.time() - started
                     print(f"  {idx + 1}/{len(features)} ({elapsed:.1f}s)", flush=True)
@@ -149,9 +153,9 @@ def main() -> int:
             "w", newline="", encoding="utf-8"
         ) as f:
             writer = csv.writer(f)
-            writer.writerow(["id", "reference", "prediction"])
-            for example, reference, prediction in zip(dataset["id"], references, predictions):
-                writer.writerow([example, reference, prediction])
+            writer.writerow(["id", "reference", "prediction", "reference_basic", "prediction_basic"])
+            for values in zip(dataset["id"], references, predictions, references_basic, predictions_basic):
+                writer.writerow(values)
 
     payload = {
         "checkpoint": str(checkpoint.relative_to(REPO_ROOT) if checkpoint.is_relative_to(REPO_ROOT) else checkpoint),
