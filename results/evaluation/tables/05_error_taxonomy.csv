@@ -1,0 +1,8 @@
+category,count,share
+phonetic_orthographic_near,1343,0.35157068062827224
+lexical_substitution,1261,0.3301047120418848
+javanese_orthographic_variant,446,0.11675392670157068
+insertion,412,0.10785340314136126
+deletion,321,0.08403141361256544
+indonesian_interference,21,0.00549738219895288
+word_boundary_split_merge,16,0.004188481675392671

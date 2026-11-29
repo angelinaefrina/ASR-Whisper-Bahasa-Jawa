@@ -44,7 +44,7 @@ python -m pip install -r requirements.txt
 ## 2. Buat audio segmen (wajib sebelum training/inferensi)
  
 ```bash
-python src/data/segment_audio.py
+python src/data/segmentasi_audio.py
 ```
  
 Hasilnya:

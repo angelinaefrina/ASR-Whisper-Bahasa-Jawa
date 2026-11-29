@@ -1,0 +1,17 @@
+{
+  "run_name": "medium_lora_r16_lr1e-04_ep3_id",
+  "experiment_group": "model_size",
+  "fold": 1,
+  "best_val_wer": 0.5175064047822374,
+  "best_val_cer": 0.16051600261267146,
+  "best_epoch": 3.0,
+  "best_step": 228,
+  "test_wer": null,
+  "test_cer": null,
+  "train_loss": 4.016892466628761,
+  "train_wall_time_seconds": 4877.17,
+  "peak_gpu_memory_allocated_mb": 2969.75,
+  "trainable_params": 4718592,
+  "total_params": 768576512,
+  "best_model_dir": "checkpoints/finetuning/fold1/medium_lora_r16_lr1e-04_ep3_id/best_model"
+}

@@ -1,0 +1,13 @@
+{
+  "run_name": "zs_small_jw_beam5",
+  "model": "small",
+  "language": "jw",
+  "decoding": "beam5",
+  "n_clips": 33,
+  "n_nonempty": 19,
+  "hallucination_rate": 0.5757575757575758,
+  "mean_words": 0.5757575757575758,
+  "rate_corpus_gap": 0.48148148148148145,
+  "rate_digital_silence": 1.0,
+  "rate_white_noise": 1.0
+}

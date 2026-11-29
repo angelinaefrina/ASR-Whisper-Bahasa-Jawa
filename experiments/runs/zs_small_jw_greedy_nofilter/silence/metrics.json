@@ -1,0 +1,13 @@
+{
+  "run_name": "zs_small_jw_greedy_nofilter",
+  "model": "small",
+  "language": "jw",
+  "decoding": "greedy_nofilter",
+  "n_clips": 33,
+  "n_nonempty": 20,
+  "hallucination_rate": 0.6060606060606061,
+  "mean_words": 2.272727272727273,
+  "rate_corpus_gap": 0.5185185185185185,
+  "rate_digital_silence": 1.0,
+  "rate_white_noise": 1.0
+}

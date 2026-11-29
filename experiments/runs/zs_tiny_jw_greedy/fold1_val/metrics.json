@@ -1,0 +1,48 @@
+{
+  "run_name": "zs_tiny_jw_greedy",
+  "stage": "zeroshot",
+  "model": "tiny",
+  "checkpoint": "openai-whisper:tiny",
+  "language": "jw",
+  "decoding": "greedy",
+  "decoding_options": {
+    "temperature": 0.0
+  },
+  "fold": 1,
+  "split": "val",
+  "device": "cuda",
+  "runtime_s": 54.9,
+  "audio_s": 735.5,
+  "rtf": 0.0747,
+  "limit": null,
+  "config": "configs/zeroshot/01_model_size.yaml",
+  "timestamp": "2026-11-28T10:43:18",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "openai-whisper": "20250625",
+    "transformers": "5.22.1",
+    "jiwer": "4.0.0",
+    "numpy": "2.4.6",
+    "gpu": "Tesla T4"
+  },
+  "n_samples": 118,
+  "wer": 1.6382428940568476,
+  "cer": 0.8719802793755136,
+  "wer_baku": 1.6330749354005167,
+  "cer_baku": 0.8785306122448979,
+  "substitutions": 912,
+  "deletions": 182,
+  "insertions": 808,
+  "hits": 67,
+  "n_ref_words": 1161,
+  "sub_rate": 0.7855297157622739,
+  "del_rate": 0.15676141257536608,
+  "ins_rate": 0.6959517657192076,
+  "n_hallucination": 15,
+  "hallucination_rate": 0.1271186440677966,
+  "n_empty_prediction": 0,
+  "detected_language_counts": {
+    "jw": 118
+  }
+}

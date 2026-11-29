@@ -48,14 +48,26 @@ def main() -> int:
     if not checkpoint.exists():
         raise FileNotFoundError(checkpoint)
 
-    device = "cuda" if torch.cuda.is_available() else "cpu"
-    print(f"Loading checkpoint: {checkpoint}", flush=True)
+    if torch.cuda.is_available():
+        device = "cuda"
+    elif hasattr(torch.backends, "mps") and torch.backends.mps.is_available():
+        device = "mps"
+    else:
+        device = "cpu"
+    print(f"Loading checkpoint: {checkpoint} (device={device})", flush=True)
     processor = WhisperProcessor.from_pretrained(str(checkpoint))
     processor.tokenizer.clean_up_tokenization_spaces = False
     processor.tokenizer.set_prefix_tokens(
         language=args.language, task="transcribe", predict_timestamps=False
     )
-    model = WhisperForConditionalGeneration.from_pretrained(str(checkpoint))
+    if (checkpoint / "adapter_config.json").exists():
+        from peft import PeftConfig, PeftModel
+
+        peft_cfg = PeftConfig.from_pretrained(str(checkpoint))
+        base_model = WhisperForConditionalGeneration.from_pretrained(peft_cfg.base_model_name_or_path)
+        model = PeftModel.from_pretrained(base_model, str(checkpoint))
+    else:
+        model = WhisperForConditionalGeneration.from_pretrained(str(checkpoint))
     model.to(device)
     model.eval()
     model.config.use_cache = True
@@ -115,11 +127,12 @@ def main() -> int:
         predictions_by_beam[beam_size] = predictions
         wer = float(jiwer.wer(references, predictions)) if references else 0.0
         cer = float(jiwer.cer(references, predictions)) if references else 0.0
-        peak = (
-            torch.cuda.max_memory_allocated() / 2**20
-            if torch.cuda.is_available()
-            else 0.0
-        )
+        if device == "cuda":
+            peak = torch.cuda.max_memory_allocated() / 2**20
+        elif device == "mps" and hasattr(torch, "mps") and hasattr(torch.mps, "current_allocated_memory"):
+            peak = torch.mps.current_allocated_memory() / 2**20
+        else:
+            peak = 0.0
         result = {
             "beam_size": beam_size,
             "samples": len(predictions),

@@ -1,0 +1,34 @@
+id,kind,speaker,duration,prediction,prediction_raw,n_words,no_speech_prob,detected_language,run_name
+synthetic_zero_2s,digital_silence,,2.0,terima kasih telah menonton,Terima kasih telah menonton,4,0.8605266213417053,jw,zs_large-v3_jw_beam5_fallback
+synthetic_noise-50dB_2s,white_noise,,2.0,terima kasih telah menonton,Terima kasih telah menonton!,4,0.9087742567062378,jw,zs_large-v3_jw_beam5_fallback
+synthetic_zero_5s,digital_silence,,5.0,terima kasih telah menonton,Terima kasih telah menonton,4,0.81840580701828,jw,zs_large-v3_jw_beam5_fallback
+synthetic_noise-50dB_5s,white_noise,,5.0,terima kasih telah menonton,Terima kasih telah menonton,4,0.7739583253860474,jw,zs_large-v3_jw_beam5_fallback
+synthetic_zero_10s,digital_silence,,10.0,terima kasih telah menonton,Terima kasih telah menonton,4,0.7932336330413818,jw,zs_large-v3_jw_beam5_fallback
+synthetic_noise-50dB_10s,white_noise,,10.0,terima kasih telah menonton,Terima kasih telah menonton!,4,0.7339829802513123,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T01-17102026_102.0-103.8,corpus_gap,K1_S04,1.8,terima kasih,Terima kasih.,2,0.8960931897163391,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T02-20102026_186.3-190.1,corpus_gap,K1_S03,3.75,terima kasih telah menonton,Terima kasih telah menonton!,4,0.8038952350616455,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T03-17102026_90.1-92.3,corpus_gap,K1_S04,2.2,terima kasih,Terima kasih.,2,0.8551889061927795,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T02-20102026_83.5-85.3,corpus_gap,K1_S03,1.85,terima kasih,Terima kasih.,2,0.8932162523269653,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T03-20102026_119.0-120.7,corpus_gap,K1_S03,1.69,terima kasih,Terima kasih.,2,0.8752236366271973,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T03-17102026_54.2-56.1,corpus_gap,K1_S04,1.92,terima kasih,Terima kasih.,2,0.9103623032569885,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T02-17102026_47.0-49.1,corpus_gap,K1_S04,2.1,terima kasih,Terima kasih.,2,0.8768724203109741,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T04-17102026_110.3-113.1,corpus_gap,K1_S04,2.8,terima kasih,Terima kasih.,2,0.8167073130607605,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T02-17102026_14.9-16.5,corpus_gap,K1_S04,1.6,terima kasih telah menonton,Terima kasih telah menonton!,4,0.8158458471298218,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T03-17102026_130.6-134.0,corpus_gap,K1_S04,3.4,terima kasih,Terima kasih.,2,0.8340891599655151,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T03-20102026_286.9-288.8,corpus_gap,K1_S03,2.0,terima kasih telah menonton,Terima kasih telah menonton,4,0.8379896283149719,jw,zs_large-v3_jw_beam5_fallback
+gap_S05-T02-20102026_156.5-158.7,corpus_gap,K1_S05,2.2,terima kasih,Terima kasih.,2,0.8912729024887085,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T01-20102026_100.4-104.3,corpus_gap,K1_S03,3.82,selamat menikmati,selamat menikmati,2,0.8411639928817749,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T01-20102026_49.4-52.1,corpus_gap,K1_S03,2.71,terima kasih telah menonton,Terima kasih telah menonton!,4,0.8306233286857605,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T01-20102026_69.1-71.4,corpus_gap,K1_S03,2.28,terima kasih,Terima kasih.,2,0.8826258182525635,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T01-20102026_55.9-63.2,corpus_gap,K1_S03,7.29,terima kasih telah menonton,Terima kasih telah menonton,4,0.7125617265701294,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T01-17102026_75.9-77.6,corpus_gap,K1_S04,1.7,terima kasih,Terima kasih.,2,0.8882603049278259,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T03-20102026_290.4-292.3,corpus_gap,K1_S03,1.94,terima kasih,Terima kasih.,2,0.9228789806365967,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T02-17102026_93.8-95.3,corpus_gap,K1_S04,1.5,terima kasih telah menonton,Terima kasih telah menonton!,4,0.8493261337280273,jw,zs_large-v3_jw_beam5_fallback
+gap_S05-T01-20102026_92.6-94.2,corpus_gap,K1_S05,1.62,terima kasih,Terima kasih.,2,0.8702081441879272,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T02-20102026_194.8-200.2,corpus_gap,K1_S03,5.37,terima kasih telah menonton,Terima kasih telah menonton,4,0.7447067499160767,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T04-17102026_153.8-155.8,corpus_gap,K1_S04,2.0,terima kasih,Terima kasih.,2,0.8412720561027527,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T03-20102026_33.4-35.7,corpus_gap,K1_S03,2.24,terima kasih,Terima kasih.,2,0.9114006161689758,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T03-20102026_95.1-96.7,corpus_gap,K1_S03,1.6,terima kasih,Terima kasih.,2,0.9060525894165039,jw,zs_large-v3_jw_beam5_fallback
+gap_S04-T01-17102026_47.8-49.6,corpus_gap,K1_S04,1.8,terima kasih,Terima kasih.,2,0.8988032341003418,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T02-20102026_64.3-65.9,corpus_gap,K1_S03,1.6,terima kasih,Terima kasih.,2,0.9009760022163391,jw,zs_large-v3_jw_beam5_fallback
+gap_S03-T02-20102026_151.7-157.9,corpus_gap,K1_S03,6.18,terima kasih telah menonton,Terima kasih telah menonton!,4,0.5847368240356445,jw,zs_large-v3_jw_beam5_fallback
